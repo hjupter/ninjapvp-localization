@@ -1,0 +1,7030 @@
+{
+  "ui.raw.01_ads.b4ff0677": {
+    "en": "{0}/{1} ADS",
+    "t": "ADS {0}/{1}"
+  },
+  "ui.raw.0_-_1m_away.9ded0aaa": {
+    "en": "{0} - {1}m away",
+    "t": "{0} - {1} m先"
+  },
+  "ui.raw.0_1_alive.700ad227": {
+    "en": "{0} {1} ALIVE",
+    "t": "{0} {1} 生存"
+  },
+  "ui.raw.0_1_nodes_unlocked_up_to_2_per_class.35f0ae8f": {
+    "en": "{0} / {1} nodes unlocked · up to {2} per class",
+    "t": "{0} / {1} ノードを解放 · クラスごとに最大 {2}"
+  },
+  "ui.raw.0_1_to_next_tier.535bbf83": {
+    "en": "{0} / {1} TO NEXT TIER",
+    "t": "次のティアまで {0} / {1}"
+  },
+  "ui.raw.0_alive.255e09dc": {
+    "en": "{0} ALIVE",
+    "t": "{0} 生存"
+  },
+  "ui.raw.0_allies_up.be0c942e": {
+    "en": "{0} ALLIES UP",
+    "t": "味方が {0} 人増加"
+  },
+  "ui.raw.0_blocked.b568b751": {
+    "en": "{0} blocked.",
+    "t": "{0} をブロックしました。"
+  },
+  "ui.raw.0_bonus.ed7f7fdb": {
+    "en": "+{0} bonus",
+    "t": "+{0} ボーナス"
+  },
+  "ui.raw.0_bot_fill.524bdf39": {
+    "en": "{0} BOT FILL",
+    "t": "{0} ボット補充"
+  },
+  "ui.raw.0_friends.926b6f84": {
+    "en": "{0} friends",
+    "t": "フレンド {0} 人"
+  },
+  "ui.raw.0_invited_you_to_party_1.3d1912ed": {
+    "en": "{0} invited you to party {1}",
+    "t": "{0} がパーティー {1} に招待しました"
+  },
+  "ui.raw.0_is_a_battle_pass_reward.f8c9d7d8": {
+    "en": "{0} is a Battle Pass reward.",
+    "t": "{0} はバトルパス報酬です。"
+  },
+  "ui.raw.0_level_1.aa8f195d": {
+    "en": "{0} · Level {1}",
+    "t": "{0}レベル{1}"
+  },
+  "ui.raw.0_lifetime_xp.f10892a8": {
+    "en": "{0} LIFETIME XP",
+    "t": "{0} 通算XP"
+  },
+  "ui.raw.0_more.236f5d5d": {
+    "en": "+{0} MORE",
+    "t": "+{0}以上"
+  },
+  "ui.raw.0_more_in_ranks.bd0fbb6b": {
+    "en": "+{0} more in RANKS",
+    "t": "RANKSで他 {0} 件"
+  },
+  "ui.raw.0_online.18afeb72": {
+    "en": "0 online",
+    "t": "オンライン 0"
+  },
+  "ui.raw.0_online.355d85c": {
+    "en": "{0} online",
+    "t": "{0} オンライン"
+  },
+  "ui.raw.0_packs_will_be_available_in_a_future_update_sta.c8f459d9": {
+    "en": "{0} packs will be available in a future update. Stay tuned!",
+    "t": "{0} パックは今後のアップデートで入手可能になります。お楽しみに！"
+  },
+  "ui.raw.0_pending_1_friends.e56d94a1": {
+    "en": "{0} pending · {1} friends",
+    "t": "{0} 人が保留中· {1} 人の友達"
+  },
+  "ui.raw.0_players_1_2.c326a15": {
+    "en": "{0} PLAYERS / {1} {2}",
+    "t": "{0} 人 / {1} {2}"
+  },
+  "ui.raw.0_players_1_squads.adf75de8": {
+    "en": "{0} PLAYERS / {1} SQUADS",
+    "t": "{0} プレイヤー / {1} 分隊"
+  },
+  "ui.raw.0_ready.996460e2": {
+    "en": "{0} READY",
+    "t": "{0} 準備完了"
+  },
+  "ui.raw.0_reroll_coming_soon.7d5bb2b7": {
+    "en": "{0} — reroll coming soon.",
+    "t": "{0} — 引き直しは近日対応予定。"
+  },
+  "ui.raw.0_sent_1_friends.5f6a0d0a": {
+    "en": "{0} sent · {1} friends",
+    "t": "{0} が送信されました· {1} 人の友達"
+  },
+  "ui.raw.0_set_bonus_on.db663803": {
+    "en": "{0} SET BONUS ON",
+    "t": "{0} セットボーナス有効"
+  },
+  "ui.raw.0_shards.14157c3d": {
+    "en": "+{0} SHARDS",
+    "t": "+{0} かけら"
+  },
+  "ui.raw.0_shards.402913c2": {
+    "en": "{0} Shards",
+    "t": "{0} のかけら"
+  },
+  "ui.raw.0_shards.5f4f0aa2": {
+    "en": "{0} SHARDS",
+    "t": "{0} かけら"
+  },
+  "ui.raw.0_shards.7c7eb8dd": {
+    "en": "+{0} Shards",
+    "t": "+{0} のかけら"
+  },
+  "ui.raw.0_squad_alive.16eedfde": {
+    "en": "{0} SQUAD ALIVE",
+    "t": "{0} 分隊が生き残っています"
+  },
+  "ui.raw.0_unlocks_at_level_1.5ea5b8c6": {
+    "en": "{0} unlocks at level {1}.",
+    "t": "{0} はレベル {1} で解放されます。"
+  },
+  "ui.raw.0_will_be_removed_from_your_friends_list_youll_n.c35c5ab1": {
+    "en": "{0} will be removed from your friends list. You'll need a new friend request to add them back.",
+    "t": "{0} はフレンドリストから削除されます。再度追加するには、新しい友達リクエストが必要です。"
+  },
+  "ui.raw.0h_1m.dea4afaf": {
+    "en": "{0}h {1}m",
+    "t": "{0}時間{1}分"
+  },
+  "ui.raw.0n0_ryo_added.2ee4ee70": {
+    "en": "+{0:N0} Ryo added.",
+    "t": "リョウが{0: N 0}追加されました。"
+  },
+  "ui.raw.0n0_ryo_doubled.df85656b": {
+    "en": "+{0:N0} Ryo doubled.",
+    "t": "+{0:N0} Ryoを倍増しました。"
+  },
+  "ui.raw.0n0_season_xp_boosted.85045467": {
+    "en": "+{0:N0} Season XP boosted.",
+    "t": "シーズンXP +{0:N0} ブースト。"
+  },
+  "ui.raw.1-5_ylbrbxup.42ae7803": {
+    "en": "1-5 / Y,LB,RB,X,Up",
+    "t": "1 -5/Y、LB、RB、X、Up"
+  },
+  "ui.raw.1000_and_2200_shard_packs_remove_ads.51f97b33": {
+    "en": "1,000 and 2,200 Shard packs remove ads",
+    "t": "1,000と2,200のかけらパックで広告を削除"
+  },
+  "ui.raw.16_players_4_squads.2fb515b4": {
+    "en": "16 PLAYERS / 4 SQUADS",
+    "t": "16 プレイヤー / 4 部隊"
+  },
+  "ui.raw.200_xp_watch_ad.b95038c8": {
+    "en": "+200 XP — WATCH AD",
+    "t": "+200 XP — 広告を見る"
+  },
+  "ui.raw.3_days_left.218a1936": {
+    "en": "3 days left",
+    "t": "残り3日"
+  },
+  "ui.raw.42_days_left.74d4e79f": {
+    "en": "42 days left",
+    "t": "残り42日"
+  },
+  "ui.raw.4v4_capture.7dd85866": {
+    "en": "4v4 · Capture",
+    "t": "4対4 · 占領"
+  },
+  "ui.raw.4v4_team_score.dbb962f3": {
+    "en": "4v4 · Team Score",
+    "t": "4対4 · チームスコア"
+  },
+  "ui.raw.75_ryo_added.d09eb8be": {
+    "en": "+75 Ryo added",
+    "t": "+75 Ryo 追加"
+  },
+  "ui.raw.8_players_5_min.9ee2664b": {
+    "en": "8 players · 5 min",
+    "t": "8人プレイ・5分"
+  },
+  "ui.raw.8_players_first_to_3.66708526": {
+    "en": "8 players · first to 3",
+    "t": "プレイヤー8名・先着3名"
+  },
+  "ui.raw.8_players_solo.5f6884f3": {
+    "en": "8 Players · Solo",
+    "t": "8人 · ソロ"
+  },
+  "ui.raw.a_clan_tag_runs_2-5_letters_or_numbers.a94c2b50": {
+    "en": "A clan tag runs 2-5 letters or numbers.",
+    "t": "クランタグは2〜5文字または数字で構成されています。"
+  },
+  "ui.raw.a_friend.690b9d7c": {
+    "en": "A friend",
+    "t": "フレンド"
+  },
+  "ui.raw.a_new_version_of_the_game_is_live_refresh_the_pa.6adceb97": {
+    "en": "A new version of the game is live. Refresh the page to update — you're playing offline until you do.",
+    "t": "ゲームの新しいバージョンが公開されました。ページを更新して更新してください。更新するまでオフラインでプレイしています。"
+  },
+  "ui.raw.a_ninja_invited_you_to_a_party.c09c7fe4": {
+    "en": "A ninja invited you to a party.",
+    "t": "忍者からパーティーに招待されました。"
+  },
+  "ui.raw.ab_menu.7d6a21ba": {
+    "en": "A,B / Menu",
+    "t": "A、B / メニュー"
+  },
+  "ui.raw.abilities.2605f2ed": {
+    "en": "ABILITIES",
+    "t": "アビリティ"
+  },
+  "ui.raw.abilities_from_blessing.8cf4049f": {
+    "en": "ABILITIES  (from blessing)",
+    "t": "アビリティ  (加護から)"
+  },
+  "ui.raw.ability.cfa424b1": {
+    "en": "ABILITY",
+    "t": "能力"
+  },
+  "ui.raw.ability_kit.13348ff5": {
+    "en": "ABILITY KIT",
+    "t": "アビリティキット"
+  },
+  "ui.raw.ability_lab.1d916fa2": {
+    "en": "ABILITY LAB",
+    "t": "アビリティラボ"
+  },
+  "ui.raw.accept.50b26149": {
+    "en": "Accept",
+    "t": "承認"
+  },
+  "ui.raw.account.59f8a2fc": {
+    "en": "Account",
+    "t": "アカウント"
+  },
+  "ui.raw.account.ea0a1cbc": {
+    "en": "ACCOUNT",
+    "t": "アカウント"
+  },
+  "ui.raw.account_sign-in.478d8e27": {
+    "en": "ACCOUNT SIGN-IN",
+    "t": "アカウントサインイン"
+  },
+  "ui.raw.account_state_unavailable_paid_purchases_stay_lo.e93b5701": {
+    "en": "Account state unavailable. Paid purchases stay locked until recovery is verified.",
+    "t": "アカウントの状態は利用できません。支払い済みの購入は、回復が確認されるまでロックされたままです。"
+  },
+  "ui.raw.account_update_failed.869045ba": {
+    "en": "ACCOUNT UPDATE FAILED",
+    "t": "アカウントの更新に失敗しました"
+  },
+  "ui.raw.account_update_failed_try_again.8ad5eea1": {
+    "en": "Account update failed. Try again.",
+    "t": "アカウントの更新に失敗しました。もう一度お試しください。"
+  },
+  "ui.raw.achieve.8c41cd74": {
+    "en": "ACHIEVE",
+    "t": "成し遂げる"
+  },
+  "ui.raw.achievement_unlocked.205e1915": {
+    "en": "ACHIEVEMENT UNLOCKED",
+    "t": "アチーブメントアンロック"
+  },
+  "ui.raw.achievements_coming_soon.74ae011f": {
+    "en": "Achievements — coming soon",
+    "t": "実績—近日公開予定"
+  },
+  "ui.raw.achievements_unavailable_check_your_connection.df0726f8": {
+    "en": "Achievements unavailable — check your connection.",
+    "t": "実績を取得できません。接続を確認してください。"
+  },
+  "ui.raw.active.1f89134f": {
+    "en": "Active",
+    "t": "アクティブ"
+  },
+  "ui.raw.active.315033ef": {
+    "en": "ACTIVE",
+    "t": "アクティブ"
+  },
+  "ui.raw.active_4.af598cab": {
+    "en": "Active 4",
+    "t": "アクティブ4"
+  },
+  "ui.raw.active_events_limited_modes_community_goals.b5bc96f0": {
+    "en": "ACTIVE EVENTS · LIMITED MODES & COMMUNITY GOALS",
+    "t": "開催中のイベント · 限定モード＆コミュニティ目標"
+  },
+  "ui.raw.actives.5d4170f4": {
+    "en": "ACTIVES",
+    "t": "アクティブ"
+  },
+  "ui.raw.actives.e0c94774": {
+    "en": "Actives",
+    "t": "アクティブ"
+  },
+  "ui.raw.ad_credit_earned_01_ads.933f37d0": {
+    "en": "Ad credit earned. {0}/{1} ads.",
+    "t": "広告クレジット獲得。{0}/{1} ads。"
+  },
+  "ui.raw.ad_credit_failed.ac71a532": {
+    "en": "AD CREDIT FAILED",
+    "t": "ADSクレジット失敗"
+  },
+  "ui.raw.ad_was_not_completed.b159ba5": {
+    "en": "Ad was not completed.",
+    "t": "広告が完了しませんでした。"
+  },
+  "ui.raw.add.7d7558d4": {
+    "en": "ADD",
+    "t": "追加"
+  },
+  "ui.raw.add.9dc3aa14": {
+    "en": "Add",
+    "t": "追加"
+  },
+  "ui.raw.add_a_short_description_before_sending.1a9237c6": {
+    "en": "Add a short description before sending.",
+    "t": "送信する前に簡単な説明を追加してください。"
+  },
+  "ui.raw.add_friend.9c5c2a0b": {
+    "en": "+ ADD FRIEND",
+    "t": "友人追加"
+  },
+  "ui.raw.add_friend.e3e775b4": {
+    "en": "ADD FRIEND",
+    "t": "フレンド追加"
+  },
+  "ui.raw.after-action_report.f43c6120": {
+    "en": "After-Action Report",
+    "t": "戦闘後レポート"
+  },
+  "ui.raw.after_action_report.c2e7195": {
+    "en": "AFTER ACTION REPORT",
+    "t": "リザルトレポート"
+  },
+  "ui.raw.aim_sensitivity.8f866987": {
+    "en": "AIM & SENSITIVITY",
+    "t": "照準と感度"
+  },
+  "ui.raw.aim_with_0.3d30e23c": {
+    "en": "Aim with {0}",
+    "t": "{0} で狙う"
+  },
+  "ui.raw.air_combat.3ab92631": {
+    "en": "AIR COMBAT",
+    "t": "空中戦"
+  },
+  "ui.raw.air_dash.da956345": {
+    "en": "AIR DASH",
+    "t": "エアダッシュ"
+  },
+  "ui.raw.alive.1111ba6": {
+    "en": "Alive",
+    "t": "生きている"
+  },
+  "ui.raw.alive.aacc5ce6": {
+    "en": "ALIVE",
+    "t": "生存"
+  },
+  "ui.raw.all-time_mastery.7ebc6f": {
+    "en": "ALL-TIME MASTERY",
+    "t": "オールタイムマスター"
+  },
+  "ui.raw.all.55619224": {
+    "en": "ALL",
+    "t": "すべて"
+  },
+  "ui.raw.all.75afe364": {
+    "en": "All",
+    "t": "すべて"
+  },
+  "ui.raw.all_0_taijutsu_slots_are_full.5e876839": {
+    "en": "All {0} taijutsu slots are full.",
+    "t": "{0} 個の体術スロットがすべて埋まっています。"
+  },
+  "ui.raw.all_items.e1812cd0": {
+    "en": "ALL ITEMS",
+    "t": "すべてのアイテム"
+  },
+  "ui.raw.ally_flag.87b374f7": {
+    "en": "ALLY FLAG",
+    "t": "味方"
+  },
+  "ui.raw.already_owned.a525bda0": {
+    "en": "Already owned.",
+    "t": "すでに所有済み。"
+  },
+  "ui.raw.alt_fire.16690dd8": {
+    "en": "ALT FIRE",
+    "t": "ALT FIRE"
+  },
+  "ui.raw.ambient.33f2678b": {
+    "en": "Ambient",
+    "t": "環境音"
+  },
+  "ui.raw.ammo.5909ff8b": {
+    "en": "∞  Ammo",
+    "t": "∞ 弾薬"
+  },
+  "ui.raw.ammo.dbc759cf": {
+    "en": "Ammo",
+    "t": "弾薬"
+  },
+  "ui.raw.and.f29c2a6": {
+    "en": "and",
+    "t": "そして"
+  },
+  "ui.raw.appearance.a78cfcff": {
+    "en": "APPEARANCE",
+    "t": "外観"
+  },
+  "ui.raw.apple_sign-in_is_not_configured_in_this_build.26da47c": {
+    "en": "Apple sign-in is not configured in this build.",
+    "t": "このビルドではAppleサインインが構成されていません。"
+  },
+  "ui.raw.apply_loadout.eeadce97": {
+    "en": "Apply loadout",
+    "t": "ロードアウトを適用"
+  },
+  "ui.raw.ar.3cd53aba": {
+    "en": "AR",
+    "t": "防"
+  },
+  "ui.raw.armor_full.3f2f65e1": {
+    "en": "ARMOR FULL",
+    "t": "アーマー満タン"
+  },
+  "ui.raw.armor_plates.1f6bbc41": {
+    "en": "ARMOR PLATES",
+    "t": "ヨロイ板"
+  },
+  "ui.raw.assault.d533a72c": {
+    "en": "ASSAULT",
+    "t": "アサルト"
+  },
+  "ui.raw.assists.140b5e7": {
+    "en": "ASSISTS",
+    "t": "アシスト"
+  },
+  "ui.raw.assists.3d55a727": {
+    "en": "Assists",
+    "t": "アシスト"
+  },
+  "ui.raw.attack.8ba9331d": {
+    "en": "Attack",
+    "t": "攻撃"
+  },
+  "ui.raw.audio.88971439": {
+    "en": "Audio",
+    "t": "オーディオ"
+  },
+  "ui.raw.auto.54a83616": {
+    "en": "AUTO",
+    "t": "自動"
+  },
+  "ui.raw.auto_cast.abeb04d1": {
+    "en": "AUTO CAST",
+    "t": "自動キャスト"
+  },
+  "ui.raw.available.ef7a53b8": {
+    "en": "AVAILABLE",
+    "t": "利用可能"
+  },
+  "ui.raw.axis.703275f4": {
+    "en": "AXIS",
+    "t": "軸"
+  },
+  "ui.raw.back.1a468597": {
+    "en": "‹ BACK",
+    "t": "戻る"
+  },
+  "ui.raw.back.45092e4a": {
+    "en": "← BACK",
+    "t": "← 戻る"
+  },
+  "ui.raw.back.74a6822": {
+    "en": "BACK",
+    "t": "戻る"
+  },
+  "ui.raw.back.c2954bc2": {
+    "en": "Back",
+    "t": "戻る"
+  },
+  "ui.raw.band_together_to_climb_the_clan_ladder_joining_i.352e2a76": {
+    "en": "Band together to climb the clan ladder. Joining is free; founding unlocks at Level 5: first charter free, later charters cost 2500 Ryo.",
+    "t": "団結してクランのはしごを登りましょう。参加は無料です。設立はレベル5でアンロックされます：最初のチャーターは無料、その後のチャーターは2,500両です。"
+  },
+  "ui.raw.band_together_to_climb_the_clan_ladder_joining_i.7e2c9bc0": {
+    "en": "Band together to climb the clan ladder. Joining is free - founding your own unlocks at Level 5 (first charter free, later charters cost 2,500 Ryo).",
+    "t": "団結してクランのはしごを登りましょう。参加は無料です。レベル5で自分でアンロックすることができます（最初のチャーターは無料、その後のチャーターは2,500両です）。"
+  },
+  "ui.raw.banner_color.76dba270": {
+    "en": "BANNER COLOR",
+    "t": "バナーの色"
+  },
+  "ui.raw.banner_shape.30cac9be": {
+    "en": "BANNER SHAPE",
+    "t": "バナーの形状"
+  },
+  "ui.raw.base_tone.2e2e5ca8": {
+    "en": "BASE TONE",
+    "t": "ベーストーン"
+  },
+  "ui.raw.battle_pass.869cf168": {
+    "en": "BATTLE PASS",
+    "t": "バトルパス"
+  },
+  "ui.raw.battle_pass_rank_up.e50650bf": {
+    "en": "BATTLE PASS RANK UP",
+    "t": "バトルパス・ランクアップ"
+  },
+  "ui.raw.battle_pass_unavailable_check_your_connection.7a3511c7": {
+    "en": "Battle pass unavailable — check your connection.",
+    "t": "バトルパスは利用できません - 接続を確認してください。"
+  },
+  "ui.raw.battle_royale.ee91009f": {
+    "en": "BATTLE ROYALE",
+    "t": "バトルロイヤル"
+  },
+  "ui.raw.battle_royale.f278a85f": {
+    "en": "Battle Royale",
+    "t": "バトルロイヤル"
+  },
+  "ui.raw.battle_royale_queue.6a89f7d0": {
+    "en": "BATTLE ROYALE QUEUE",
+    "t": "バトルロイヤル待機列"
+  },
+  "ui.raw.battle_royale_wins.364e1326": {
+    "en": "Battle Royale wins",
+    "t": "バトルロワイヤルの勝利"
+  },
+  "ui.raw.battle_ryo.9c523d41": {
+    "en": "Battle Ryo",
+    "t": "バトルRyo"
+  },
+  "ui.raw.battle_ryo.f9519b61": {
+    "en": "BATTLE RYO",
+    "t": "バトルRyo"
+  },
+  "ui.raw.battlemaster_queue.9fd522fe": {
+    "en": "BATTLEMASTER QUEUE",
+    "t": "バトルマスターキュー"
+  },
+  "ui.raw.battlemaster_queue_opening_get_ready.7b839cce": {
+    "en": "Battlemaster queue opening… get ready!",
+    "t": "バトルマスターキューを開始中... 準備して!"
+  },
+  "ui.raw.before_you_play.f37cf6fd": {
+    "en": "Before you play",
+    "t": "プレイする前に"
+  },
+  "ui.raw.begin.3f126d5e": {
+    "en": "BEGIN",
+    "t": "始める"
+  },
+  "ui.raw.best_kills.d945555e": {
+    "en": "BEST KILLS",
+    "t": "最高キル数"
+  },
+  "ui.raw.best_place.4111a73c": {
+    "en": "BEST PLACE",
+    "t": "最高順位"
+  },
+  "ui.raw.best_streak.87abddd3": {
+    "en": "BEST STREAK",
+    "t": "最高連続キル"
+  },
+  "ui.raw.bl_1.e4d71960": {
+    "en": "BL 1",
+    "t": "BL 1"
+  },
+  "ui.raw.bl_2.e7d71e19": {
+    "en": "BL 2",
+    "t": "BL 2"
+  },
+  "ui.raw.bl_3.e6d71c86": {
+    "en": "BL 3",
+    "t": "BL 3"
+  },
+  "ui.raw.bl_4.e9d7213f": {
+    "en": "BL 4",
+    "t": "BL 4"
+  },
+  "ui.raw.blade.30fd84f1": {
+    "en": "Blade",
+    "t": "刀"
+  },
+  "ui.raw.blades_shot.c2982415": {
+    "en": "BLADES / SHOT",
+    "t": "ブレード / ショット"
+  },
+  "ui.raw.blessing.c170730": {
+    "en": "BLESSING",
+    "t": "加護"
+  },
+  "ui.raw.blessing.cc207790": {
+    "en": "Blessing",
+    "t": "加護"
+  },
+  "ui.raw.blessing_arts.cfec7df2": {
+    "en": "BLESSING ARTS",
+    "t": "祝福の芸術"
+  },
+  "ui.raw.blessing_locked_unlock_it_in_the_codex_or_wait_f.32670ce1": {
+    "en": "Blessing locked. Unlock it in the Codex or wait for rotation.",
+    "t": "加護がロック中です。コーデックスでアンロックするかローテーションを待とう。"
+  },
+  "ui.raw.blessing_unlocked.1970fadc": {
+    "en": "Blessing unlocked ✓",
+    "t": "祝福のロックが解除されました ✓"
+  },
+  "ui.raw.blessings.6b40a0d9": {
+    "en": "BLESSINGS",
+    "t": "加護"
+  },
+  "ui.raw.block.bd074002": {
+    "en": "Block",
+    "t": "ブロック"
+  },
+  "ui.raw.block.faf8d8c2": {
+    "en": "BLOCK",
+    "t": "ブロック"
+  },
+  "ui.raw.block_0.51e06545": {
+    "en": "Block {0}?",
+    "t": "{0} をブロックしますか？"
+  },
+  "ui.raw.block_player.518a95ef": {
+    "en": "Block Player",
+    "t": "プレイヤーをブロック"
+  },
+  "ui.raw.block_playername.6643a755": {
+    "en": "Block {playerName}?",
+    "t": "{playerName}をブロックしますか？"
+  },
+  "ui.raw.block_remove.e2fbbdc8": {
+    "en": "BLOCK & REMOVE",
+    "t": "ブロックして削除"
+  },
+  "ui.raw.blocked.e378ac53": {
+    "en": "Blocked",
+    "t": "ブロック済み"
+  },
+  "ui.raw.blocked_0.9bb51219": {
+    "en": "Blocked — {0}",
+    "t": "ブロック済み — {0}"
+  },
+  "ui.raw.blocked_0.e48560ef": {
+    "en": "Blocked — 0",
+    "t": "ブロック済み — 0"
+  },
+  "ui.raw.blocked_0_but_couldnt_remove_the_friend_try_agai.fc1920e4": {
+    "en": "Blocked {0} — but couldn't remove the friend, try again.",
+    "t": "{0} をブロックしましたが、フレンドを削除できませんでした。もう一度お試しください。"
+  },
+  "ui.raw.blocked_and_removed_0.d03ee262": {
+    "en": "Blocked and removed {0}.",
+    "t": "{0} をブロックして削除しました。"
+  },
+  "ui.raw.blocked_list_unavailable_check_your_connection.70426b74": {
+    "en": "Blocked list unavailable — check your connection.",
+    "t": "ブロックリストを取得できません。接続を確認してください。"
+  },
+  "ui.raw.blocking.55c50c5c": {
+    "en": "Blocking...",
+    "t": "ブロック中..."
+  },
+  "ui.raw.blue.2cb7370d": {
+    "en": "BLUE",
+    "t": "青"
+  },
+  "ui.raw.blue_caps.a4f62fb2": {
+    "en": "Blue caps",
+    "t": "青いキャップ"
+  },
+  "ui.raw.blue_team_wins.ace87a35": {
+    "en": "BLUE TEAM WINS",
+    "t": "青チーム勝利"
+  },
+  "ui.raw.blue_you.a0bfc3e7": {
+    "en": "Blue (you)",
+    "t": "ブルー（あなた）"
+  },
+  "ui.raw.body_appearance.d6d5bcee": {
+    "en": "BODY + APPEARANCE",
+    "t": "ボディ+外観"
+  },
+  "ui.raw.body_arts_passive_tree.c5da3acb": {
+    "en": "BODY ARTS · PASSIVE TREE",
+    "t": "体術 · パッシブツリー"
+  },
+  "ui.raw.body_color.d4c4216b": {
+    "en": "BODY + COLOR",
+    "t": "ボディ+カラー"
+  },
+  "ui.raw.body_color.d4fa08be": {
+    "en": "BODY COLOR",
+    "t": "体の色"
+  },
+  "ui.raw.body_colour_reset.4c3160a2": {
+    "en": "Body colour reset.",
+    "t": "ボディカラーがリセットされました。"
+  },
+  "ui.raw.body_skin.e94df6a6": {
+    "en": "BODY SKIN",
+    "t": "ボディスキン"
+  },
+  "ui.raw.body_type.51302af7": {
+    "en": "BODY TYPE",
+    "t": "体型"
+  },
+  "ui.raw.bomb.7452c3d1": {
+    "en": "BOMB",
+    "t": "爆弾"
+  },
+  "ui.raw.boosted.27e82114": {
+    "en": "BOOSTED!",
+    "t": "ブースト完了！"
+  },
+  "ui.raw.bot_0.cfd2fb0c": {
+    "en": "BOT {0}",
+    "t": "BOT {0}"
+  },
+  "ui.raw.bot_fill.2e820107": {
+    "en": "BOT FILL",
+    "t": "ボット補充"
+  },
+  "ui.raw.bot_fill_in_0.e44bc43e": {
+    "en": "Bot fill in {0}…",
+    "t": "{0} 後にボット補充…"
+  },
+  "ui.raw.bot_wins.db2069fd": {
+    "en": "BOT WINS",
+    "t": "ボット勝利"
+  },
+  "ui.raw.bounty.82d5f46": {
+    "en": "BOUNTY",
+    "t": "賞金首"
+  },
+  "ui.raw.br_win_rate.e0342d27": {
+    "en": "BR WIN RATE",
+    "t": "BR勝率"
+  },
+  "ui.raw.br_wins.b658385c": {
+    "en": "BR WINS",
+    "t": "BR勝利数"
+  },
+  "ui.raw.braincloud_will_open_its_account_deletion_page_i.a7df3bd5": {
+    "en": "BrainCloud will open its account deletion page. If unavailable, a cancellable request is filed.",
+    "t": "BrainCloudがアカウント削除ページを開きます。利用できない場合は、キャンセル可能なリクエストが提出されます。"
+  },
+  "ui.raw.browse.76778ae7": {
+    "en": "BROWSE",
+    "t": "参照"
+  },
+  "ui.raw.burn.fbb451d8": {
+    "en": "BURN",
+    "t": "燃やす"
+  },
+  "ui.raw.burst.cefcbc81": {
+    "en": "BURST",
+    "t": "バースト"
+  },
+  "ui.raw.burst_in_a_direction_to_reposition.17e64fcf": {
+    "en": "Burst in a direction to reposition.",
+    "t": "任意の方向に瞬時に移動して位置を変えます。"
+  },
+  "ui.raw.buy.ea8af88b": {
+    "en": "BUY",
+    "t": "購入"
+  },
+  "ui.raw.buy_0.479de57a": {
+    "en": "BUY ({0})",
+    "t": "購入 ({0})"
+  },
+  "ui.raw.buy_0_ads.a72923bb": {
+    "en": "BUY {0} ADS",
+    "t": "{0} ADSを購入"
+  },
+  "ui.raw.buy_shards.14f9d83c": {
+    "en": "BUY SHARDS",
+    "t": "シャード購入"
+  },
+  "ui.raw.buy_shrine_0.ab0c64d4": {
+    "en": "BUY SHRINE {0}",
+    "t": "神殿 {0} を購入"
+  },
+  "ui.raw.buy_weapon.5168206d": {
+    "en": "BUY WEAPON",
+    "t": "武器を購入"
+  },
+  "ui.raw.buyback.80083944": {
+    "en": "BUYBACK",
+    "t": "買い戻す"
+  },
+  "ui.raw.buying_0.98d45d9f": {
+    "en": "Buying {0}...",
+    "t": "{0}を購入中..."
+  },
+  "ui.raw.buying_0.f22a894f": {
+    "en": "Buying {0}…",
+    "t": "{0} を購入中…"
+  },
+  "ui.raw.by_mode.e625817f": {
+    "en": "BY MODE",
+    "t": "モード別"
+  },
+  "ui.raw.by_playing_you_agree_to_our.f3778fe0": {
+    "en": "By playing you agree to our",
+    "t": "プレイすると、次のことに同意したことになります"
+  },
+  "ui.raw.by_playing_you_agree_to_our_0_and_1.8c7aa18e": {
+    "en": "By playing you agree to our {0} and {1}.",
+    "t": "プレイすることで {0} と {1} に同意したものとみなされます。"
+  },
+  "ui.raw.cancel.35afca3b": {
+    "en": "Cancel",
+    "t": "キャンセル"
+  },
+  "ui.raw.cancel.52fabbdb": {
+    "en": "CANCEL",
+    "t": "キャンセル"
+  },
+  "ui.raw.cancel_matchmaking.299b089c": {
+    "en": "CANCEL MATCHMAKING?",
+    "t": "マッチングをキャンセル?"
+  },
+  "ui.raw.cancel_search.c6598edd": {
+    "en": "CANCEL SEARCH",
+    "t": "検索をキャンセル"
+  },
+  "ui.raw.canceling_friend_request.385630c4": {
+    "en": "Canceling friend request...",
+    "t": "フレンド申請をキャンセル中..."
+  },
+  "ui.raw.caps.a274da18": {
+    "en": "CAPS",
+    "t": "確保"
+  },
+  "ui.raw.capture_0_flags.9cf02bd4": {
+    "en": "CAPTURE {0} FLAGS",
+    "t": "フラッグを {0} 個占領する"
+  },
+  "ui.raw.capture_enemy_flag.ae1f46d5": {
+    "en": "CAPTURE ENEMY FLAG",
+    "t": "敵の旗を占領する"
+  },
+  "ui.raw.capture_the_flag.1741f9c": {
+    "en": "Capture the Flag",
+    "t": "旗取り"
+  },
+  "ui.raw.capture_the_flag.6babb5c": {
+    "en": "CAPTURE THE FLAG",
+    "t": "旗取り"
+  },
+  "ui.raw.captures.22dcfb76": {
+    "en": "CAPTURES",
+    "t": "確保数"
+  },
+  "ui.raw.captures.35f51656": {
+    "en": "Captures",
+    "t": "キャプチャ"
+  },
+  "ui.raw.career.ee294c3b": {
+    "en": "CAREER",
+    "t": "キャリア"
+  },
+  "ui.raw.career_stats.93d21b50": {
+    "en": "CAREER STATS",
+    "t": "キャリア統計"
+  },
+  "ui.raw.castle.786ce1d9": {
+    "en": "CASTLE",
+    "t": "城"
+  },
+  "ui.raw.chakra.cb6b303": {
+    "en": "CHAKRA",
+    "t": "チャクラ"
+  },
+  "ui.raw.chakra_adept_ability-driven_control_and_zoning.35449637": {
+    "en": "Chakra adept. Ability-driven control and zoning.",
+    "t": "チャクラの達人。能力主導の制御とゾーニング。"
+  },
+  "ui.raw.challenges.fbbd9c37": {
+    "en": "CHALLENGES",
+    "t": "チャレンジ"
+  },
+  "ui.raw.challenges_unavailable_check_your_connection.c6d45c1a": {
+    "en": "Challenges unavailable — check your connection.",
+    "t": "チャレンジは利用できません — 接続を確認してください。"
+  },
+  "ui.raw.change_loadout.71c2d91": {
+    "en": "Change Loadout",
+    "t": "ロードアウト変更"
+  },
+  "ui.raw.change_name.2016b0a4": {
+    "en": "CHANGE NAME",
+    "t": "名前を変更"
+  },
+  "ui.raw.change_name.da9b2044": {
+    "en": "Change name",
+    "t": "名前の変更"
+  },
+  "ui.raw.changes_apply_instantly_synced_to_your_account.94bfc690": {
+    "en": "Changes apply instantly · synced to your account.",
+    "t": "変更はすぐに適用され、アカウントに同期されます。"
+  },
+  "ui.raw.changes_apply_on_your_next_respawn.4efd9ce7": {
+    "en": "Changes apply on your next respawn",
+    "t": "変更は次回のリスポーン時に適用されます"
+  },
+  "ui.raw.charge.4a3cdb31": {
+    "en": "CHARGE",
+    "t": "チャージ"
+  },
+  "ui.raw.charged_throw.c2bf2e57": {
+    "en": "CHARGED THROW",
+    "t": "チャージスロー"
+  },
+  "ui.raw.charter_your_clan.85de1801": {
+    "en": "CHARTER YOUR CLAN",
+    "t": "クランをチャーターする"
+  },
+  "ui.raw.chat.2279d8cb": {
+    "en": "Chat",
+    "t": "チャット"
+  },
+  "ui.raw.chat_is_disabled_by_this_platform.fe937d9b": {
+    "en": "Chat is disabled by this platform.",
+    "t": "このプラットフォームではチャットが無効になっています。"
+  },
+  "ui.raw.checking.b44526b1": {
+    "en": "CHECKING",
+    "t": "チェック中"
+  },
+  "ui.raw.checking.d82e71b1": {
+    "en": "checking",
+    "t": "チェック中"
+  },
+  "ui.raw.checking_0_account.43986be6": {
+    "en": "Checking {0} account…",
+    "t": "{0} アカウントを確認中…"
+  },
+  "ui.raw.checking_account.7e8afb84": {
+    "en": "Checking account...",
+    "t": "当座預金"
+  },
+  "ui.raw.checking_blessing_access.f965579e": {
+    "en": "Checking blessing access...",
+    "t": "加護のアクセスを確認中..."
+  },
+  "ui.raw.checking_weapon_ownership.99ba1648": {
+    "en": "Checking weapon ownership...",
+    "t": "武器の所有状況を確認中..."
+  },
+  "ui.raw.chill.87e4ba65": {
+    "en": "CHILL",
+    "t": "CHILL.,"
+  },
+  "ui.raw.choose_a_clan_to_see_its_banner_region_and_shino.47bd918f": {
+    "en": "Choose a clan to see its banner, region, and shinobi roster.",
+    "t": "クランを選択すると、そのバナー、地域、忍ロスターが表示されます。"
+  },
+  "ui.raw.choose_both_birth_month_and_birth_year.c97d76a1": {
+    "en": "Choose both birth month and birth year.",
+    "t": "生年月日と生年月日の両方を選択してください。"
+  },
+  "ui.raw.choose_how_the_squad_enters_the_arena.fbd5bd70": {
+    "en": "Choose how the squad enters the arena.",
+    "t": "チームがアリーナに入場する方法を選択します。"
+  },
+  "ui.raw.choose_the_class_youll_deploy_with.a25ecd74": {
+    "en": "Choose the class you'll deploy with",
+    "t": "デプロイするクラスを選択してください"
+  },
+  "ui.raw.choose_your_birth_month_and_year_so_ninja_pvp_ca.4576e4a5": {
+    "en": "Choose your birth month and year so Ninja PvP can keep chat, purchases, and analytics age-appropriate.",
+    "t": "Ninja PvPがチャット、購入、分析を年齢に応じて維持できるように、生年月日を選択してください。"
+  },
+  "ui.raw.choose_your_blessing.b7f7d9ec": {
+    "en": "CHOOSE YOUR BLESSING",
+    "t": "加護を選択"
+  },
+  "ui.raw.choose_your_clan_first_shinobi.b3a1c629": {
+    "en": "Choose your clan first, shinobi.",
+    "t": "まずはクランを選びましょう、忍。"
+  },
+  "ui.raw.choose_your_drop.90394fe8": {
+    "en": "CHOOSE YOUR DROP",
+    "t": "降下地点を選択"
+  },
+  "ui.raw.choose_your_jutsu.a2b625bc": {
+    "en": "CHOOSE YOUR JUTSU",
+    "t": "術を選択"
+  },
+  "ui.raw.choose_your_ninja.9f88e96f": {
+    "en": "CHOOSE YOUR NINJA",
+    "t": "忍者を選択してください"
+  },
+  "ui.raw.circle_closes_in_0.8e87c063": {
+    "en": "CIRCLE CLOSES IN {0}",
+    "t": "サークルはあと {0} で閉じます"
+  },
+  "ui.raw.circle_closes_in_0s.6fb35930": {
+    "en": "CIRCLE CLOSES IN {0}s",
+    "t": "サークルはあと {0} 秒で閉じます"
+  },
+  "ui.raw.circle_closes_soon.7c33175d": {
+    "en": "CIRCLE CLOSES SOON",
+    "t": "サークルはまもなく終了します"
+  },
+  "ui.raw.circle_closing.6d1d7982": {
+    "en": "CIRCLE CLOSING",
+    "t": "サークルを閉じる"
+  },
+  "ui.raw.circle_starting.6b6b4eb7": {
+    "en": "CIRCLE STARTING",
+    "t": "サークルスタート"
+  },
+  "ui.raw.claim.24effc4f": {
+    "en": "CLAIM",
+    "t": "受け取る"
+  },
+  "ui.raw.claim.62e0020f": {
+    "en": "Claim",
+    "t": "獲得"
+  },
+  "ui.raw.claim_reward.f8b23a52": {
+    "en": "CLAIM REWARD",
+    "t": "報酬を受け取る"
+  },
+  "ui.raw.claim_reward.fb367937": {
+    "en": "Claim Reward?",
+    "t": "リワードを獲得"
+  },
+  "ui.raw.claim_rewards_for_reaching_each_level.a6af50cc": {
+    "en": "CLAIM REWARDS FOR REACHING EACH LEVEL",
+    "t": "受け取る REWARDS FOR REACHING EACH レベル"
+  },
+  "ui.raw.claim_the_tier_0_1_reward_2_3_this_can_only_be_c.9558b157": {
+    "en": "Claim the Tier {0} {1} reward — {2} {3}? This can only be claimed once.",
+    "t": "ティア {0}（{1}）の報酬 {2} {3} を受け取りますか？受け取りは一度だけです。"
+  },
+  "ui.raw.claim_xp-ladder_rewards_for_every_level_you_reac.f236bf9b": {
+    "en": "Claim XP-ladder rewards for every level you reach this season.",
+    "t": "今シーズンに到達した各レベルでXPラダー報酬を獲得しよう。"
+  },
+  "ui.raw.claimed.349f828e": {
+    "en": "CLAIMED",
+    "t": "受け取るED"
+  },
+  "ui.raw.claimed.a40057db": {
+    "en": "✓ CLAIMED",
+    "t": "✓ 受取済み"
+  },
+  "ui.raw.claimed_0.254ff247": {
+    "en": "Claimed {0}!",
+    "t": "{0} を受け取りました！"
+  },
+  "ui.raw.claimed_0_1_ryo_2_total.bbb8a76b": {
+    "en": "Claimed {0} — +{1} RYO  ({2} total)",
+    "t": "{0} を受け取り — +{1} リョウ（合計 {2}）"
+  },
+  "ui.raw.claimed_0_1_xp.bfb17a08": {
+    "en": "Claimed {0} — +{1} XP",
+    "t": "{0} を受け取り — +{1} XP"
+  },
+  "ui.raw.claimed_0_cosmetic_unlocked.5513a55f": {
+    "en": "Claimed {0} — cosmetic unlocked!",
+    "t": "{0} を受け取り — コスメティックを解放！"
+  },
+  "ui.raw.claimed_today.f48bd5cb": {
+    "en": "CLAIMED TODAY",
+    "t": "本日受取済み"
+  },
+  "ui.raw.claiming_0.ae2c90f3": {
+    "en": "Claiming {0}…",
+    "t": "{0} を受け取り中…"
+  },
+  "ui.raw.claiming_ad_credit.316cc463": {
+    "en": "Claiming ad credit...",
+    "t": "広告クレジットを受け取り中..."
+  },
+  "ui.raw.claiming_doubled_ryo.9d3ad1a2": {
+    "en": "Claiming doubled Ryo...",
+    "t": "倍増したRyoを受け取り中..."
+  },
+  "ui.raw.claiming_level_0_reward.d3cba3aa": {
+    "en": "Claiming Level {0} reward…",
+    "t": "レベル {0} の報酬を受け取っています…"
+  },
+  "ui.raw.claiming_tier_0_1.b7961cb3": {
+    "en": "Claiming tier {0} ({1})…",
+    "t": "ティア {0}（{1}）を受け取り中…"
+  },
+  "ui.raw.claiming_xp_boost.b3669a8e": {
+    "en": "Claiming XP boost...",
+    "t": "XPブーストを受け取り中..."
+  },
+  "ui.raw.clan.3e76ca9d": {
+    "en": "CLAN",
+    "t": "Clan"
+  },
+  "ui.raw.clan_chat.25a57259": {
+    "en": "CLAN CHAT",
+    "t": "クランチャット"
+  },
+  "ui.raw.clan_chat_is_offline_reconnecting.1b6c879b": {
+    "en": "Clan chat is offline — reconnecting.",
+    "t": "クランチャットはオフラインです—再接続しています。"
+  },
+  "ui.raw.clan_created.69c3344d": {
+    "en": "Clan created.",
+    "t": "クランを作成しました。"
+  },
+  "ui.raw.clan_created_createresultcost_ryo_spent.312e37c9": {
+    "en": "Clan created. {createResult.cost} Ryo spent.",
+    "t": "クランが作成されました。{createResult.cost}リョウが費やしました。"
+  },
+  "ui.raw.clan_created_first_creation_was_free.abf38749": {
+    "en": "Clan created. First creation was free.",
+    "t": "クランが作成されました。最初の作成は無料でした。"
+  },
+  "ui.raw.clan_created_resultcost_ryo_spent.1a11a5ad": {
+    "en": "Clan created. {result.cost} Ryo spent.",
+    "t": "クランが作成されました。{result.cost}リョウが消費しました。"
+  },
+  "ui.raw.clan_forged_createresultcost_ryo_spent.23a7b5c2": {
+    "en": "Clan forged. {createResult.cost} Ryo spent.",
+    "t": "クランが鍛造されました。{createResult.cost}リョウが費やしました。"
+  },
+  "ui.raw.clan_forged_the_first_charter_was_free.3d0ce8d7": {
+    "en": "Clan forged. The first charter was free.",
+    "t": "クランが偽造されました。最初の憲章は無料でした。"
+  },
+  "ui.raw.clan_goals_are_unavailable_right_now.331a400f": {
+    "en": "Clan goals are unavailable right now.",
+    "t": "クランゴールは現在利用できません。"
+  },
+  "ui.raw.clan_invitation.e5a291b8": {
+    "en": "CLAN INVITATION",
+    "t": "クラン招待状"
+  },
+  "ui.raw.clan_invitations.69ebb4f1": {
+    "en": "CLAN INVITATIONS",
+    "t": "クラン招待"
+  },
+  "ui.raw.clan_leader.f34e1512": {
+    "en": "CLAN LEADER",
+    "t": "クランリーダー"
+  },
+  "ui.raw.clan_name.4a5a5684": {
+    "en": "CLAN NAME",
+    "t": "クラン名"
+  },
+  "ui.raw.clan_name.8d91e944": {
+    "en": "Clan Name",
+    "t": "Clan名"
+  },
+  "ui.raw.clan_name.dbe3564": {
+    "en": "Clan name",
+    "t": "Clan名"
+  },
+  "ui.raw.clan_name_required.20dc5351": {
+    "en": "CLAN NAME required.",
+    "t": "クラン名が必要です。"
+  },
+  "ui.raw.clan_name_required.6572c2b1": {
+    "en": "Clan name required.",
+    "t": "名前が必要です。"
+  },
+  "ui.raw.clan_perks.b3c33acc": {
+    "en": "CLAN PERKS",
+    "t": "クラン特典"
+  },
+  "ui.raw.clan_rank.c279a2c5": {
+    "en": "CLAN RANK",
+    "t": "クランランク"
+  },
+  "ui.raw.clan_search_unavailable_check_your_connection.25aa946a": {
+    "en": "Clan search unavailable — check your connection.",
+    "t": "クラン検索を利用できません。接続を確認してください。"
+  },
+  "ui.raw.clan_tag.5b0ffaed": {
+    "en": "Clan tag",
+    "t": "クランタグ"
+  },
+  "ui.raw.clan_tag.985dc36d": {
+    "en": "CLAN TAG",
+    "t": "クランタグ"
+  },
+  "ui.raw.clan_unavailable_check_your_connection.ecc9a5c": {
+    "en": "Clan unavailable — check your connection.",
+    "t": "クランを利用できません。接続を確認してください。"
+  },
+  "ui.raw.class.1307e4df": {
+    "en": "CLASS",
+    "t": "クラス"
+  },
+  "ui.raw.class_1.245c57d4": {
+    "en": "CLASS 1",
+    "t": "クラス1"
+  },
+  "ui.raw.class_2.275c5c8d": {
+    "en": "CLASS 2",
+    "t": "(Class 2)"
+  },
+  "ui.raw.class_3.265c5afa": {
+    "en": "CLASS 3",
+    "t": "クラス3"
+  },
+  "ui.raw.class_4.215c531b": {
+    "en": "CLASS 4",
+    "t": "クラス4"
+  },
+  "ui.raw.class_5.205c5188": {
+    "en": "CLASS 5",
+    "t": "クラス5"
+  },
+  "ui.raw.clear.4a57fc2": {
+    "en": "Clear",
+    "t": "クリア"
+  },
+  "ui.raw.clear_the_nodes_that_depend_on_this_one_first.2f3771d2": {
+    "en": "Clear the nodes that depend on this one first.",
+    "t": "先にこのノードに依存するノードを解除してください。"
+  },
+  "ui.raw.close.8f96a703": {
+    "en": "CLOSE",
+    "t": "閉じる"
+  },
+  "ui.raw.close.cd86acc3": {
+    "en": "Close",
+    "t": "閉じる"
+  },
+  "ui.raw.code.bef6a878": {
+    "en": "CODE —",
+    "t": "コード —"
+  },
+  "ui.raw.code_0.5a744abe": {
+    "en": "CODE  {0}",
+    "t": "コード {0}"
+  },
+  "ui.raw.code_0_1.58fb3fa2": {
+    "en": "CODE  {0}  ·  {1}",
+    "t": "コード  {0}  ·  {1}"
+  },
+  "ui.raw.code_copied_send_it_to_a_friend_then_create_the_.9f145e1e": {
+    "en": "Code copied — send it to a friend, then create the match.",
+    "t": "コードがコピーされました—友達に送信してから、マッチングを作成します。"
+  },
+  "ui.raw.codex.7d3781c4": {
+    "en": "CODEX",
+    "t": "コーデックス"
+  },
+  "ui.raw.codex_opens_from_the_main_menu.f2413be2": {
+    "en": "Codex opens from the main menu.",
+    "t": "コーデックスはメインメニューから開きます。"
+  },
+  "ui.raw.collect_0_cosmetics_in_the_locker.6eded897": {
+    "en": "Collect {0} cosmetics in the Locker.",
+    "t": "ロッカーでアクセサリーを {0} 個集める。"
+  },
+  "ui.raw.collect_1_cosmetic_in_the_locker.5c36360d": {
+    "en": "Collect 1 cosmetic in the Locker.",
+    "t": "ロッカーでアクセサリーを1個集める。"
+  },
+  "ui.raw.colorblind_mode.7acccf42": {
+    "en": "Colorblind Mode",
+    "t": "色覚サポート"
+  },
+  "ui.raw.combat_record.548f5722": {
+    "en": "COMBAT RECORD",
+    "t": "戦闘記録"
+  },
+  "ui.raw.coming_soon.5ee423d9": {
+    "en": "COMING SOON",
+    "t": "近日 登場"
+  },
+  "ui.raw.coming_soon.f47ca99": {
+    "en": "Coming Soon",
+    "t": "近日公開"
+  },
+  "ui.raw.community_goal.299f0705": {
+    "en": "Community Goal",
+    "t": "コミュニティ目標"
+  },
+  "ui.raw.community_goal.f1759d65": {
+    "en": "COMMUNITY GOAL",
+    "t": "コミュニティの目標"
+  },
+  "ui.raw.complete.628ea1a2": {
+    "en": "Complete",
+    "t": "完了"
+  },
+  "ui.raw.complete_0_matches_in_any_mode.a0486a35": {
+    "en": "Complete {0} matches in any mode.",
+    "t": "いずれかのモードで {0} マッチを完了する。"
+  },
+  "ui.raw.complete_1_match_in_any_mode.3904a4da": {
+    "en": "Complete 1 match in any mode.",
+    "t": "いずれかのモードでマッチを1回完了する。"
+  },
+  "ui.raw.completion_bonus.718cc9a4": {
+    "en": "Completion bonus",
+    "t": "完了ボーナス"
+  },
+  "ui.raw.confirm.3d9f12f": {
+    "en": "CONFIRM",
+    "t": "確認"
+  },
+  "ui.raw.confirm_purchase.54635c6a": {
+    "en": "CONFIRM PURCHASE",
+    "t": "購入を確定する"
+  },
+  "ui.raw.connecting.dee68c33": {
+    "en": "Connecting…",
+    "t": "接続中…"
+  },
+  "ui.raw.connection_failed_0_tap_retry.f5a7da3b": {
+    "en": "Connection failed: {0}. Tap RETRY.",
+    "t": "接続に失敗しました: {0}。再試行をタップ。"
+  },
+  "ui.raw.connection_hiccup_retrying_in_a_moment.6415013f": {
+    "en": "Connection hiccup — retrying in a moment…",
+    "t": "接続のしゃっくり—しばらくしてから再試行しています..."
+  },
+  "ui.raw.connection_lost.26bdb9a9": {
+    "en": "CONNECTION LOST",
+    "t": "接続が切断されました"
+  },
+  "ui.raw.continue.71395504": {
+    "en": "CONTINUE",
+    "t": "続ける"
+  },
+  "ui.raw.continue_as_guest.896334bc": {
+    "en": "CONTINUE AS GUEST",
+    "t": "ゲストとして続行"
+  },
+  "ui.raw.continue_with_0.b6727986": {
+    "en": "Continue with {0}",
+    "t": "{0} で続行"
+  },
+  "ui.raw.continue_with_apple.fcfa8cf4": {
+    "en": "Continue with Apple",
+    "t": "Appleで続行"
+  },
+  "ui.raw.continue_with_discord.7adbc28c": {
+    "en": "Continue with Discord",
+    "t": "Discordで続行"
+  },
+  "ui.raw.continue_with_google.1ef2c91b": {
+    "en": "Continue with Google",
+    "t": "Googleで続行"
+  },
+  "ui.raw.continue_with_portal.9cff189a": {
+    "en": "Continue with Portal",
+    "t": "ポータルで続ける"
+  },
+  "ui.raw.contract.a7aa5b03": {
+    "en": "CONTRACT",
+    "t": "契約"
+  },
+  "ui.raw.contracts.412dbef0": {
+    "en": "CONTRACTS",
+    "t": "契約"
+  },
+  "ui.raw.contracts.47091bf0": {
+    "en": "Contracts",
+    "t": "契約"
+  },
+  "ui.raw.control_opacity.2c166eab": {
+    "en": "Control Opacity",
+    "t": "不透明度の制御"
+  },
+  "ui.raw.control_size.d8b5d03": {
+    "en": "Control Size",
+    "t": "コントロールサイズ"
+  },
+  "ui.raw.controller_disconnected.49965870": {
+    "en": "CONTROLLER DISCONNECTED",
+    "t": "コントローラーが切断されました"
+  },
+  "ui.raw.controls.bce611d7": {
+    "en": "CONTROLS",
+    "t": "コントロール"
+  },
+  "ui.raw.controls.f6f22637": {
+    "en": "Controls",
+    "t": "操作"
+  },
+  "ui.raw.controls_aim.d773ae28": {
+    "en": "Controls & Aim",
+    "t": "操作と照準"
+  },
+  "ui.raw.copy.22b51f44": {
+    "en": "COPY",
+    "t": "コピー"
+  },
+  "ui.raw.copy_invite_link.a7c3b223": {
+    "en": "Copy invite link",
+    "t": "招待リンク"
+  },
+  "ui.raw.copy_invite_link.d1639803": {
+    "en": "COPY INVITE LINK",
+    "t": "招待リンク"
+  },
+  "ui.raw.copy_link.fec4763c": {
+    "en": "COPY LINK",
+    "t": "リンクをコピー"
+  },
+  "ui.raw.cosmetic.212b4886": {
+    "en": "COSMETIC",
+    "t": "化粧品"
+  },
+  "ui.raw.cosmetic_only_no_effect_on_stats_or_hitboxes.45735397": {
+    "en": "Cosmetic only — no effect on stats or hitboxes.",
+    "t": "見た目のみ — ステータスやヒットボックスには影響しません。"
+  },
+  "ui.raw.cosmetics_collector_milestone.82df2cbc": {
+    "en": "Cosmetics collector milestone.",
+    "t": "化粧品コレクターマイルストーン。"
+  },
+  "ui.raw.cosmetics_effects_and_arena_style.909cbc1c": {
+    "en": "Cosmetics, effects, and arena style.",
+    "t": "コスメ、エフェクト、アリーナスタイル。"
+  },
+  "ui.raw.cosmetics_open_from_the_locker.fd1aadba": {
+    "en": "Cosmetics open from the Locker.",
+    "t": "コスメはロッカーから開きます。"
+  },
+  "ui.raw.could_not_claim_reward_try_again.e5b13a57": {
+    "en": "Could not claim reward — try again.",
+    "t": "報酬を請求できませんでした - もう一度お試しください。"
+  },
+  "ui.raw.could_not_claim_try_again.28ba0578": {
+    "en": "Could not claim — try again.",
+    "t": "請求できませんでした。もう一度お試しください。"
+  },
+  "ui.raw.could_not_forge_the_invite_scroll.17fa5ac9": {
+    "en": "Could not forge the invite scroll.",
+    "t": "招待状のスクロールを偽造できませんでした。"
+  },
+  "ui.raw.could_not_load_profile_to_save_taijutsu.38a23833": {
+    "en": "Could not load profile to save taijutsu.",
+    "t": "体術を保存するためのプロフィールを読み込めませんでした。"
+  },
+  "ui.raw.could_not_load_your_classes.f980ae2e": {
+    "en": "Could not load your classes.",
+    "t": "クラスをロードできませんでした。"
+  },
+  "ui.raw.could_not_refresh_blessing_access.d5984a89": {
+    "en": "Could not refresh blessing access.",
+    "t": "加護のアクセスを更新できませんでした。"
+  },
+  "ui.raw.could_not_refresh_weapon_ownership.97ab9e79": {
+    "en": "Could not refresh weapon ownership.",
+    "t": "武器の所有状況を更新できませんでした。"
+  },
+  "ui.raw.could_not_save_name.8579790f": {
+    "en": "Could not save name.",
+    "t": "名前を保存できませんでした。"
+  },
+  "ui.raw.could_not_save_selected_class_try_again.6fc201fa": {
+    "en": "Could not save selected class. Try again.",
+    "t": "選択したクラスを保存できませんでした。もう一度やり直してください。"
+  },
+  "ui.raw.could_not_unlink_labeltoupperinvariant.aa7574b4": {
+    "en": "COULD NOT UNLINK {label.ToUpperInvariant()}",
+    "t": "{label.ToUpperInvariant ()}のリンクを解除できませんでした"
+  },
+  "ui.raw.couldnt_block_player.d4ee7f27": {
+    "en": "Couldn't block player.",
+    "t": "プレイヤーをブロックできませんでした。"
+  },
+  "ui.raw.couldnt_create_a_party.94451828": {
+    "en": "Couldn't create a party.",
+    "t": "パーティーを作成できませんでした。"
+  },
+  "ui.raw.couldnt_create_clan.397d544f": {
+    "en": "Couldn't create clan.",
+    "t": "クランを作成できませんでした。"
+  },
+  "ui.raw.couldnt_create_the_party_try_again.5822a92b": {
+    "en": "Couldn't create the party — try again.",
+    "t": "パーティーを作成できませんでした。もう一度お試しください。"
+  },
+  "ui.raw.couldnt_create_the_private_match.13cf6256": {
+    "en": "Couldn't create the private match.",
+    "t": "プライベートマッチを作成できませんでした。"
+  },
+  "ui.raw.couldnt_create_the_private_match_try_again.b21552cd": {
+    "en": "Couldn't create the private match — try again.",
+    "t": "プライベートマッチを作成できませんでした。もう一度お試しください。"
+  },
+  "ui.raw.couldnt_join_clan.66e21bb": {
+    "en": "Couldn't join clan.",
+    "t": "クランに参加できませんでした。"
+  },
+  "ui.raw.couldnt_join_that_party.8073b2a0": {
+    "en": "Couldn't join that party.",
+    "t": "そのパーティーには参加できませんでした。"
+  },
+  "ui.raw.couldnt_join_the_private_match.13cf84e2": {
+    "en": "Couldn't join the private match.",
+    "t": "プライベートマッチに参加できませんでした。"
+  },
+  "ui.raw.couldnt_leave_clan.cf2f54a": {
+    "en": "Couldn't leave clan.",
+    "t": "クランを脱退できませんでした。"
+  },
+  "ui.raw.couldnt_link_the_email_try_again.66903c09": {
+    "en": "Couldn't link the email. Try again.",
+    "t": "メールをリンクできませんでした。もう一度お試しください。"
+  },
+  "ui.raw.couldnt_load_the_main_menu_retrying.c6895f22": {
+    "en": "Couldn't load the main menu — retrying…",
+    "t": "メインメニューを読み込めませんでした。再試行しています…"
+  },
+  "ui.raw.couldnt_load_try_again.af07f48a": {
+    "en": "Couldn't load — try again.",
+    "t": "読み込めませんでした。もう一度お試しください。"
+  },
+  "ui.raw.couldnt_open_message.7d911740": {
+    "en": "Couldn't open message.",
+    "t": "メッセージを開けませんでした。"
+  },
+  "ui.raw.couldnt_save_restored_your_last_saved_look.8e4448df": {
+    "en": "Couldn't save — restored your last saved look.",
+    "t": "保存できませんでした。最後に保存した見た目に戻しました。"
+  },
+  "ui.raw.couldnt_save_the_name_try_again.bd31df4b": {
+    "en": "Couldn't save the name — try again.",
+    "t": "名前を保存できませんでした — もう一度お試しください。"
+  },
+  "ui.raw.couldnt_send_friend_request.caafc13e": {
+    "en": "Couldn't send friend request.",
+    "t": "フレンドリクエストを送信できませんでした。"
+  },
+  "ui.raw.couldnt_send_invite.4cdb8936": {
+    "en": "Couldn't send invite.",
+    "t": "招待状を送信できませんでした。"
+  },
+  "ui.raw.couldnt_unblock_player.40e70db6": {
+    "en": "Couldn't unblock player.",
+    "t": "プレイヤーのブロックを解除できませんでした。"
+  },
+  "ui.raw.couldnt_unlock_the_premium_pass_check_your_ryo_b.6b6ad1ca": {
+    "en": "Couldn't unlock the premium pass — check your Ryo balance and connection.",
+    "t": "プレミアムパスをアンロックできませんでした。Ryo残高と接続を確認してください。"
+  },
+  "ui.raw.couldnt_unlock_the_premium_pass_check_your_shard.e2a6e13c": {
+    "en": "Couldn't unlock the premium pass — check your Shard balance and connection.",
+    "t": "プレミアムパスを解除できませんでした。シャード残高と接続を確認してください。"
+  },
+  "ui.raw.counter.7a36fbc6": {
+    "en": "COUNTER!",
+    "t": "反撃！"
+  },
+  "ui.raw.courtyard.8fdb3648": {
+    "en": "COURTYARD",
+    "t": "中庭"
+  },
+  "ui.raw.crack.de4e40c1": {
+    "en": "CRACK",
+    "t": "クラック"
+  },
+  "ui.raw.crazygames.28c81d": {
+    "en": "CrazyGames",
+    "t": "CrazyGames"
+  },
+  "ui.raw.crazygames_friend.6283dcb": {
+    "en": "CrazyGames friend",
+    "t": "CrazyGamesフレンド"
+  },
+  "ui.raw.create.990de47d": {
+    "en": "Create",
+    "t": "作成"
+  },
+  "ui.raw.create.c19230dd": {
+    "en": "CREATE",
+    "t": "作成"
+  },
+  "ui.raw.create_a_party_or_join_a_friends_by_code.bf93e48c": {
+    "en": "Create a party or join a friend's by code.",
+    "t": "パーティーを作成したり、コードで友達に参加したりできます。"
+  },
+  "ui.raw.create_account.7e3faf22": {
+    "en": "CREATE ACCOUNT",
+    "t": "アカウントを作成"
+  },
+  "ui.raw.create_clan.e98b7fa7": {
+    "en": "CREATE CLAN",
+    "t": "クラン作成"
+  },
+  "ui.raw.create_match.2990f960": {
+    "en": "CREATE MATCH",
+    "t": "マッチを作成"
+  },
+  "ui.raw.create_party.99f0cd9": {
+    "en": "CREATE PARTY",
+    "t": "パーティー作成"
+  },
+  "ui.raw.creating_clan.1b2e4b3c": {
+    "en": "Creating clan...",
+    "t": "クラン作成中..."
+  },
+  "ui.raw.creating_friends_room.f8269648": {
+    "en": "Creating friends room...",
+    "t": "フレンドルームを作成しています..."
+  },
+  "ui.raw.creating_party.13cf83ac": {
+    "en": "Creating party...",
+    "t": "パーティーを作成しています..."
+  },
+  "ui.raw.creating_party.a4a5edb8": {
+    "en": "Creating party…",
+    "t": "パーティー作成中…"
+  },
+  "ui.raw.creating_private_match.61386f06": {
+    "en": "Creating private match…",
+    "t": "プライベートマッチを作成しています…"
+  },
+  "ui.raw.crest.5281119a": {
+    "en": "crest.",
+    "t": "CRESTシンドローム"
+  },
+  "ui.raw.crest.7bfe9d70": {
+    "en": "CREST",
+    "t": "CRESTシンドローム"
+  },
+  "ui.raw.crest_color.38441427": {
+    "en": "CREST COLOR",
+    "t": "紋章の色"
+  },
+  "ui.raw.crest_glyph.8d2fc6fe": {
+    "en": "CREST GLYPH",
+    "t": "クレストグリフ"
+  },
+  "ui.raw.crosshair_style.1d6505aa": {
+    "en": "Crosshair Style",
+    "t": "クロスヘアスタイル"
+  },
+  "ui.raw.ctf_ally_has_the_flag.codex02": {
+    "en": "ALLY HAS THE FLAG",
+    "t": "味方が旗を保持"
+  },
+  "ui.raw.ctf_blue_flag_dropped.codex13": {
+    "en": "BLUE FLAG DROPPED",
+    "t": "青の旗が落下"
+  },
+  "ui.raw.ctf_blue_flag_returned.codex15": {
+    "en": "BLUE FLAG RETURNED",
+    "t": "青の旗が帰還"
+  },
+  "ui.raw.ctf_blue_flag_taken.codex11": {
+    "en": "BLUE FLAG TAKEN",
+    "t": "青の旗を奪取"
+  },
+  "ui.raw.ctf_blue_team_scored.codex17": {
+    "en": "BLUE TEAM SCORED",
+    "t": "青チームが得点"
+  },
+  "ui.raw.ctf_enemy_captured_the_flag.codex10": {
+    "en": "ENEMY CAPTURED THE FLAG",
+    "t": "敵が旗をキャプチャ"
+  },
+  "ui.raw.ctf_enemy_flag_dropped.codex05": {
+    "en": "ENEMY FLAG DROPPED",
+    "t": "敵の旗が落下"
+  },
+  "ui.raw.ctf_enemy_flag_returned.codex07": {
+    "en": "ENEMY FLAG RETURNED",
+    "t": "敵の旗が帰還"
+  },
+  "ui.raw.ctf_enemy_took_your_flag.codex03": {
+    "en": "ENEMY TOOK YOUR FLAG",
+    "t": "敵が自軍の旗を奪取"
+  },
+  "ui.raw.ctf_first_to_0.68daf2e6": {
+    "en": "CTF / FIRST TO {0}",
+    "t": "{0} へのCTF/FIRST"
+  },
+  "ui.raw.ctf_red_flag_dropped.codex14": {
+    "en": "RED FLAG DROPPED",
+    "t": "赤の旗が落下"
+  },
+  "ui.raw.ctf_red_flag_returned.codex16": {
+    "en": "RED FLAG RETURNED",
+    "t": "赤の旗が帰還"
+  },
+  "ui.raw.ctf_red_flag_taken.codex12": {
+    "en": "RED FLAG TAKEN",
+    "t": "赤の旗を奪取"
+  },
+  "ui.raw.ctf_red_team_scored.codex18": {
+    "en": "RED TEAM SCORED",
+    "t": "赤チームが得点"
+  },
+  "ui.raw.ctf_wins.d09b244b": {
+    "en": "CTF wins",
+    "t": "CTFの勝利"
+  },
+  "ui.raw.ctf_wins.ded594b": {
+    "en": "CTF WINS",
+    "t": "CTF勝利数"
+  },
+  "ui.raw.ctf_you_captured_the_flag.codex08": {
+    "en": "YOU CAPTURED THE FLAG",
+    "t": "旗をキャプチャ"
+  },
+  "ui.raw.ctf_you_took_the_flag.codex01": {
+    "en": "YOU TOOK THE FLAG",
+    "t": "旗を奪取"
+  },
+  "ui.raw.ctf_your_flag_dropped.codex04": {
+    "en": "YOUR FLAG DROPPED",
+    "t": "自軍の旗が落下"
+  },
+  "ui.raw.ctf_your_flag_returned.codex06": {
+    "en": "YOUR FLAG RETURNED",
+    "t": "自軍の旗が帰還"
+  },
+  "ui.raw.ctf_your_team_captured_the_flag.codex09": {
+    "en": "YOUR TEAM CAPTURED THE FLAG",
+    "t": "味方チームが旗をキャプチャ"
+  },
+  "ui.raw.ctrl_b.ed771ddb": {
+    "en": "Ctrl / B",
+    "t": "Ctrl / B"
+  },
+  "ui.raw.currency.146f2256": {
+    "en": "Currency",
+    "t": "通貨"
+  },
+  "ui.raw.currency_shop.76cd12fe": {
+    "en": "CURRENCY SHOP",
+    "t": "通貨ショップ"
+  },
+  "ui.raw.currencyname_packs_will_be_available_in_a_future.674450c5": {
+    "en": "{currencyName} packs will be available in a future update. Stay tuned!",
+    "t": "{currencyName}パックは今後のアップデートで登場予定です。お楽しみに！"
+  },
+  "ui.raw.current_rank.748f6c28": {
+    "en": "CURRENT RANK",
+    "t": "現在のランク"
+  },
+  "ui.raw.customization.407d3d16": {
+    "en": "CUSTOMIZATION",
+    "t": "カスタマイズ"
+  },
+  "ui.raw.customize.d67a0838": {
+    "en": "CUSTOMIZE",
+    "t": "カスタマイズ"
+  },
+  "ui.raw.cycle.3f9f1551": {
+    "en": "CYCLE",
+    "t": "切り替え"
+  },
+  "ui.raw.daily.67ced03e": {
+    "en": "DAILY",
+    "t": "デイリー"
+  },
+  "ui.raw.daily_ad_rewards_reached.7a0544a9": {
+    "en": "Daily ad rewards reached.",
+    "t": "広告報酬の1日上限に達しました。"
+  },
+  "ui.raw.daily_challenges.4b70ef98": {
+    "en": "Daily Challenges",
+    "t": "デイリーチャレンジ"
+  },
+  "ui.raw.daily_limit.17901bc9": {
+    "en": "DAILY LIMIT",
+    "t": "1日上限"
+  },
+  "ui.raw.daily_login_reward_already_doubled.18446ea9": {
+    "en": "Daily login reward already doubled.",
+    "t": "デイリーログイン報酬はすでに倍増済みです。"
+  },
+  "ui.raw.daily_login_reward_is_not_ready.97b99942": {
+    "en": "Daily login reward is not ready.",
+    "t": "デイリーログイン報酬はまだ準備できていません。"
+  },
+  "ui.raw.daily_quests.95d34bc5": {
+    "en": "DAILY QUESTS",
+    "t": "デイリークエスト"
+  },
+  "ui.raw.daily_quests_unavailable_check_your_connection.a400c6e4": {
+    "en": "Daily quests unavailable — check your connection.",
+    "t": "デイリークエストは利用できません — 接続を確認してください。"
+  },
+  "ui.raw.daily_reward.45a637a5": {
+    "en": "DAILY REWARD",
+    "t": "毎日の報酬"
+  },
+  "ui.raw.daily_rotation.ae9d2e68": {
+    "en": "DAILY ROTATION",
+    "t": "デイリーローテーション"
+  },
+  "ui.raw.daily_ryo_ad_reward_already_claimed.a64cfe9": {
+    "en": "Daily Ryo ad reward already claimed.",
+    "t": "デイリーリョウ広告報酬はすでに受け取っています。"
+  },
+  "ui.raw.damage.2df7d460": {
+    "en": "Damage",
+    "t": "ダメージ"
+  },
+  "ui.raw.damage.c4d55280": {
+    "en": "DAMAGE",
+    "t": "ダメージ"
+  },
+  "ui.raw.dash.68597615": {
+    "en": "Dash",
+    "t": "ステップ"
+  },
+  "ui.raw.dash.ad102575": {
+    "en": "DASH",
+    "t": "ダッシュ"
+  },
+  "ui.raw.data_deletion.7e0e8b73": {
+    "en": "DATA & DELETION",
+    "t": "データと削除"
+  },
+  "ui.raw.day_0_streak.35718be7": {
+    "en": "Day {0} streak",
+    "t": "{0}日連続"
+  },
+  "ui.raw.day_1_streak.ccb363c": {
+    "en": "Day 1 streak",
+    "t": "1日目連続記録"
+  },
+  "ui.raw.day_1_streak_welcome.74dc0e8f": {
+    "en": "Day 1 streak — welcome!",
+    "t": "1日目の連続 — ようこそ！"
+  },
+  "ui.raw.dealing_damage_fills_your_heat_meter.cfd9d2cc": {
+    "en": "Dealing damage fills your HEAT meter.",
+    "t": "ダメージを与えると、HEAT メーターが増加します。"
+  },
+  "ui.raw.deaths.84147b1a": {
+    "en": "DEATHS",
+    "t": "デス"
+  },
+  "ui.raw.deaths.dbaad9ba": {
+    "en": "Deaths",
+    "t": "デス"
+  },
+  "ui.raw.decline.58eaef39": {
+    "en": "Decline",
+    "t": "拒否"
+  },
+  "ui.raw.decline.f4612a79": {
+    "en": "DECLINE",
+    "t": "却下"
+  },
+  "ui.raw.defeat.e0a14de": {
+    "en": "DEFEAT",
+    "t": "敗北"
+  },
+  "ui.raw.defense.9f223573": {
+    "en": "DEFENSE",
+    "t": "防御"
+  },
+  "ui.raw.deflect.43fee360": {
+    "en": "DEFLECT",
+    "t": "弾き返し"
+  },
+  "ui.raw.delete_account.d2c7a861": {
+    "en": "DELETE ACCOUNT",
+    "t": "アカウントを削除"
+  },
+  "ui.raw.deletion_requests_enter_a_grace_window_before_a_.e35d6651": {
+    "en": "Deletion requests enter a grace window before a trusted purge job or operator fulfills them.",
+    "t": "削除要求は、信頼できるパージジョブまたはオペレータが実行する前にグレースウィンドウに入ります。"
+  },
+  "ui.raw.deploy.ece32e3e": {
+    "en": "DEPLOY",
+    "t": "出撃"
+  },
+  "ui.raw.deploying_to.b3b095cb": {
+    "en": "DEPLOYING TO",
+    "t": "導入先"
+  },
+  "ui.raw.deployment_0s.b4a63a0d": {
+    "en": "DEPLOYMENT {0}s",
+    "t": "展開 {0} 秒"
+  },
+  "ui.raw.dev.5a0f18dc": {
+    "en": "DEV",
+    "t": "DEV"
+  },
+  "ui.raw.direct_messages.5bf480e0": {
+    "en": "DIRECT MESSAGES",
+    "t": "ダイレクトメッセージ"
+  },
+  "ui.raw.direct_messages_not_available_yet.ff02766": {
+    "en": "Direct messages not available yet.",
+    "t": "ダイレクトメッセージはまだ利用できません。"
+  },
+  "ui.raw.dis.6f19c747": {
+    "en": "DIS",
+    "t": "DIS"
+  },
+  "ui.raw.disband.5d890688": {
+    "en": "DISBAND",
+    "t": "解散"
+  },
+  "ui.raw.disband_party.f43ca8f9": {
+    "en": "DISBAND PARTY?",
+    "t": "パーティーを解散?"
+  },
+  "ui.raw.discord.c839636f": {
+    "en": "Discord",
+    "t": "Discord"
+  },
+  "ui.raw.discord_sign-in_cancelled.cc495fd7": {
+    "en": "Discord sign-in cancelled.",
+    "t": "Discord サインインをキャンセルしました。"
+  },
+  "ui.raw.discord_sign-in_failed_try_again.435b734a": {
+    "en": "Discord sign-in failed. Try again.",
+    "t": "Discord サインインに失敗しました。もう一度お試しください。"
+  },
+  "ui.raw.discord_sign-in_is_not_configured_in_this_build.35b4586c": {
+    "en": "Discord sign-in is not configured in this build.",
+    "t": "このビルドではDiscordサインインが設定されていません。"
+  },
+  "ui.raw.discover.af0e77ce": {
+    "en": "DISCOVER",
+    "t": "発見"
+  },
+  "ui.raw.discover_clans.9c56e08f": {
+    "en": "Discover Clans",
+    "t": "クランを探索"
+  },
+  "ui.raw.display.f84f1635": {
+    "en": "DISPLAY",
+    "t": "表示"
+  },
+  "ui.raw.dive.3387f3d7": {
+    "en": "DIVE",
+    "t": "急降下"
+  },
+  "ui.raw.dmg.7b22d487": {
+    "en": "DMG",
+    "t": "ダメージ"
+  },
+  "ui.raw.dojo.2618dfaf": {
+    "en": "DOJO",
+    "t": "道場"
+  },
+  "ui.raw.done.100e2fb1": {
+    "en": "DONE",
+    "t": "完了"
+  },
+  "ui.raw.double-tap_a_movement_key.23cef173": {
+    "en": "Double-tap a movement key",
+    "t": "移動キーを2回連続で押します"
+  },
+  "ui.raw.double_it_watch_ad.7be8ea03": {
+    "en": "DOUBLE IT — WATCH AD",
+    "t": "倍増 — 広告を見る"
+  },
+  "ui.raw.double_kill.b1426b1b": {
+    "en": "DOUBLE KILL!",
+    "t": "ダブルキル!"
+  },
+  "ui.raw.double_ryo_reward_failed.802cfb8c": {
+    "en": "Double Ryo reward failed.",
+    "t": "Ryo倍増報酬に失敗しました。"
+  },
+  "ui.raw.double_your_ryo_-_watch_ad.dff23dee": {
+    "en": "DOUBLE YOUR RYO - WATCH AD",
+    "t": "Ryoを倍増 - 広告を見る"
+  },
+  "ui.raw.doubled.d85f301f": {
+    "en": "DOUBLED!",
+    "t": "倍増完了！"
+  },
+  "ui.raw.down.26d5fb55": {
+    "en": "DOWN",
+    "t": "ダウン"
+  },
+  "ui.raw.drag_the_right_side_to_aim.33e0bf9b": {
+    "en": "Drag the right side to aim",
+    "t": "右側をドラッグして狙いを定めます"
+  },
+  "ui.raw.drag_to_rotate_360_preview.2fa79837": {
+    "en": "DRAG TO ROTATE · 360° PREVIEW",
+    "t": "ドラッグで回転 · 360°プレビュー"
+  },
+  "ui.raw.drag_to_rotate_360_preview.32fbfcc1": {
+    "en": "DRAG TO ROTATE · 360 PREVIEW",
+    "t": "ドラッグして回転・360 度プレビュー"
+  },
+  "ui.raw.dragon.76bd901e": {
+    "en": "DRAGON",
+    "t": "ドラゴン"
+  },
+  "ui.raw.dragon_exits_in_0s.614d2a9": {
+    "en": "DRAGON EXITS IN {0}s",
+    "t": "ドラゴンは {0} 秒後に終了します"
+  },
+  "ui.raw.draw.51a7d193": {
+    "en": "DRAW",
+    "t": "引き分け"
+  },
+  "ui.raw.draw_bonus.8d9a49a8": {
+    "en": "Draw bonus",
+    "t": "引き分けボーナス"
+  },
+  "ui.raw.draw_your_melee_weapon_your_attack_button_now_sw.54f63f7f": {
+    "en": "Draw your melee weapon. Your attack button now swings the blade.",
+    "t": "近接武器を抜きます。攻撃ボタンで刀を振れるようになります。"
+  },
+  "ui.raw.drop_in_loot_up_last_ninja_standing_the_ring_kee.90326f20": {
+    "en": "Drop in, loot up, last ninja standing. The ring keeps closing.",
+    "t": "降下し、装備を整え、最後の一人を目指せ。リングは閉じ続ける。"
+  },
+  "ui.raw.drop_now.67016bdc": {
+    "en": "DROP NOW",
+    "t": "今すぐ降下"
+  },
+  "ui.raw.dummy_down.b58a2d31": {
+    "en": "DUMMY DOWN",
+    "t": "ダミーダウン"
+  },
+  "ui.raw.duo.72e830c7": {
+    "en": "DUO",
+    "t": "二人組 [ふたりぐみ]"
+  },
+  "ui.raw.duos.778478fc": {
+    "en": "DUOS",
+    "t": "デュオ"
+  },
+  "ui.raw.earn_0_lifetime_eliminations_to_claim_this_tier.6a51bd47": {
+    "en": "Earn {0} lifetime eliminations to claim this tier.",
+    "t": "通算 {0} 回のエリミネーションを達成してこのティアを獲得しよう。"
+  },
+  "ui.raw.earn_1_lifetime_elimination_to_claim_this_tier.b662e423": {
+    "en": "Earn 1 lifetime elimination to claim this tier.",
+    "t": "生涯除外を1回獲得して、このティアを取得しましょう。"
+  },
+  "ui.raw.earn_this_by_ranking_up_your_battle_pass.5a9b00cb": {
+    "en": "Earn this by ranking up your battle pass.",
+    "t": "バトルパスをランクアップして獲得しましょう。"
+  },
+  "ui.raw.earned.ea9dea66": {
+    "en": "EARNED",
+    "t": "獲得"
+  },
+  "ui.raw.earth_o-kuni-nushi.28d381eb": {
+    "en": "EARTH / O-KUNI-NUSHI",
+    "t": "EARTH/O - KUNI - NUSHI"
+  },
+  "ui.raw.earth_offensive.6103f8ed": {
+    "en": "EARTH / OFFENSIVE",
+    "t": "アース/オフェンス"
+  },
+  "ui.raw.edit_cosmetics.ae3f8295": {
+    "en": "EDIT COSMETICS",
+    "t": "コスメを編集"
+  },
+  "ui.raw.edit_crest.79ce2cee": {
+    "en": "Edit Crest",
+    "t": "紋章を編集"
+  },
+  "ui.raw.edit_loadout.a0288e15": {
+    "en": "EDIT LOADOUT",
+    "t": "ロードアウト編集"
+  },
+  "ui.raw.element.1f9e3b17": {
+    "en": "ELEMENT",
+    "t": "エレメント"
+  },
+  "ui.raw.element_set_bonus_on.6d9f0fe1": {
+    "en": "ELEMENT SET BONUS ON",
+    "t": "属性セットボーナス有効"
+  },
+  "ui.raw.element_synergy.c89b0ca6": {
+    "en": "ELEMENT SYNERGY",
+    "t": "エレメントシナジー"
+  },
+  "ui.raw.elemental_kit.55b4baf2": {
+    "en": "ELEMENTAL KIT",
+    "t": "エレメンタルキット"
+  },
+  "ui.raw.elim.75db812e": {
+    "en": "ELIM",
+    "t": "脱落"
+  },
+  "ui.raw.eliminate_rivals.6dc388a4": {
+    "en": "ELIMINATE RIVALS",
+    "t": "ライバルを排除する"
+  },
+  "ui.raw.eliminate_the_enemy_team_to_score.872b22b6": {
+    "en": "Eliminate the enemy team to score.",
+    "t": "敵チームを排除して得点します。"
+  },
+  "ui.raw.eliminated.578311fd": {
+    "en": "ELIMINATED",
+    "t": "脱落"
+  },
+  "ui.raw.elimination_target.f5cdc05f": {
+    "en": "ELIMINATION TARGET",
+    "t": "排除対象"
+  },
+  "ui.raw.eliminations.575caeeb": {
+    "en": "ELIMINATIONS",
+    "t": "撃破"
+  },
+  "ui.raw.eliminations.77a931cb": {
+    "en": "Eliminations",
+    "t": "撃破"
+  },
+  "ui.raw.eliminations_-_0.414bd6c4": {
+    "en": "Eliminations - 0",
+    "t": "エリミネーション - 0"
+  },
+  "ui.raw.elims.58cd7c7": {
+    "en": "ELIMS",
+    "t": "撃破"
+  },
+  "ui.raw.email.4086f1a7": {
+    "en": "EMAIL",
+    "t": "電子メール"
+  },
+  "ui.raw.email.43352167": {
+    "en": "Email",
+    "t": "メール"
+  },
+  "ui.raw.email.8a8753c7": {
+    "en": "email",
+    "t": "Eメール"
+  },
+  "ui.raw.email_linked_your_progress_is_now_secured.4fea84e1": {
+    "en": "Email linked — your progress is now secured.",
+    "t": "メールを連携しました — 進行状況は保護されています。"
+  },
+  "ui.raw.emblem.24993a1b": {
+    "en": "EMBLEM",
+    "t": "エンブレム"
+  },
+  "ui.raw.emblem_color.285fdb24": {
+    "en": "EMBLEM COLOR",
+    "t": "エンブレムの色"
+  },
+  "ui.raw.emote.516f8323": {
+    "en": "EMOTE",
+    "t": "エモート"
+  },
+  "ui.raw.empty.d1571f8e": {
+    "en": "Empty",
+    "t": "空き"
+  },
+  "ui.raw.empty.f47254e": {
+    "en": "EMPTY",
+    "t": "空"
+  },
+  "ui.raw.enable_voice_chat.6aa439c2": {
+    "en": "Enable Voice Chat",
+    "t": "Enable ボイスチャット"
+  },
+  "ui.raw.ends_in_0d_1h.f0a076e1": {
+    "en": "ENDS IN {0}d {1}h",
+    "t": "残り {0}日 {1}時間"
+  },
+  "ui.raw.ends_in_0h_1m.e7bef47e": {
+    "en": "ENDS IN {0}h {1}m",
+    "t": "残り {0}時間 {1}分"
+  },
+  "ui.raw.ends_in_0m_1s.eda7252d": {
+    "en": "ENDS IN {0}m {1}s",
+    "t": "残り {0}分 {1}秒"
+  },
+  "ui.raw.enemy_flag.8ae7970b": {
+    "en": "ENEMY FLAG",
+    "t": "敵の旗"
+  },
+  "ui.raw.enemy_team_took_the_lead.c90e3866": {
+    "en": "ENEMY TEAM TOOK THE LEAD",
+    "t": "敵チームが主導権を握った"
+  },
+  "ui.raw.enter_a_party_code_to_join.af5fdf4a": {
+    "en": "Enter a party code to join.",
+    "t": "パーティーコードを入力して参加してください。"
+  },
+  "ui.raw.enter_both_an_email_and_a_password.a64e90d0": {
+    "en": "Enter both an email and a password.",
+    "t": "メールアドレスとパスワードの両方を入力します。"
+  },
+  "ui.raw.enter_chat.aeb7aba9": {
+    "en": "ENTER CHAT",
+    "t": "チャット開始"
+  },
+  "ui.raw.enter_the_code_your_friend_shared.50cb77a3": {
+    "en": "Enter the code your friend shared.",
+    "t": "お友達が共有したコードを入力してください。"
+  },
+  "ui.raw.enter_your_account_email_above_then_tap_forgot_p.a5c4caae": {
+    "en": "Enter your account email above, then tap Forgot password.",
+    "t": "上にアカウントのメールを入力し、「パスワードをお忘れですか」をタップしてください。"
+  },
+  "ui.raw.entering_dojo.c00442eb": {
+    "en": "ENTERING DOJO",
+    "t": "道場に入る"
+  },
+  "ui.raw.entering_the_dojo.5588d154": {
+    "en": "ENTERING THE DOJO…",
+    "t": "道場に入る…"
+  },
+  "ui.raw.entering_the_training_dojo.e655d45e": {
+    "en": "Entering the training dojo...",
+    "t": "修行道場に入ると…"
+  },
+  "ui.raw.equip.cf3e8d33": {
+    "en": "EQUIP",
+    "t": "装備"
+  },
+  "ui.raw.equip.e5847a33": {
+    "en": "Equip",
+    "t": "装備"
+  },
+  "ui.raw.equipped.a28ad870": {
+    "en": "EQUIPPED",
+    "t": "装備中"
+  },
+  "ui.raw.esc.caa03a5e": {
+    "en": "Esc",
+    "t": "ESC"
+  },
+  "ui.raw.esc_menu.e8b6f8b2": {
+    "en": "Esc / Menu",
+    "t": "Esc / メニュー"
+  },
+  "ui.raw.escape.b7bb7226": {
+    "en": "Escape",
+    "t": "逃げる"
+  },
+  "ui.raw.establishing_uplink.f31cc7ad": {
+    "en": "ESTABLISHING UPLINK",
+    "t": "アップリンクの確立"
+  },
+  "ui.raw.event.d02b533f": {
+    "en": "Event",
+    "t": "イベント"
+  },
+  "ui.raw.event.e1cebff": {
+    "en": "EVENT",
+    "t": "イベント"
+  },
+  "ui.raw.events.e386ffc4": {
+    "en": "EVENTS",
+    "t": "イベント"
+  },
+  "ui.raw.events_unavailable_check_your_connection.77f3918b": {
+    "en": "Events unavailable — check your connection.",
+    "t": "イベントを利用できません — 接続を確認してください。"
+  },
+  "ui.raw.every_clan_needs_a_name_shinobi.364c86cb": {
+    "en": "Every clan needs a name, shinobi.",
+    "t": "どの一族にも名前が必要なんだ、忍。"
+  },
+  "ui.raw.every_ninja_for_themselves_top_score_wins.4e41b9b3": {
+    "en": "Every ninja for themselves. Top score wins.",
+    "t": "すべての忍者は自分自身のために。上位スコアが勝ちです。"
+  },
+  "ui.raw.every_quest_pushes_your_reward_track_forward.89754a70": {
+    "en": "Every quest pushes your reward track forward.",
+    "t": "すべてのクエストが報酬トラックを進めます。"
+  },
+  "ui.raw.every_shard_pack_also_removes_ads.19b00c1e": {
+    "en": "✓ Every Shard pack also removes ads",
+    "t": "✓ すべてのかけらパックで広告も削除されます"
+  },
+  "ui.raw.every_shard_pack_also_removes_ads.22584d3b": {
+    "en": "Every Shard pack also removes ads",
+    "t": "すべてのかけらパックで広告も削除されます"
+  },
+  "ui.raw.every_tier_is_1000_season_xp_reach_tier_50_to_un.b217b099": {
+    "en": "Every tier is 1,000 season XP. Reach tier 50 to unlock the legendary set.",
+    "t": "各ティアは1,000シーズンXPです。ティア50に到達して伝説のセットをアンロックしよう。"
+  },
+  "ui.raw.everyone.25219998": {
+    "en": "Everyone",
+    "t": "みんな"
+  },
+  "ui.raw.everything_you_unlock_as_you_rank_up.863f799b": {
+    "en": "EVERYTHING YOU UNLOCK AS YOU RANK UP",
+    "t": "ランクアップでアンロックできるすべて"
+  },
+  "ui.raw.exchange_shards_for_ryo.360258dc": {
+    "en": "Exchange Shards for Ryo",
+    "t": "かけらをリョウに交換"
+  },
+  "ui.raw.exchanging_shards_for_ryo_will_be_available_in_a.4d885b2f": {
+    "en": "Exchanging Shards for Ryo will be available in a future update. Stay tuned!",
+    "t": "リョウのかけら交換は今後のアップデートで利用可能になります。お楽しみに！"
+  },
+  "ui.raw.f_c.7963b1bd": {
+    "en": "F · C",
+    "t": "F · C"
+  },
+  "ui.raw.failed.5579c3d4": {
+    "en": "Failed",
+    "t": "失敗しました"
+  },
+  "ui.raw.fantasy_in-game.a7dbfa44": {
+    "en": "FANTASY · IN-GAME",
+    "t": "ファンタジー・ゲーム内"
+  },
+  "ui.raw.fast_dive.d0aa99f": {
+    "en": "FAST DIVE",
+    "t": "ファストダイブ"
+  },
+  "ui.raw.featured.771241b": {
+    "en": "FEATURED",
+    "t": "注目"
+  },
+  "ui.raw.featured_limited.556feeec": {
+    "en": "FEATURED · LIMITED",
+    "t": "注目 · 限定"
+  },
+  "ui.raw.feedback.94c11c42": {
+    "en": "FEEDBACK",
+    "t": "フィードバック"
+  },
+  "ui.raw.feedback_is_temporarily_unavailable.eca2fdee": {
+    "en": "Feedback is temporarily unavailable.",
+    "t": "フィードバックは一時的にご利用いただけません。"
+  },
+  "ui.raw.feedback_sent_support_code_code.eb25c7af": {
+    "en": "Feedback sent. Support code: {code}",
+    "t": "フィードバックを送信しました。サポートコード: {code}"
+  },
+  "ui.raw.female.86b2e3d9": {
+    "en": "FEMALE",
+    "t": "女性"
+  },
+  "ui.raw.ffa_first_to_0.adfb5d4e": {
+    "en": "FFA / FIRST TO {0}",
+    "t": "{0} へのFFA/FIRST"
+  },
+  "ui.raw.ffa_wins.af4f6143": {
+    "en": "FFA wins",
+    "t": "FFAの勝利"
+  },
+  "ui.raw.ffa_wins.c3ba4903": {
+    "en": "FFA WINS",
+    "t": "FFA勝利数"
+  },
+  "ui.raw.field.11c70907": {
+    "en": "FIELD",
+    "t": "フィールド"
+  },
+  "ui.raw.field_of_view.1d3e8699": {
+    "en": "Field of View",
+    "t": "視野角"
+  },
+  "ui.raw.fight.9cc55558": {
+    "en": "FIGHT!",
+    "t": "戦闘開始!"
+  },
+  "ui.raw.fill_heat_-_press_0.91db69b8": {
+    "en": "Fill HEAT - press {0}",
+    "t": "HEATメーターを溜める - {0} を押します"
+  },
+  "ui.raw.fill_heat_then_tap_ultimate.e9c9ab8b": {
+    "en": "Fill HEAT, then tap ULTIMATE",
+    "t": "HEATメーターを溜めて、「ULTIMATE」をタップします"
+  },
+  "ui.raw.fill_heat_then_weave_the_ultimate_seal_recipe.29dbb4ea": {
+    "en": "Fill HEAT, then weave the ULTIMATE seal recipe",
+    "t": "加熱して、究極のシールレシピを織ります"
+  },
+  "ui.raw.fills_as_you_play_crack_it_with_shards_to_claim_.7a48d1d4": {
+    "en": "Fills as you play — crack it with Shards to claim your Ryo.",
+    "t": "プレイしながらいっぱいにして、かけらで割ってリョウを受け取ろう。"
+  },
+  "ui.raw.filter.11554e77": {
+    "en": "FILTER",
+    "t": "フィルター"
+  },
+  "ui.raw.final_5.4fd61e0": {
+    "en": "FINAL 5",
+    "t": "ファイナル5"
+  },
+  "ui.raw.final_circle.5a9acbf9": {
+    "en": "FINAL CIRCLE",
+    "t": "ファイナルサークル"
+  },
+  "ui.raw.final_kill.64fddd69": {
+    "en": "FINAL KILL",
+    "t": "ファイナルキル"
+  },
+  "ui.raw.finding_match.cb7a93af": {
+    "en": "Finding match…",
+    "t": "一致するものを見つけています…"
+  },
+  "ui.raw.finding_match.ec4aa33": {
+    "en": "FINDING MATCH",
+    "t": "マッチ検索中"
+  },
+  "ui.raw.finding_ninja.daa616b0": {
+    "en": "Finding ninja…",
+    "t": "ニンジャを検索中…"
+  },
+  "ui.raw.fire_rate.d83c0f41": {
+    "en": "FIRE RATE",
+    "t": "連射速度"
+  },
+  "ui.raw.first_blood.35572704": {
+    "en": "FIRST BLOOD!",
+    "t": "ファーストブラッド!"
+  },
+  "ui.raw.first_charter_free_later_charters_cost_2500_ryo.69dfc387": {
+    "en": "First charter — Free  ·  later charters cost 2,500 Ryo",
+    "t": "最初のチャーター—無料・後のチャーターは2,500両"
+  },
+  "ui.raw.first_session.abef535d": {
+    "en": "FIRST SESSION",
+    "t": "第一回講座"
+  },
+  "ui.raw.first_team_to_target.d906cfc": {
+    "en": "FIRST TEAM TO TARGET",
+    "t": "最初に目標を達成するチーム"
+  },
+  "ui.raw.first_win_of_the_day.5b17858d": {
+    "en": "FIRST WIN OF THE DAY",
+    "t": "本日初勝利"
+  },
+  "ui.raw.flag.fbdc4197": {
+    "en": "FLAG",
+    "t": "旗"
+  },
+  "ui.raw.flag_captures.43c4cc26": {
+    "en": "FLAG CAPTURES",
+    "t": "旗の確保"
+  },
+  "ui.raw.flag_returns.b08d5254": {
+    "en": "FLAG RETURNS",
+    "t": "旗の返還"
+  },
+  "ui.raw.flag_returns.eb1f3594": {
+    "en": "Flag returns",
+    "t": "フラグ返却"
+  },
+  "ui.raw.flick_the_left_stick_twice.208e5d10": {
+    "en": "Flick the left stick twice",
+    "t": "左スティックを2回はじきます"
+  },
+  "ui.raw.focus.be667db3": {
+    "en": "FOCUS",
+    "t": "フォーカス"
+  },
+  "ui.raw.follow.a7f86f30": {
+    "en": "FOLLOW",
+    "t": "フォロー"
+  },
+  "ui.raw.follow_the_active_1_seals_in_the_recipe_hud.3c56a10d": {
+    "en": "Follow the ACTIVE 1 seals in the recipe HUD",
+    "t": "レシピHUDの有効な1シールに従ってください"
+  },
+  "ui.raw.forging_your_clan.2e063a8": {
+    "en": "Forging your clan…",
+    "t": "クランを鍛造しています..."
+  },
+  "ui.raw.forgot_password.e2619568": {
+    "en": "Forgot password?",
+    "t": "パスワードを忘れた?"
+  },
+  "ui.raw.found_a_clan.df6ccab8": {
+    "en": "Found a Clan",
+    "t": "クランを見つけました"
+  },
+  "ui.raw.found_clan.d2551725": {
+    "en": "Found Clan",
+    "t": "クランを見つけました"
+  },
+  "ui.raw.founder.3b411d94": {
+    "en": "FOUNDER",
+    "t": "創立者"
+  },
+  "ui.raw.founder_reward.76f70c4b": {
+    "en": "FOUNDER REWARD",
+    "t": "創設者報酬"
+  },
+  "ui.raw.founder_reward_unlocked.8f1cff08": {
+    "en": "FOUNDER REWARD UNLOCKED",
+    "t": "創設者報酬がアンロックされました"
+  },
+  "ui.raw.founding_charter.53008ff6": {
+    "en": "FOUNDING CHARTER",
+    "t": "設立憲章"
+  },
+  "ui.raw.four_ways_to_play_-_team_deathmatch_-_two_squads.48098cf8": {
+    "en": "Four ways to play:\n- TEAM DEATHMATCH - two squads, most kills wins.\n- FREE-FOR-ALL - every ninja for themselves.\n- CAPTURE THE FLAG - steal the enemy flag, defend yours.\n- BATTLE ROYALE - Sky Dragon drop, loot, contracts, buy shrines, last squad standing.\n\nBuild your kit - weapon, jutsu & blessing - in CREATE-A-CLASS. Battle Royale calls it in through Loadout Drops.",
+    "t": "遊び方は4つ：\n- TEAM DEATHMATCH - 2部隊で戦い、キル数の多い方が勝利。\n- FREE-FOR-ALL - 全ニンジャが敵同士。\n- CAPTURE THE FLAG - 敵の旗を奪い、自陣の旗を守れ。\n- BATTLE ROYALE - スカイドラゴンから降下、戦利品、契約、購入祠、最後の部隊が勝者。\n\nCREATE-A-CLASSで武器・術・加護のキットを組もう。バトルロイヤルではロードアウト投下で呼び出す。"
+  },
+  "ui.raw.four_ways_to_play_-_team_deathmatch_-_two_squads.9c2ea0bf": {
+    "en": "Four ways to play:\n- TEAM DEATHMATCH - two squads, most kills wins.\n- FREE-FOR-ALL - every ninja for themselves.\n- CAPTURE THE FLAG - steal the enemy flag, defend yours.\n- BATTLE ROYALE - drop in, shrinking storm, last ninja standing.\n\nBuild your kit - weapon, jutsu & blessing - in CREATE-A-CLASS (the LOADOUT menu).",
+    "t": "遊び方は4つ：\n- TEAM DEATHMATCH - 2部隊で戦い、キル数の多い方が勝利。\n- FREE-FOR-ALL - 全ニンジャが敵同士。\n- CAPTURE THE FLAG - 敵の旗を奪い、自陣の旗を守れ。\n- BATTLE ROYALE - 降下して、縮む嵐を生き延び、最後のニンジャになれ。\n\nCREATE-A-CLASS（LOADOUTメニュー）で武器・術・加護のキットを組もう。"
+  },
+  "ui.raw.frame_rate.3de7f40": {
+    "en": "FRAME RATE",
+    "t": "フレームレート"
+  },
+  "ui.raw.frame_rate_cap.5e855e28": {
+    "en": "Frame Rate Cap",
+    "t": "フレームレートの上限"
+  },
+  "ui.raw.free-cam.3ee2e2c1": {
+    "en": "FREE-CAM",
+    "t": "フリーカメラ"
+  },
+  "ui.raw.free-for-all.30dbb6f": {
+    "en": "FREE-FOR-ALL",
+    "t": "フリーフォーオール"
+  },
+  "ui.raw.free.97a522db": {
+    "en": "FREE",
+    "t": "無料"
+  },
+  "ui.raw.free_for_all.2c9cf277": {
+    "en": "Free For All",
+    "t": "フリーフォーオール"
+  },
+  "ui.raw.free_for_all.4d028d17": {
+    "en": "FREE FOR ALL",
+    "t": "フリーフォーオール"
+  },
+  "ui.raw.free_rotation.d2c4f683": {
+    "en": "FREE ROTATION",
+    "t": "無料ローテーション"
+  },
+  "ui.raw.free_this_week.354475c8": {
+    "en": "✓  FREE THIS WEEK",
+    "t": "今週は✓無料"
+  },
+  "ui.raw.free_this_week.992aeac7": {
+    "en": "FREE THIS WEEK",
+    "t": "今週無料"
+  },
+  "ui.raw.free_track.c7e0c838": {
+    "en": "FREE TRACK",
+    "t": "フリートラック"
+  },
+  "ui.raw.friend_removed.e7682519": {
+    "en": "Friend removed.",
+    "t": "友達が削除されました。"
+  },
+  "ui.raw.friend_request_canceled.44699257": {
+    "en": "Friend request canceled.",
+    "t": "フレンド申請をキャンセルしました。"
+  },
+  "ui.raw.friend_request_sent.4c4c1a18": {
+    "en": "Friend request sent.",
+    "t": "フレンドリクエストを送信しました。"
+  },
+  "ui.raw.friend_request_sent_to_0.747eec15": {
+    "en": "Friend request sent to {0}.",
+    "t": "{0} にフレンド申請を送信しました。"
+  },
+  "ui.raw.friend_request_sent_to_name.7fe3c55d": {
+    "en": "Friend request sent to {name} ✓",
+    "t": "{name}にフレンド申請を送信 ✓"
+  },
+  "ui.raw.friend_requests.3c04b941": {
+    "en": "Friend Requests",
+    "t": "フレンド申請"
+  },
+  "ui.raw.friend_requests_not_available_yet.ccab87f9": {
+    "en": "Friend requests not available yet.",
+    "t": "フレンド申請はまだ利用できません。"
+  },
+  "ui.raw.friends.63cc7b7a": {
+    "en": "Friends",
+    "t": "友達"
+  },
+  "ui.raw.friends_unavailable_check_your_connection.e08a9edd": {
+    "en": "Friends unavailable — check your connection.",
+    "t": "友達が利用できません — 接続を確認してください。"
+  },
+  "ui.raw.full.fccb837c": {
+    "en": "FULL",
+    "t": "満タン"
+  },
+  "ui.raw.full_breakdown_next.94f892e0": {
+    "en": "FULL BREAKDOWN NEXT",
+    "t": "次は完全な内訳"
+  },
+  "ui.raw.full_breakdown_next.c7c6c701": {
+    "en": "· FULL BREAKDOWN NEXT",
+    "t": "· 次の完全な内訳"
+  },
+  "ui.raw.full_profiles_are_coming_soon.c9b21ed4": {
+    "en": "Full profiles are coming soon.",
+    "t": "完全なプロフィールがまもなく登場します。"
+  },
+  "ui.raw.fullscreen.3d2aca78": {
+    "en": "Fullscreen",
+    "t": "フルスクリーン"
+  },
+  "ui.raw.g_d-pad_down.3a40a4c1": {
+    "en": "G / D-pad Down",
+    "t": "G / 十字キー下"
+  },
+  "ui.raw.game_mode.73b20af2": {
+    "en": "GAME MODE",
+    "t": "ゲームモード"
+  },
+  "ui.raw.game_modes.c246bb73": {
+    "en": "GAME MODES",
+    "t": "ゲームモード"
+  },
+  "ui.raw.gameplay.a7446715": {
+    "en": "Gameplay",
+    "t": "ゲームプレイ"
+  },
+  "ui.raw.garden.19bded74": {
+    "en": "GARDEN",
+    "t": "庭園"
+  },
+  "ui.raw.get_close_and_land_a_sword_hit.400a0682": {
+    "en": "Get close and land a sword hit.",
+    "t": "近づいて刀の一撃を当てます。"
+  },
+  "ui.raw.get_close_and_swing_your_melee_weapon.715c2d6d": {
+    "en": "Get close and swing your melee weapon.",
+    "t": "近づいて近接武器を振り回してください。"
+  },
+  "ui.raw.get_now.b55ac407": {
+    "en": "GET NOW",
+    "t": "今すぐ入手"
+  },
+  "ui.raw.get_ready.efb8bd24": {
+    "en": "GET READY",
+    "t": "準備"
+  },
+  "ui.raw.get_shards.e5733c18": {
+    "en": "Get Shards",
+    "t": "かけらをさらに獲得"
+  },
+  "ui.raw.get_some_air.7568c719": {
+    "en": "Get some air.",
+    "t": "空気を吸ってください。"
+  },
+  "ui.raw.get_to_safety.2f5ff75a": {
+    "en": "GET TO SAFETY",
+    "t": "安全地帯へ"
+  },
+  "ui.raw.get_to_safety.f1296a1": {
+    "en": "GET TO SAFETY!",
+    "t": "安全地帯へ!"
+  },
+  "ui.raw.glass-cannon_striker_highest_burst_thin_on_defen.8aab1c0f": {
+    "en": "Glass-cannon striker. Highest burst, thin on defense.",
+    "t": "グラスキャノンのストライカー。バーストは最も高く、防御力は薄い。"
+  },
+  "ui.raw.glide.19a25f52": {
+    "en": "GLIDE",
+    "t": "滑空"
+  },
+  "ui.raw.glider.5a9b8d00": {
+    "en": "GLIDER",
+    "t": "Glider"
+  },
+  "ui.raw.global.1dff06ae": {
+    "en": "global",
+    "t": "グローバル"
+  },
+  "ui.raw.global.833a0aae": {
+    "en": "GLOBAL",
+    "t": "グローバル"
+  },
+  "ui.raw.global_chat.40deae14": {
+    "en": "Global Chat",
+    "t": "グローバルチャット"
+  },
+  "ui.raw.global_chat.7d632854": {
+    "en": "GLOBAL CHAT",
+    "t": "グローバルチャット"
+  },
+  "ui.raw.global_leaderboard.f0dadd1d": {
+    "en": "GLOBAL LEADERBOARD",
+    "t": "グローバルリーダーボード"
+  },
+  "ui.raw.global_lobby_chat_ready.fbbd88cb": {
+    "en": "Global lobby chat ready.",
+    "t": "ロビーのグローバルチャット準備完了。"
+  },
+  "ui.raw.goal.53c19d76": {
+    "en": "GOAL",
+    "t": "ゴール"
+  },
+  "ui.raw.goal.969bb496": {
+    "en": "Goal",
+    "t": "目標"
+  },
+  "ui.raw.goals.fc1dc47f": {
+    "en": "Goals",
+    "t": "目標"
+  },
+  "ui.raw.google_sign-in_is_not_configured_in_this_build.80305cd7": {
+    "en": "Google sign-in is not configured in this build.",
+    "t": "このビルドではGoogleサインインが構成されていません。"
+  },
+  "ui.raw.got_it.46aa776a": {
+    "en": "GOT IT",
+    "t": "了解"
+  },
+  "ui.raw.got_it.4c891c6a": {
+    "en": "Got it",
+    "t": "OK"
+  },
+  "ui.raw.granted.260b5314": {
+    "en": "GRANTED",
+    "t": "付与"
+  },
+  "ui.raw.granted.454f454": {
+    "en": "Granted",
+    "t": "付与"
+  },
+  "ui.raw.guard.d39d320e": {
+    "en": "GUARD",
+    "t": "ガード"
+  },
+  "ui.raw.guest_account_use_login_to_save_from_the_main_me.aad358e": {
+    "en": "Guest account. Use Login to Save from the main menu to open the login overlay.",
+    "t": "ゲストアカウント。メインメニューから[ログインして保存]を使用して、ログインオーバーレイを開きます。"
+  },
+  "ui.raw.hair.d209d9f9": {
+    "en": "HAIR",
+    "t": "髪"
+  },
+  "ui.raw.hand_signs.72fdc186": {
+    "en": "Hand signs",
+    "t": "ハンドサイン"
+  },
+  "ui.raw.headshot.3f9d4026": {
+    "en": "HEADSHOT!",
+    "t": "ヘッドショット!"
+  },
+  "ui.raw.headshots.ad9ded50": {
+    "en": "HEADSHOTS",
+    "t": "ヘッドショット"
+  },
+  "ui.raw.headshots.edd774d0": {
+    "en": "Headshots",
+    "t": "ヘッドショット"
+  },
+  "ui.raw.headshots_-_0.a9328c0f": {
+    "en": "Headshots - 0",
+    "t": "ヘッドショット - 0"
+  },
+  "ui.raw.heal.385a8c5b": {
+    "en": "HEAL",
+    "t": "ヒール　"
+  },
+  "ui.raw.hide_offensive_language.c8bb88ec": {
+    "en": "Hide Offensive Language",
+    "t": "不快な言葉"
+  },
+  "ui.raw.high_tempo.a68c938a": {
+    "en": "HIGH TEMPO",
+    "t": "ハイテンポ"
+  },
+  "ui.raw.hits.480acddb": {
+    "en": "HITS",
+    "t": "ヒット"
+  },
+  "ui.raw.hold.ebb64f78": {
+    "en": "HOLD",
+    "t": "長押し"
+  },
+  "ui.raw.hold_0.475fa572": {
+    "en": "Hold {0}",
+    "t": "{0}を長押し"
+  },
+  "ui.raw.hold_0_near_a_wall_-_1_to_dash.1bd8d826": {
+    "en": "Hold {0} near a wall - {1} to dash",
+    "t": "{0} を壁の近くに押し続ける - {1} でダッシュ"
+  },
+  "ui.raw.hold_0_then_release.51c1ad00": {
+    "en": "Hold {0}, then release",
+    "t": "{0} を押し続けて放します"
+  },
+  "ui.raw.hold_attack_-_charge_ability.6a360093": {
+    "en": "HOLD ATTACK - charge ability",
+    "t": "ホールドアタック - チャージ能力"
+  },
+  "ui.raw.hold_attack_-_melee_special.98f58618": {
+    "en": "HOLD ATTACK - melee special",
+    "t": "攻撃を待機-近接スペシャル"
+  },
+  "ui.raw.hold_block.977008f9": {
+    "en": "Hold BLOCK",
+    "t": "「ブロック」を長押しします"
+  },
+  "ui.raw.hold_block_or_tap_fire.9cb75379": {
+    "en": "Hold BLOCK or tap FIRE",
+    "t": "「ブロック」を長押しするか、「FIRE」をタップします"
+  },
+  "ui.raw.hold_fire_then_release.18ae9286": {
+    "en": "Hold FIRE, then release",
+    "t": "「FIRE」を長押しして放します"
+  },
+  "ui.raw.hold_fire_to_charge.9b50657": {
+    "en": "Hold FIRE to charge",
+    "t": "「FIRE」を長押しでチャージします"
+  },
+  "ui.raw.hold_lt_or_throw_with_rt.5ae4b747": {
+    "en": "Hold LT or throw with RT",
+    "t": "「LT」を長押しするか、「RT」で投げます"
+  },
+  "ui.raw.hold_rmb_or_throw_with_lmb.de64577d": {
+    "en": "Hold RMB or throw with LMB",
+    "t": "「RMB」を長押しするか、「LMB」で投げます"
+  },
+  "ui.raw.hold_tab_view.784b8a83": {
+    "en": "Hold Tab / View",
+    "t": "タブを押したまま/表示"
+  },
+  "ui.raw.hold_to_charge_a_powered_throw_then_release.15c9225c": {
+    "en": "Hold to charge a powered throw, then release.",
+    "t": "長押ししてパワースローをチャージし、放します。"
+  },
+  "ui.raw.home.10b8c84e": {
+    "en": "HOME",
+    "t": "ホーム"
+  },
+  "ui.raw.hover_a_node_to_see_its_full_bonus_prerequisites.bdf54b77": {
+    "en": "Hover a node to see its full bonus, prerequisites and unlock state.",
+    "t": "ノードをホバーするとボーナス、前提条件、解放状況を確認できます。"
+  },
+  "ui.raw.how_to_play.4b6096d8": {
+    "en": "HOW TO PLAY",
+    "t": "遊び方"
+  },
+  "ui.raw.hud_display.5c9de85a": {
+    "en": "HUD & DISPLAY",
+    "t": "HUD & 表示"
+  },
+  "ui.raw.humans_0_1_2_bots_fill_to_3.fdcd2aaa": {
+    "en": "Humans  {0} / {1}  ·  {2}  ·  Bots fill to {3}",
+    "t": "プレイヤー  {0} / {1}  ·  {2}  ·  ボットで {3} まで補充"
+  },
+  "ui.raw.humans_0_1_2_waiting_for_3.cff71f78": {
+    "en": "Humans  {0} / {1}  ·  {2}  ·  Waiting for {3}",
+    "t": "プレイヤー  {0} / {1}  ·  {2}  ·  {3} を待機中"
+  },
+  "ui.raw.humans_0_1_2_waiting_for_squads.cf42bb30": {
+    "en": "Humans  {0} / {1}  ·  {2}  ·  Waiting for squads",
+    "t": "プレイヤー  {0} / {1}  ·  {2}  ·  分隊を待機中"
+  },
+  "ui.raw.humans_0_1_bots_fill_to_2.746c520c": {
+    "en": "Humans  {0}  ·  {1}  ·  Bots fill to {2}",
+    "t": "プレイヤー  {0}  ·  {1}  ·  ボットで {2} まで補充"
+  },
+  "ui.raw.humans_0_1_waiting_for_2.6e0d18fc": {
+    "en": "Humans  {0}  ·  {1}  ·  Waiting for {2}",
+    "t": "人間 {0} ・ {1} ・ {2} を待っています"
+  },
+  "ui.raw.humans_0_1_waiting_for_squads.44b7b443": {
+    "en": "Humans  {0}  ·  {1}  ·  Waiting for squads",
+    "t": "プレイヤー  {0}  ·  {1}  ·  分隊を待機中"
+  },
+  "ui.raw.identity.19f3b29b": {
+    "en": "IDENTITY",
+    "t": "本人確認情報"
+  },
+  "ui.raw.if_this_account_has_a_pending_deletion_request_t.e8ee8497": {
+    "en": "If this account has a pending deletion request, this asks the server to cancel it before fulfillment.",
+    "t": "このアカウントに保留中の削除リクエストがある場合、これにより、フルフィルメントの前にサーバーにキャンセルするよう求められます。"
+  },
+  "ui.raw.ignore.1bea8403": {
+    "en": "IGNORE",
+    "t": "無視"
+  },
+  "ui.raw.in_match.db0d26eb": {
+    "en": "In match",
+    "t": "試合中"
+  },
+  "ui.raw.in_play.206cce4": {
+    "en": "IN PLAY",
+    "t": "遊び間"
+  },
+  "ui.raw.in_progress.b84b8685": {
+    "en": "IN PROGRESS",
+    "t": "進行中"
+  },
+  "ui.raw.incoming.a3badec9": {
+    "en": "Incoming",
+    "t": "受信"
+  },
+  "ui.raw.incoming_0.638affb3": {
+    "en": "Incoming — {0}",
+    "t": "着信 — {0}"
+  },
+  "ui.raw.incoming_0.e03c2ca5": {
+    "en": "Incoming — 0",
+    "t": "着信 — 0"
+  },
+  "ui.raw.inf.e6c3ab88": {
+    "en": "INF",
+    "t": "下部\r"
+  },
+  "ui.raw.inv.d6c39258": {
+    "en": "INV",
+    "t": "INV"
+  },
+  "ui.raw.invert_y-axis.5225208": {
+    "en": "Invert Y-Axis",
+    "t": "Y軸反転"
+  },
+  "ui.raw.invite.59997b30": {
+    "en": "Invite",
+    "t": "招待"
+  },
+  "ui.raw.invite.b64700d0": {
+    "en": "INVITE",
+    "t": "招待"
+  },
+  "ui.raw.invite_link_copied.b511318e": {
+    "en": "Invite link copied.",
+    "t": "招待リンクをコピーしました。"
+  },
+  "ui.raw.invite_link_copied_send_it_to_a_friend.51890da1": {
+    "en": "Invite link copied — send it to a friend.",
+    "t": "招待リンクをコピーしました。友達に送りましょう。"
+  },
+  "ui.raw.invite_player.52ee8728": {
+    "en": "+ INVITE PLAYER",
+    "t": "+ INVITE プレイヤー"
+  },
+  "ui.raw.invite_player.56e5c225": {
+    "en": "INVITE PLAYER",
+    "t": "プレイヤーを招待"
+  },
+  "ui.raw.invite_to.509556d9": {
+    "en": "Invite to",
+    "t": "招待先"
+  },
+  "ui.raw.invite_to_party.7ca955dd": {
+    "en": "Invite to party",
+    "t": "パーティーに招待する"
+  },
+  "ui.raw.invite_to_party.f03a993d": {
+    "en": "Invite to Party",
+    "t": "パーティーに招待"
+  },
+  "ui.raw.inviting.6dd6234b": {
+    "en": "Inviting",
+    "t": "魅惑的"
+  },
+  "ui.raw.island.5beee76c": {
+    "en": "ISLAND",
+    "t": "島"
+  },
+  "ui.raw.item_store.145452b3": {
+    "en": "ITEM STORE",
+    "t": "アイテムストア"
+  },
+  "ui.raw.join.74b902f9": {
+    "en": "JOIN",
+    "t": "参加"
+  },
+  "ui.raw.join_a_clan_freely_founding_one_opens_at_level_5.a23e7a05": {
+    "en": "Join a clan freely. Founding one opens at Level 5: first charter free, later charters cost 2500 Ryo.",
+    "t": "自由にクランに参加しましょう。創設者はレベル5で開きます：最初のチャーターは無料、その後のチャーターは2,500両です。"
+  },
+  "ui.raw.join_by_code.49a8211f": {
+    "en": "JOIN BY CODE",
+    "t": "コードで参加"
+  },
+  "ui.raw.join_clan.2b84e37b": {
+    "en": "JOIN CLAN",
+    "t": "クラン参加"
+  },
+  "ui.raw.join_or_create_a_clan_to_start_weekly_duties.31d3ff75": {
+    "en": "Join or create a clan to start weekly duties.",
+    "t": "クランに参加または作成して、毎週の任務を開始しましょう。"
+  },
+  "ui.raw.join_or_select_a_clan_to_open_clan_chat.1675da2c": {
+    "en": "Join or select a clan to open clan chat.",
+    "t": "クランチャットを開くには、クランに参加するか選択してください。"
+  },
+  "ui.raw.join_party.58ee9c1d": {
+    "en": "Join party",
+    "t": "パーティーに参加する"
+  },
+  "ui.raw.join_this_clan_to_open_clan_chat.42a010e2": {
+    "en": "Join this clan to open clan chat.",
+    "t": "このクランに参加して、クランのチャットを開きましょう。"
+  },
+  "ui.raw.joined_clan.f59ede36": {
+    "en": "Joined clan.",
+    "t": "クランに参加しました。"
+  },
+  "ui.raw.joined_party.59e32a4e": {
+    "en": "Joined party.",
+    "t": "参加パーティー。"
+  },
+  "ui.raw.joining_0.e0f161fd": {
+    "en": "Joining {0}...",
+    "t": "{0} に参加中..."
+  },
+  "ui.raw.joining_a_clan_is_free_found_your_own_at_level_5.a341e6ac": {
+    "en": "Joining a clan is free. Found your own at Level 5 — first charter free, later charters cost 2,500 Ryo.",
+    "t": "クランへの参加は無料です。レベル5で独自のチャーターを見つけました—最初のチャーターは無料、その後のチャーターは2,500両です。"
+  },
+  "ui.raw.joining_clan.9dfc071": {
+    "en": "Joining clan...",
+    "t": "クラン参加中..."
+  },
+  "ui.raw.jump.505b398d": {
+    "en": "JUMP",
+    "t": "ジャンプ"
+  },
+  "ui.raw.jump.e1ef32d": {
+    "en": "Jump",
+    "t": "ジャンプ"
+  },
+  "ui.raw.jump_into_a_real_match_whenever_youre_ready.8a626349": {
+    "en": "Jump into a real match whenever you're ready.",
+    "t": "準備ができたら、実戦のマッチに飛び込みましょう。"
+  },
+  "ui.raw.jump_then_double-tap_a_movement_key.d78bc4a6": {
+    "en": "Jump, then double-tap a movement key",
+    "t": "ジャンプしてから移動キーを2回連続で押します"
+  },
+  "ui.raw.jump_then_flick_the_left_stick_twice.cd962fe7": {
+    "en": "Jump, then flick the left stick twice",
+    "t": "ジャンプしてから左スティックを2回はじきます"
+  },
+  "ui.raw.jump_then_tap_quick_dash.da1c7150": {
+    "en": "Jump, then tap QUICK DASH",
+    "t": "ジャンプしてから「QUICK DASH」をタップします"
+  },
+  "ui.raw.jutsu_cast.1ee3e0cf": {
+    "en": "JUTSU CAST",
+    "t": "JUTSU キャスト"
+  },
+  "ui.raw.jutsu_loadouts_vary_some_shield_dash_heal_burst_.89335b1d": {
+    "en": "Jutsu loadouts vary: some shield, dash, heal, burst, create clones, or summon allies. Use CREATE-A-CLASS to pick the style you want.",
+    "t": "術のロードアウトは様々です。盾、ダッシュ、回復、爆発、分身、仲間の召喚など。CREATE-A-CLASSで好みのスタイルを選びましょう。"
+  },
+  "ui.raw.jutsu_types.487c7981": {
+    "en": "JUTSU TYPES",
+    "t": "術の種類"
+  },
+  "ui.raw.jutsus.7d285269": {
+    "en": "JUTSUS",
+    "t": "術"
+  },
+  "ui.raw.k_d_ratio.c3a48104": {
+    "en": "K / D RATIO",
+    "t": "K/D比"
+  },
+  "ui.raw.katana.ddd95bc7": {
+    "en": "Katana",
+    "t": "カタナ"
+  },
+  "ui.raw.katon.1ab1f31a": {
+    "en": "KATON",
+    "t": "火遁"
+  },
+  "ui.raw.kawarimi.b6ea7f52": {
+    "en": "Kawarimi",
+    "t": "カワリミ"
+  },
+  "ui.raw.kd.563ba21": {
+    "en": "K/D",
+    "t": "K/D"
+  },
+  "ui.raw.keep_attacking_until_it_falls.fc073b43": {
+    "en": "Keep attacking until it falls",
+    "t": "倒れるまで攻撃し続ける"
+  },
+  "ui.raw.keep_practising.83bb75c2": {
+    "en": "KEEP PRACTISING",
+    "t": "練習を続けてください"
+  },
+  "ui.raw.keep_searching.1a2382d4": {
+    "en": "KEEP SEARCHING",
+    "t": "検索を続ける"
+  },
+  "ui.raw.key_bindings.4cf356a": {
+    "en": "KEY BINDINGS",
+    "t": "キー割り当て"
+  },
+  "ui.raw.kill_streak.57d2bd4c": {
+    "en": "KILL STREAK!",
+    "t": "連続キル!"
+  },
+  "ui.raw.killed_by.7793a8fd": {
+    "en": "KILLED BY",
+    "t": "倒した相手"
+  },
+  "ui.raw.kills.f0f6c5fe": {
+    "en": "KILLS",
+    "t": "キル"
+  },
+  "ui.raw.kills.f30591fe": {
+    "en": "Kills",
+    "t": "キル"
+  },
+  "ui.raw.kunai.702059b3": {
+    "en": "Kunai",
+    "t": "クナイ"
+  },
+  "ui.raw.kunoichi.9715c5d1": {
+    "en": "♀ KUNOICHI",
+    "t": "♀ くノ一"
+  },
+  "ui.raw.l.c90bfeab": {
+    "en": "L",
+    "t": "L"
+  },
+  "ui.raw.label_belongs_to_another_ninja_account_switching.5ecbe8b8": {
+    "en": "{label} belongs to another Ninja account. Switching signs out of this profile and opens that account. Current guest progress is not moved by a switch.",
+    "t": "{label}は別のNinjaアカウントに属しています。切り替えると、このプロフィールからサインアウトし、そのアカウントを開きます。現在のゲストの進行状況はスイッチによって移動されません。"
+  },
+  "ui.raw.label_is_already_attached_to_another_ninja_accou.f1473517": {
+    "en": "{label} is already attached to another Ninja account. Merge only if you own both accounts. BrainCloud chooses the surviving profile, then this client adopts it.",
+    "t": "{label}はすでに別のNinjaアカウントに添付されています。両方のアカウントを所有している場合にのみマージしてください。BrainCloudは残っているプロファイルを選択し、このクライアントはそれを採用します。"
+  },
+  "ui.raw.land_0_headshots_across_all_modes.d88e425": {
+    "en": "Land {0} headshots across all modes.",
+    "t": "全モードで {0} 回ヘッドショットを当てる。"
+  },
+  "ui.raw.land_15_shuriken_headshots.312a08ca": {
+    "en": "Land 15 shuriken headshots",
+    "t": "手裏剣のヘッドショットを 15 回当てる"
+  },
+  "ui.raw.land_1_headshot_across_all_modes.db2ffb": {
+    "en": "Land 1 headshot across all modes.",
+    "t": "全モードでヘッドショットを1回当てる。"
+  },
+  "ui.raw.land_and_loot.252383b9": {
+    "en": "LAND AND LOOT",
+    "t": "土地と戦利品"
+  },
+  "ui.raw.language.9a73db9b": {
+    "en": "Language",
+    "t": "言語"
+  },
+  "ui.raw.last_squad_standing.5514e7ad": {
+    "en": "LAST SQUAD STANDING",
+    "t": "最後のチームスタンディング"
+  },
+  "ui.raw.later.faa45b09": {
+    "en": "LATER",
+    "t": "あとで"
+  },
+  "ui.raw.launch_enemies_upward_chase_them_and_keep_attack.16a3febd": {
+    "en": "Launch enemies upward, chase them, and keep attacking before they land.",
+    "t": "敵を打ち上げて追いかけ、着地する前に攻撃を続けます。"
+  },
+  "ui.raw.launch_jump_then_attack.3884a54b": {
+    "en": "Launch, jump, then attack",
+    "t": "打ち上げてジャンプし、攻撃します"
+  },
+  "ui.raw.launch_jump_then_lmb.270b9f26": {
+    "en": "Launch, jump, then LMB",
+    "t": "打ち上げてジャンプし、「LMB」を押します"
+  },
+  "ui.raw.launch_jump_then_rt.a02c5405": {
+    "en": "Launch, jump, then RT",
+    "t": "打ち上げてジャンプし、「RT」を押します"
+  },
+  "ui.raw.lead_blue_team_has_the_lead.codex22": {
+    "en": "BLUE TEAM HAS THE LEAD",
+    "t": "青チームがリード"
+  },
+  "ui.raw.lead_enemy_has_the_lead.codex25": {
+    "en": "ENEMY HAS THE LEAD",
+    "t": "敵がリード"
+  },
+  "ui.raw.lead_enemy_team_has_the_lead.codex21": {
+    "en": "ENEMY TEAM HAS THE LEAD",
+    "t": "敵チームがリード"
+  },
+  "ui.raw.lead_red_team_has_the_lead.codex23": {
+    "en": "RED TEAM HAS THE LEAD",
+    "t": "赤チームがリード"
+  },
+  "ui.raw.lead_tied_up.codex19": {
+    "en": "TIED UP",
+    "t": "同点"
+  },
+  "ui.raw.lead_you_have_the_lead.codex24": {
+    "en": "YOU HAVE THE LEAD",
+    "t": "あなたがリード"
+  },
+  "ui.raw.leader.65987924": {
+    "en": "LEADER",
+    "t": "リーダー"
+  },
+  "ui.raw.leaderboard.5df1ec0c": {
+    "en": "LEADERBOARD",
+    "t": "ランキング"
+  },
+  "ui.raw.leaderboard_unavailable_check_your_connection.c5da2a33": {
+    "en": "Leaderboard unavailable — check your connection.",
+    "t": "リーダーボードを利用できません — 接続を確認してください。"
+  },
+  "ui.raw.leaderboards.42d7198d": {
+    "en": "LEADERBOARDS",
+    "t": "ランキング"
+  },
+  "ui.raw.leaders.66073655": {
+    "en": "LEADERS",
+    "t": "リーダー"
+  },
+  "ui.raw.learn_the_controls_jutsu_and_game_modes_in_a_qui.7fbfdec1": {
+    "en": "Learn the controls, jutsu and game modes in a quick training run - and earn a starter reward. Takes about a minute.",
+    "t": "簡単なトレーニングでコントロール、術、ゲームモードを学び、スターター報酬を獲得しましょう。 1分ほどかかります。"
+  },
+  "ui.raw.leave.354c36e0": {
+    "en": "LEAVE",
+    "t": "退出"
+  },
+  "ui.raw.leave_0_youll_lose_access_to_its_clan_chat_and_w.834c014e": {
+    "en": "Leave {0}? You'll lose access to its clan chat and weekly goals. You can join another clan afterwards.",
+    "t": "{0} を脱退しますか？クランチャットと週間目標にアクセスできなくなります。あとで別のクランに加入できます。"
+  },
+  "ui.raw.leave_clan.2ba06dec": {
+    "en": "LEAVE CLAN",
+    "t": "クラン脱退"
+  },
+  "ui.raw.leave_match.9ff36efa": {
+    "en": "LEAVE MATCH?",
+    "t": "マッチを退出?"
+  },
+  "ui.raw.leave_party.8edaf541": {
+    "en": "LEAVE PARTY?",
+    "t": "パーティーを退出?"
+  },
+  "ui.raw.leave_your_current_party_before_joining_another.48a2c12c": {
+    "en": "Leave your current party before joining another.",
+    "t": "別のパーティーに参加する前に、現在のパーティーを離れてください。"
+  },
+  "ui.raw.leaving_clan.fe5e413d": {
+    "en": "Leaving clan...",
+    "t": "クラン脱退中..."
+  },
+  "ui.raw.leaving_the_clan.409076fe": {
+    "en": "Leaving the clan…",
+    "t": "一族を去る…"
+  },
+  "ui.raw.left-hand_layout.d3fd2b64": {
+    "en": "Left-Hand Layout",
+    "t": "左側のレイアウト"
+  },
+  "ui.raw.left_clan.8f859ad6": {
+    "en": "Left clan.",
+    "t": "クランを脱退しました。"
+  },
+  "ui.raw.lethal.ea7fb19b": {
+    "en": "Lethal",
+    "t": "リーサル"
+  },
+  "ui.raw.level.7eecc6fd": {
+    "en": "LEVEL",
+    "t": "レベル"
+  },
+  "ui.raw.level_0.836f183": {
+    "en": "LEVEL {0}",
+    "t": "レベル {0}"
+  },
+  "ui.raw.level_0.db362c03": {
+    "en": "Level {0}",
+    "t": "レベル {0}"
+  },
+  "ui.raw.level_0_1.eae11c2d": {
+    "en": "LEVEL {0} / {1}",
+    "t": "レベル {0} / {1}"
+  },
+  "ui.raw.level_0_50.1f53f40d": {
+    "en": "LEVEL 0 / 50",
+    "t": "レベル 0 / 50"
+  },
+  "ui.raw.level_0_reward_claimed.df7fa7fa": {
+    "en": "Level {0} reward claimed!",
+    "t": "レベル {0} 報酬を受け取りました！"
+  },
+  "ui.raw.level_0_reward_claimed_1_ryo_2_total.f1c74ffc": {
+    "en": "Level {0} reward claimed — +{1} RYO  ({2} total)",
+    "t": "レベル {0} 報酬を受け取りました — +{1} RYO  (合計 {2})"
+  },
+  "ui.raw.level_0_reward_claimed_1_shards_2_total.cf4ddcc3": {
+    "en": "Level {0} reward claimed — +{1} SHARDS  ({2} total)",
+    "t": "レベル {0} 報酬を受け取りました — +{1} かけら  (合計 {2})"
+  },
+  "ui.raw.level_0_reward_claimed_cosmetic_unlocked.e2aee086": {
+    "en": "Level {0} reward claimed — cosmetic unlocked!",
+    "t": "レベル {0} 報酬を受け取りました—装飾品がロック解除されました！"
+  },
+  "ui.raw.level_0_rewards.9890d8cf": {
+    "en": "LEVEL {0} REWARDS",
+    "t": "レベル{0}報酬"
+  },
+  "ui.raw.level_rewards.ad1d1b89": {
+    "en": "LEVEL REWARDS",
+    "t": "レベル報酬"
+  },
+  "ui.raw.level_up.4075bd92": {
+    "en": "LEVEL UP",
+    "t": "レベルアップ"
+  },
+  "ui.raw.lifetime.8628c1ae": {
+    "en": "LIFETIME",
+    "t": "例外承認期間"
+  },
+  "ui.raw.lifetime_eliminations_milestone.f7812884": {
+    "en": "Lifetime eliminations milestone.",
+    "t": "通算エリミネーションの目標。"
+  },
+  "ui.raw.lifetime_mastery_earn_ryo_xp_cosmetics.9972ab9c": {
+    "en": "LIFETIME MASTERY · EARN RYO, XP & COSMETICS",
+    "t": "ライフタイムマスター · Ryo、XP、コスメティックを獲得"
+  },
+  "ui.raw.lifetime_wins_milestone.adc633bb": {
+    "en": "Lifetime wins milestone.",
+    "t": "通算勝利の目標。"
+  },
+  "ui.raw.limited-time_offer.ec5a7397": {
+    "en": "LIMITED-TIME OFFER",
+    "t": "期間限定オファー"
+  },
+  "ui.raw.limited_time_mode.3626ac71": {
+    "en": "LIMITED TIME MODE",
+    "t": "期間限定 "
+  },
+  "ui.raw.limited_time_mode.bb537e31": {
+    "en": "Limited Time Mode",
+    "t": "期間限定モード"
+  },
+  "ui.raw.link.b2e69a9": {
+    "en": "LINK",
+    "t": "リンク"
+  },
+  "ui.raw.link_a_login_to_protect_this_guest_progress.9ce0ad6": {
+    "en": "Link a login to protect this guest progress.",
+    "t": "ログインを連携して、このゲスト進行状況を保護しましょう。"
+  },
+  "ui.raw.link_a_login_to_save_your_progress_before_spendi.2a384b8b": {
+    "en": "Link a login to save your progress before spending Shards.",
+    "t": "ログインをリンクして、かけらを消費する前に進行状況を保存しましょう。"
+  },
+  "ui.raw.link_a_login_to_save_your_progress_before_you_ca.8bdd5f16": {
+    "en": "Link a login to save your progress before you can spend Shards.",
+    "t": "ログインをリンクして、かけらを使う前に進行状況を保存しましょう。"
+  },
+  "ui.raw.link_an_email.99c32938": {
+    "en": "LINK AN EMAIL",
+    "t": "メールをリンク"
+  },
+  "ui.raw.link_another_email_login.36245633": {
+    "en": "Link another email login",
+    "t": "別のメールアドレスのログインをリンクする"
+  },
+  "ui.raw.link_apple.1644439": {
+    "en": "LINK APPLE",
+    "t": "APPLEをリンク"
+  },
+  "ui.raw.link_apple_to_this_progress.8482c5d9": {
+    "en": "Link Apple to this progress",
+    "t": "Appleをこの進行状況にリンクする"
+  },
+  "ui.raw.link_current_portal_account.f314ade1": {
+    "en": "Link current portal account",
+    "t": "現在のポータルアカウントをリンク"
+  },
+  "ui.raw.link_discord.b18f64b9": {
+    "en": "LINK DISCORD",
+    "t": "Discordをリンクする"
+  },
+  "ui.raw.link_discord_to_this_progress.1ddfe099": {
+    "en": "Link Discord to this progress",
+    "t": "この進捗状況にDiscordをリンクする"
+  },
+  "ui.raw.link_email.4ade2289": {
+    "en": "LINK EMAIL",
+    "t": "メール連携"
+  },
+  "ui.raw.link_google.a923bf3c": {
+    "en": "LINK GOOGLE",
+    "t": "リンクグーグル"
+  },
+  "ui.raw.link_google_to_this_progress.a77f5fc6": {
+    "en": "Link Google to this progress",
+    "t": "Googleをこの進行状況にリンクする"
+  },
+  "ui.raw.link_later_to_save_progress_across_devices.66bee2ea": {
+    "en": "Link later to save progress across devices",
+    "t": "後でリンクして、デバイス間で進行状況を保存する"
+  },
+  "ui.raw.link_portal.95519799": {
+    "en": "LINK PORTAL",
+    "t": "リンクポータル"
+  },
+  "ui.raw.linked_identities.d4cc58b8": {
+    "en": "Linked identities:",
+    "t": "リンクされたアイデンティティ："
+  },
+  "ui.raw.linked_identities_checking.f257dcde": {
+    "en": "Linked identities: checking...",
+    "t": "リンクされたID ：確認中..."
+  },
+  "ui.raw.linked_identities_none.c0873cea": {
+    "en": "Linked identities: none",
+    "t": "リンクされたID ：なし"
+  },
+  "ui.raw.linking.3b084663": {
+    "en": "Linking…",
+    "t": "連携中…"
+  },
+  "ui.raw.linking_email.ea24d4d3": {
+    "en": "Linking email...",
+    "t": "メールアドレスをリンクしています..."
+  },
+  "ui.raw.live.881c63cf": {
+    "en": "Live",
+    "t": "ライブ"
+  },
+  "ui.raw.live.ee00ecc0": {
+    "en": "● LIVE",
+    "t": "ライブ"
+  },
+  "ui.raw.live_deterministic_casting.e5442b48": {
+    "en": "LIVE DETERMINISTIC CASTING",
+    "t": "ライブ決定性キャスティング"
+  },
+  "ui.raw.live_preview.3d650ef": {
+    "en": "LIVE PREVIEW",
+    "t": "ライブプレビュー"
+  },
+  "ui.raw.loading.17b11033": {
+    "en": "Loading...",
+    "t": "読み込み中..."
+  },
+  "ui.raw.loading.2e7e4ae3": {
+    "en": "Loading…",
+    "t": "読み込み中..."
+  },
+  "ui.raw.loading_clan.1b7a7a91": {
+    "en": "Loading clan…",
+    "t": "クランを読み込んでいます…"
+  },
+  "ui.raw.loading_clan_goals.60fdde75": {
+    "en": "Loading clan goals...",
+    "t": "クランの目標を読み込んでいます..."
+  },
+  "ui.raw.loading_clans.dc8b98a8": {
+    "en": "Loading clans...",
+    "t": "クランを読み込んでいます..."
+  },
+  "ui.raw.loading_match.76640d00": {
+    "en": "Loading match…",
+    "t": "マッチ読み込み中..."
+  },
+  "ui.raw.loading_profile.6e59579c": {
+    "en": "Loading profile...",
+    "t": "プロフィール読み込み中..."
+  },
+  "ui.raw.loading_your_classes.732661c0": {
+    "en": "Loading your classes…",
+    "t": "クラスをロードしています…"
+  },
+  "ui.raw.loading_your_classes.87ea6c84": {
+    "en": "Loading your classes...",
+    "t": "クラスを読み込んでいます..."
+  },
+  "ui.raw.loadout.35472c83": {
+    "en": "LOADOUT",
+    "t": "ロードアウト"
+  },
+  "ui.raw.loadout.e078d003": {
+    "en": "Loadout",
+    "t": "ロードアウト"
+  },
+  "ui.raw.loadout_called.48b55784": {
+    "en": "LOADOUT CALLED",
+    "t": "装備を要請済み"
+  },
+  "ui.raw.loadout_name.1556b872": {
+    "en": "LOADOUT NAME",
+    "t": "ロードアウト名"
+  },
+  "ui.raw.loadout_name_1-16_characters.5eb04094": {
+    "en": "Loadout name (1-16 characters)",
+    "t": "ロードアウト名（1〜16文字）"
+  },
+  "ui.raw.loadout_ready.939674a0": {
+    "en": "LOADOUT READY",
+    "t": "ロードアウト準備完了"
+  },
+  "ui.raw.loadouts.af0b8b70": {
+    "en": "LOADOUTS",
+    "t": "装備セット"
+  },
+  "ui.raw.lobby.fd3284f3": {
+    "en": "LOBBY",
+    "t": "ロビー"
+  },
+  "ui.raw.lobby_chat_ready.17e8681e": {
+    "en": "Lobby chat ready.",
+    "t": "ロビーチャットの準備ができました。"
+  },
+  "ui.raw.localization.f3096a40": {
+    "en": "LOCALIZATION",
+    "t": "ローカライズ"
+  },
+  "ui.raw.locked.84b43613": {
+    "en": "LOCKED",
+    "t": "ロックされています"
+  },
+  "ui.raw.locked.ce164093": {
+    "en": "locked",
+    "t": "ロックされた"
+  },
+  "ui.raw.locked_level_0.3d1548ee": {
+    "en": "LOCKED · LEVEL {0}",
+    "t": "ロック中 · レベル {0}"
+  },
+  "ui.raw.locked_needs_prereq.887afe0e": {
+    "en": "LOCKED · NEEDS PREREQ",
+    "t": "ロック中 · 前提条件が必要"
+  },
+  "ui.raw.locker.9ab458b5": {
+    "en": "LOCKER",
+    "t": "ロッカー"
+  },
+  "ui.raw.login_is_unavailable_right_now.7442bce8": {
+    "en": "Login is unavailable right now.",
+    "t": "現在ログインは利用できません。"
+  },
+  "ui.raw.login_to_save.5b6c4064": {
+    "en": "LOGIN TO SAVE",
+    "t": "次にログインする："
+  },
+  "ui.raw.look.69960bb6": {
+    "en": "Look",
+    "t": "視点"
+  },
+  "ui.raw.look.e4e08a96": {
+    "en": "LOOK",
+    "t": "見て"
+  },
+  "ui.raw.look_around_the_arena.3df26f9f": {
+    "en": "Look around the arena.",
+    "t": "アリーナを見回します。"
+  },
+  "ui.raw.loot_outrun_the_storm_stay_alive.3f9b74da": {
+    "en": "Loot, outrun the storm, stay alive.",
+    "t": "略奪し、嵐を乗り越え、生き延びましょう。"
+  },
+  "ui.raw.losses.f435883a": {
+    "en": "LOSSES",
+    "t": "損失"
+  },
+  "ui.raw.lv.5ae235e7": {
+    "en": "Lv",
+    "t": "レベル"
+  },
+  "ui.raw.lv.7ae26847": {
+    "en": "LV",
+    "t": "レベル"
+  },
+  "ui.raw.lv_0.68547e39": {
+    "en": "LV {0}",
+    "t": "レベル {0}"
+  },
+  "ui.raw.lv_0.f4eb759": {
+    "en": "Lv {0}",
+    "t": "レベル {0}"
+  },
+  "ui.raw.lvl_1.22455e96": {
+    "en": "LVL 1",
+    "t": "LVL1"
+  },
+  "ui.raw.male.cd32b810": {
+    "en": "MALE",
+    "t": "男性"
+  },
+  "ui.raw.map_0.f5dccfef": {
+    "en": "MAP: {0}",
+    "t": "マップ: {0}"
+  },
+  "ui.raw.master.a116b053": {
+    "en": "Master",
+    "t": "マスター"
+  },
+  "ui.raw.master_volume.29fe6b63": {
+    "en": "Master Volume",
+    "t": "マスター音量"
+  },
+  "ui.raw.mastered.1abcfbb2": {
+    "en": "MASTERED",
+    "t": "マスター済み"
+  },
+  "ui.raw.mastery.91bf999e": {
+    "en": "MASTERY",
+    "t": "スキル"
+  },
+  "ui.raw.mastery.c0b7521e": {
+    "en": "Mastery",
+    "t": "熟練度"
+  },
+  "ui.raw.mastery_challenges_lifetime_rewards.78ac3a60": {
+    "en": "MASTERY CHALLENGES · LIFETIME REWARDS",
+    "t": "技能チャレンジ・生涯報酬"
+  },
+  "ui.raw.match.3bb15d76": {
+    "en": "MATCH",
+    "t": "マッチ"
+  },
+  "ui.raw.match_begins_in.e065fb8b": {
+    "en": "MATCH BEGINS IN",
+    "t": "マッチ開始まで"
+  },
+  "ui.raw.match_complete.313f7d09": {
+    "en": "Match complete",
+    "t": "試合完了"
+  },
+  "ui.raw.match_deployment.53507939": {
+    "en": "MATCH DEPLOYMENT",
+    "t": "試合展開"
+  },
+  "ui.raw.match_found.a72aa32e": {
+    "en": "MATCH FOUND",
+    "t": "マッチ成立"
+  },
+  "ui.raw.match_history.96c9c722": {
+    "en": "MATCH HISTORY",
+    "t": "試合履歴"
+  },
+  "ui.raw.match_history_will_appear_here_after_you_finish_.2cb13c75": {
+    "en": "Match history will appear here after you\nfinish a match.",
+    "t": "試合履歴は後でここに表示されます\n試合を終える。"
+  },
+  "ui.raw.match_in_progress.d120ca88": {
+    "en": "Match in progress",
+    "t": "試合中"
+  },
+  "ui.raw.match_mvp.252ea4f3": {
+    "en": "Match MVP",
+    "t": "マッチMVP"
+  },
+  "ui.raw.match_mvp.2c6bab3": {
+    "en": "MATCH MVP",
+    "t": "試合MVP"
+  },
+  "ui.raw.match_region.ca5740be": {
+    "en": "Match Region",
+    "t": "マッチ地域"
+  },
+  "ui.raw.match_reward_is_not_ready_yet.2633350b": {
+    "en": "Match reward is not ready yet.",
+    "t": "マッチ報酬はまだ準備できていません。"
+  },
+  "ui.raw.match_spectate.63298a29": {
+    "en": "MATCH SPECTATE",
+    "t": "試合を観戦"
+  },
+  "ui.raw.match_text_chat.7235f015": {
+    "en": "Match Text Chat",
+    "t": "試合チャット"
+  },
+  "ui.raw.match_type.c9391cf2": {
+    "en": "MATCH TYPE",
+    "t": "マッチタイプ"
+  },
+  "ui.raw.match_xp.101a0e3a": {
+    "en": "MATCH XP",
+    "t": "マッチXP"
+  },
+  "ui.raw.match_xp.c728ce5a": {
+    "en": "match XP",
+    "t": "マッチXP"
+  },
+  "ui.raw.matches.1f8f3dee": {
+    "en": "MATCHES",
+    "t": "試合数"
+  },
+  "ui.raw.matches_played_milestone.8e992e03": {
+    "en": "Matches played milestone.",
+    "t": "プレイしたマッチの目標。"
+  },
+  "ui.raw.matchmaking.17c41f0f": {
+    "en": "MATCHMAKING",
+    "t": "マッチメイク"
+  },
+  "ui.raw.matchmaking_cancelled.162044e": {
+    "en": "Matchmaking cancelled.",
+    "t": "マッチングはキャンセルされました。"
+  },
+  "ui.raw.max_tier_reached.5c1452b5": {
+    "en": "MAX TIER REACHED",
+    "t": "MAX ティア REACHED"
+  },
+  "ui.raw.melee.49b61a1b": {
+    "en": "MELEE",
+    "t": "近接"
+  },
+  "ui.raw.melee.4bc4e61b": {
+    "en": "Melee",
+    "t": "近接"
+  },
+  "ui.raw.melee_block.3c44e1fb": {
+    "en": "Melee / Block",
+    "t": "近接/ブロック"
+  },
+  "ui.raw.melee_charge.4cf08fcd": {
+    "en": "MELEE CHARGE",
+    "t": "近接チャージ"
+  },
+  "ui.raw.melee_strike.392e32cb": {
+    "en": "MELEE STRIKE",
+    "t": "近接攻撃"
+  },
+  "ui.raw.member.66bfd5c3": {
+    "en": "MEMBER",
+    "t": "ディストリビューター"
+  },
+  "ui.raw.member_invites_are_coming_soon.bd687b55": {
+    "en": "Member invites are coming soon.",
+    "t": "メンバー招待がまもなく届きます。"
+  },
+  "ui.raw.members.4ffd31b0": {
+    "en": "MEMBERS",
+    "t": "メンバー"
+  },
+  "ui.raw.members.ed3c96b0": {
+    "en": "Members",
+    "t": "メンバ"
+  },
+  "ui.raw.members_0.284f600a": {
+    "en": "Members {0}",
+    "t": "メンバー {0}"
+  },
+  "ui.raw.members_01.4046210e": {
+    "en": "Members {0}/{1}",
+    "t": "メンバー {0}/{1}"
+  },
+  "ui.raw.merge.c9626187": {
+    "en": "MERGE",
+    "t": "マージ"
+  },
+  "ui.raw.merge_accounts.8b8c78c6": {
+    "en": "MERGE ACCOUNTS?",
+    "t": "アカウントを統合"
+  },
+  "ui.raw.merging_label.aa8d0022": {
+    "en": "Merging {label}...",
+    "t": "{label}をマージしています..."
+  },
+  "ui.raw.message.ae0ed984": {
+    "en": "Message",
+    "t": "メッセージ"
+  },
+  "ui.raw.message_0.92056346": {
+    "en": "Message {0}",
+    "t": "メッセージ {0}"
+  },
+  "ui.raw.message_could_not_be_sent.c82717ad": {
+    "en": "Message could not be sent.",
+    "t": "メッセージを送信できませんでした。"
+  },
+  "ui.raw.message_is_empty.b0eb91e9": {
+    "en": "Message is empty.",
+    "t": "メッセージが空です"
+  },
+  "ui.raw.message_sent_to_0.c8e3ff91": {
+    "en": "Message sent to {0}.",
+    "t": "メッセージ送信済：{0}"
+  },
+  "ui.raw.minimum_level.4206700d": {
+    "en": "MINIMUM LEVEL",
+    "t": "最少レベル"
+  },
+  "ui.raw.missing_player_id.292ffdc9": {
+    "en": "Missing player id.",
+    "t": "プレイヤーIDがありません。"
+  },
+  "ui.raw.missions_achievements.4f513dc1": {
+    "en": "MISSIONS · ACHIEVEMENTS",
+    "t": "ミッション・実績"
+  },
+  "ui.raw.mobile_flanker_fast_slippery_hit-and-run.b78052c7": {
+    "en": "Mobile flanker. Fast, slippery, hit-and-run.",
+    "t": "機動力のあるフランカー。速い、滑りやすい、当て逃げ。"
+  },
+  "ui.raw.mobility.b689c14": {
+    "en": "MOBILITY",
+    "t": "機動力"
+  },
+  "ui.raw.mode.534e7732": {
+    "en": "Mode",
+    "t": "モード"
+  },
+  "ui.raw.mode.d628f312": {
+    "en": "MODE",
+    "t": "モード"
+  },
+  "ui.raw.month.a8761ba5": {
+    "en": "Month",
+    "t": "月"
+  },
+  "ui.raw.most_kills.685bbeab": {
+    "en": "Most Kills",
+    "t": "最多キル"
+  },
+  "ui.raw.most_kills.f37a6dcb": {
+    "en": "MOST KILLS",
+    "t": "最も多くキル"
+  },
+  "ui.raw.mouse_right_stick.fa391baf": {
+    "en": "Mouse / Right Stick",
+    "t": "マウス/右スティック"
+  },
+  "ui.raw.mouse_sensitivity.4e2acc8f": {
+    "en": "Mouse Sensitivity",
+    "t": "マウス感度"
+  },
+  "ui.raw.move.7f2c2a34": {
+    "en": "Move",
+    "t": "移動"
+  },
+  "ui.raw.move.c2064154": {
+    "en": "MOVE",
+    "t": "動く"
+  },
+  "ui.raw.multi_kill.2aba91a1": {
+    "en": "MULTI KILL!",
+    "t": "マルチキル!"
+  },
+  "ui.raw.music.584a1d74": {
+    "en": "Music",
+    "t": "音楽"
+  },
+  "ui.raw.my_clan.27e08601": {
+    "en": "MY CLAN",
+    "t": "マイクラン"
+  },
+  "ui.raw.my_clan.e1523041": {
+    "en": "My Clan",
+    "t": "マイクラン"
+  },
+  "ui.raw.n.cb0c01d1": {
+    "en": "N",
+    "t": "N"
+  },
+  "ui.raw.name_not_allowed.77db45af": {
+    "en": "Name not allowed.",
+    "t": "この名前は使用できません"
+  },
+  "ui.raw.name_saved.6c898a5d": {
+    "en": "Name saved.",
+    "t": "名前を保存しました。"
+  },
+  "ui.raw.name_your_class.68c29045": {
+    "en": "Name your class.",
+    "t": "クラスに名前を付けよう。"
+  },
+  "ui.raw.names_need_3-16_characters.4cf31a16": {
+    "en": "Names need 3-16 characters.",
+    "t": "名前は3〜16文字で入力してください。"
+  },
+  "ui.raw.near_me.88fc528f": {
+    "en": "NEAR ME",
+    "t": "自分の周辺"
+  },
+  "ui.raw.need_0.fda65093": {
+    "en": "NEED {0}",
+    "t": "{0}が必要だ！"
+  },
+  "ui.raw.need_0_battle_ryo.cc50e25d": {
+    "en": "NEED {0} BATTLE RYO",
+    "t": "バトルリョウが {0} 必要"
+  },
+  "ui.raw.need_0_ryo_for_1.519b77d5": {
+    "en": "NEED {0} RYO FOR {1}",
+    "t": "{1} にはリョウが {0} 必要"
+  },
+  "ui.raw.needs_prereq.363907fd": {
+    "en": "NEEDS PREREQ",
+    "t": "前提条件が必要"
+  },
+  "ui.raw.new.aad4ae31": {
+    "en": "NEW",
+    "t": "新しい"
+  },
+  "ui.raw.new_here.2d74c7e6": {
+    "en": "NEW HERE?",
+    "t": "ここは初めてですか?"
+  },
+  "ui.raw.new_item.b59cbbe4": {
+    "en": "New item",
+    "t": "新規アイテム"
+  },
+  "ui.raw.new_message_0.d376edca": {
+    "en": "New message: {0}",
+    "t": "新しいメッセージ: {0}"
+  },
+  "ui.raw.new_name_3-16_characters.16f1775c": {
+    "en": "New name (3-16 characters)",
+    "t": "新しい名前（3～16文字）"
+  },
+  "ui.raw.new_rotation_in_4d_9h.282703ad": {
+    "en": "New rotation in 4d 9h",
+    "t": "新ローテーションまで4日9時間"
+  },
+  "ui.raw.new_season.42142956": {
+    "en": "NEW SEASON",
+    "t": "新シーズン"
+  },
+  "ui.raw.next.5fbd55e8": {
+    "en": "NEXT",
+    "t": "次へ"
+  },
+  "ui.raw.next_0_xp.3d5afb24": {
+    "en": "NEXT: {0} XP",
+    "t": "次: {0} XP"
+  },
+  "ui.raw.nice.d49a347c": {
+    "en": "NICE",
+    "t": "いいね"
+  },
+  "ui.raw.nice_work_running_it_back.6705bacd": {
+    "en": "Nice work running it back!",
+    "t": "元に戻すのはうまくいきました!"
+  },
+  "ui.raw.ninja_name_test.6e132a6": {
+    "en": "NINJA Name Test",
+    "t": "忍者名テスト"
+  },
+  "ui.raw.ninja_path_season_1.1abfeb8f": {
+    "en": "Ninja Path · Season 1",
+    "t": "忍者道 · シーズン 1"
+  },
+  "ui.raw.ninjapvp_is_open_in_another_tab_window_or_device.6d4d8419": {
+    "en": "NinjaPvP is open in another tab, window, or device. Only one can be signed in at a time — refresh this page to play here instead.",
+    "t": "NinjaPvPは別のタブ、ウィンドウ、またはデバイスで開いています。一度にサインインできるのは1つだけです。このページを更新して、代わりにここでプレイしてください。"
+  },
+  "ui.raw.ninjapvp_is_temporarily_offline_please_check_bac.404296b5": {
+    "en": "NinjaPvP is temporarily offline. Please check back soon — refresh to try again.",
+    "t": "NinjaPvPは一時的にオフラインです。しばらくしてから再度ご確認ください。更新してもう一度お試しください。"
+  },
+  "ui.raw.no_active_events_right_now_check_back_soon.60181e94": {
+    "en": "No active events right now — check back soon!",
+    "t": "現在開催中のイベントはありません — またチェックしてね！"
+  },
+  "ui.raw.no_active_season_right_now_check_back_soon.c5997328": {
+    "en": "No active season right now — check back soon!",
+    "t": "現在アクティブなシーズンはありません。すぐにもう一度チェックしてください。"
+  },
+  "ui.raw.no_challenges_right_now_play_matches_to_make_pro.21d6754e": {
+    "en": "No challenges right now — play matches to make progress!",
+    "t": "今のところチャレンジはありません。進歩するには試合をプレイしてください!"
+  },
+  "ui.raw.no_champions_yet_this_week_win_an_online_match_t.6c9a086b": {
+    "en": "No champions yet this week — win an online match to claim rank #1!",
+    "t": "今週はまだヒーローがいません。オンラインマッチに勝利してランク1を獲得しましょう！"
+  },
+  "ui.raw.no_clan_chosen.1385e600": {
+    "en": "NO CLAN CHOSEN",
+    "t": "クランが選択されていません"
+  },
+  "ui.raw.no_clan_selected.d68dcea7": {
+    "en": "NO CLAN SELECTED",
+    "t": "クランが選択されていません"
+  },
+  "ui.raw.no_clan_yet.7062a016": {
+    "en": "No clan yet.",
+    "t": "まだクランがありません。"
+  },
+  "ui.raw.no_clans_found.69f66bff": {
+    "en": "No clans found.",
+    "t": "クランが見つかりません。"
+  },
+  "ui.raw.no_cooldowns.8dfbe5fc": {
+    "en": "No cooldowns",
+    "t": "クールダウンなし"
+  },
+  "ui.raw.no_cosmetic_catalog_available.5958eb89": {
+    "en": "No cosmetic catalog available.",
+    "t": "化粧品カタログはありません。"
+  },
+  "ui.raw.no_cosmetic_catalog_wired.4cd03f41": {
+    "en": "No cosmetic catalog wired.",
+    "t": "化粧品カタログは配線されていません。"
+  },
+  "ui.raw.no_daily_quests_right_now_play_a_match_to_start_.29883580": {
+    "en": "No daily quests right now — play a match to start your dailies!",
+    "t": "現在、デイリー クエストはありません。デイリーを開始するには、試合をプレイしてください。"
+  },
+  "ui.raw.no_friends_yet_add_one_above.d4c1415f": {
+    "en": "No friends yet — add one above.",
+    "t": "まだ友達がいません。上に1人追加してください。"
+  },
+  "ui.raw.no_friends_yet_search_to_add_one.1635bad3": {
+    "en": "No friends yet — search to add one.",
+    "t": "まだフレンドがいません — 検索して追加しよう。"
+  },
+  "ui.raw.no_jutsus_found_in_the_catalog.c0a593ad": {
+    "en": "No jutsus found in the catalog.",
+    "t": "カタログに術はありません。"
+  },
+  "ui.raw.no_matching_ninjas.6eb25510": {
+    "en": "No matching ninjas.",
+    "t": "該当するニンジャはいません。"
+  },
+  "ui.raw.no_messages_yet_say_hi.9bf78016": {
+    "en": "No messages yet. Say hi.",
+    "t": "まだメッセージはありません。挨拶しましょう。"
+  },
+  "ui.raw.no_ninja_found_try_a_different_name.45d81a24": {
+    "en": "No ninja found. Try a different name.",
+    "t": "忍者が見つかりません。別の名前をお試しください。"
+  },
+  "ui.raw.no_other_players_in_this_match_to_report.f2cc15c7": {
+    "en": "No other players in this match to report.",
+    "t": "この試合に報告する他のプレイヤーはいません。"
+  },
+  "ui.raw.no_pending_requests.d1d6a0a9": {
+    "en": "No pending requests.",
+    "t": "保留中の申請はありません。"
+  },
+  "ui.raw.no_prestige_yet.d0b376c9": {
+    "en": "NO PRESTIGE YET",
+    "t": "まだ名声はありません"
+  },
+  "ui.raw.no_profile_loaded.c887a506": {
+    "en": "No profile loaded.",
+    "t": "プロファイルがロードされていません。"
+  },
+  "ui.raw.no_purchases_yet.9f5050ee": {
+    "en": "No purchases yet.",
+    "t": "購入はまだありません。"
+  },
+  "ui.raw.no_ryo_to_double.8b37e40": {
+    "en": "No Ryo to double.",
+    "t": "倍増するRyoがありません。"
+  },
+  "ui.raw.no_scores_yet_play_a_match.37ffb200": {
+    "en": "No scores yet — play a match!",
+    "t": "まだスコアはありません — 試合をしてください!"
+  },
+  "ui.raw.no_scores_yet_play_a_match_to_set_the_first_reco.89537383": {
+    "en": "No scores yet — play a match to set the first record!",
+    "t": "まだスコアはありません — 試合をプレイして最初の記録を樹立してください!"
+  },
+  "ui.raw.no_squadmate_to_buy.1db7e176": {
+    "en": "NO SQUADMATE TO BUY",
+    "t": "購入できるチームメイトなし"
+  },
+  "ui.raw.no_teams_no_mercy_every_ninja_you_drop_climbs_yo.cba027b6": {
+    "en": "No teams, no mercy. Every ninja you drop climbs your kill count.",
+    "t": "チームなし、容赦なし。倒したニンジャの数だけキルが積み上がる。"
+  },
+  "ui.raw.nobody_blocked_keep_it_that_way.7eabba12": {
+    "en": "Nobody blocked. Keep it that way.",
+    "t": "ブロック中の相手はいません。その調子です。"
+  },
+  "ui.raw.node_details.e92737df": {
+    "en": "NODE DETAILS",
+    "t": "ノード詳細"
+  },
+  "ui.raw.node_locked_unlock_it_through_progression_first.500ef6e6": {
+    "en": "Node locked. Unlock it through progression first.",
+    "t": "ノードはロックされています。先に進行で解放してください。"
+  },
+  "ui.raw.none.732a0f1b": {
+    "en": "NONE",
+    "t": "無し"
+  },
+  "ui.raw.not_connected_try_again_later.f3d7b124": {
+    "en": "Not connected — try again later.",
+    "t": "接続されていません。しばらくしてからもう一度お試し"
+  },
+  "ui.raw.not_enough_ryo.a3990566": {
+    "en": "Not enough Ryo.",
+    "t": "Ryo が足りません。"
+  },
+  "ui.raw.not_enough_ryo.e5943cec": {
+    "en": "NOT ENOUGH RYO",
+    "t": "RYOが足りません"
+  },
+  "ui.raw.not_enough_ryo_for_the_premium_pass.3b77c610": {
+    "en": "Not enough Ryo for the premium pass.",
+    "t": "プレミアムパスにはリョウが足りません。"
+  },
+  "ui.raw.not_enough_shards.5b85468f": {
+    "en": "NOT ENOUGH SHARDS",
+    "t": "かけらが足りません"
+  },
+  "ui.raw.not_enough_shards.7195933": {
+    "en": "Not enough shards.",
+    "t": "シャードが足りません。"
+  },
+  "ui.raw.not_now.49bafc6e": {
+    "en": "NOT NOW",
+    "t": "今じゃない"
+  },
+  "ui.raw.not_yet.a3ab279c": {
+    "en": "NOT YET",
+    "t": "まだ"
+  },
+  "ui.raw.not_yet.e3033adc": {
+    "en": "Not Yet",
+    "t": "まだ"
+  },
+  "ui.raw.nothing_new_unlocks_at_this_level.68230c2a": {
+    "en": "Nothing new unlocks at this level.",
+    "t": "このレベルでは新しいものはアンロックされません。"
+  },
+  "ui.raw.numbered_seal_input.d34cf85a": {
+    "en": "NUMBERED SEAL INPUT",
+    "t": "番号付きシール入力"
+  },
+  "ui.raw.o-kuni-nushi.68dbb0cc": {
+    "en": "O-KUNI-NUSHI",
+    "t": "O - KUNI - NUSHI"
+  },
+  "ui.raw.objective.ab889b18": {
+    "en": "OBJECTIVE",
+    "t": "客観的"
+  },
+  "ui.raw.off.2e1505ea": {
+    "en": "OFF",
+    "t": "オフ"
+  },
+  "ui.raw.off.f2a3bff7": {
+    "en": "● OFF",
+    "t": "オフ"
+  },
+  "ui.raw.off_chat_disabled.ec3533d4": {
+    "en": "OFF — chat disabled",
+    "t": "OFF — チャット無効"
+  },
+  "ui.raw.officer.dcf6b319": {
+    "en": "OFFICER",
+    "t": "士官"
+  },
+  "ui.raw.offline.e0819448": {
+    "en": "OFFLINE",
+    "t": "オフライン"
+  },
+  "ui.raw.offline_0.45634206": {
+    "en": "Offline — {0}",
+    "t": "オフライン — {0}"
+  },
+  "ui.raw.offline_0.4dc9fad4": {
+    "en": "Offline — 0",
+    "t": "オフライン — 0"
+  },
+  "ui.raw.ok.85e4b82f": {
+    "en": "OK",
+    "t": "生存"
+  },
+  "ui.raw.one_blessing_is_always_free_rotation_changes_wee.7c3cb86f": {
+    "en": "One blessing is always free — rotation changes weekly.",
+    "t": "祝福は常に1つ無料 — ローテーションは毎週変わります。"
+  },
+  "ui.raw.one_click_best_match.f9bc6291": {
+    "en": "One Click · Best Match",
+    "t": "ワンクリック · 最適なマッチ"
+  },
+  "ui.raw.one_perk_per_stat_slot_each_boosts_a_different_a.c106a9f1": {
+    "en": "One perk per stat slot — each boosts a different attribute.",
+    "t": "ステータス枠ごとに1つのパーク — それぞれ異なる属性を強化します。"
+  },
+  "ui.raw.online_0.a879b28c": {
+    "en": "Online — {0}",
+    "t": "オンライン — {0}"
+  },
+  "ui.raw.online_0.ce260b9e": {
+    "en": "Online — 0",
+    "t": "オンライン — 0"
+  },
+  "ui.raw.online_unavailable_playing_offline_vs_bots.9988c7e0": {
+    "en": "Online unavailable — playing offline vs bots.",
+    "t": "オンラインを利用できません。オフラインでボットと対戦します。"
+  },
+  "ui.raw.open.11505d89": {
+    "en": "OPEN",
+    "t": "オ―プン"
+  },
+  "ui.raw.open.538b10e9": {
+    "en": "Open",
+    "t": "開く"
+  },
+  "ui.raw.open_all_levels.4c4295a2": {
+    "en": "OPEN   ·   ALL LEVELS",
+    "t": "オープン・全レベル"
+  },
+  "ui.raw.open_clans.7f9ea0a8": {
+    "en": "OPEN CLANS",
+    "t": "公開クラン"
+  },
+  "ui.raw.open_clans_0.ace20f66": {
+    "en": "Open clans — {0}",
+    "t": "公開クラン: {0}"
+  },
+  "ui.raw.open_slot.45233477": {
+    "en": "Open slot",
+    "t": "オープンスロット"
+  },
+  "ui.raw.open_store.d3e92304": {
+    "en": "OPEN STORE",
+    "t": "ストアを開く"
+  },
+  "ui.raw.opening_0n0_shards.6c16a060": {
+    "en": "Opening {0:N0} Shards…",
+    "t": "{0:N0} シャードを開封中…"
+  },
+  "ui.raw.opening_ad_for_0.139200d": {
+    "en": "Opening ad for {0}…",
+    "t": "{0} の広告を開いています…"
+  },
+  "ui.raw.opening_ad_for_0.18c1f6bd": {
+    "en": "Opening ad for {0}...",
+    "t": "{0}の広告を開いています..."
+  },
+  "ui.raw.opening_braincloud_account_deletion_page.7faa5ba0": {
+    "en": "Opening BrainCloud account deletion page.",
+    "t": "BrainCloudアカウント削除ページを開きます。"
+  },
+  "ui.raw.opening_google_sign-in.462f402d": {
+    "en": "Opening Google sign-in...",
+    "t": "Googleサインインを開いています..."
+  },
+  "ui.raw.opening_optional_ryo_ad.68612312": {
+    "en": "Opening optional Ryo ad...",
+    "t": "任意のRyo広告を開いています..."
+  },
+  "ui.raw.opening_optional_xp_ad.7403d582": {
+    "en": "Opening optional XP ad...",
+    "t": "任意のXP広告を開いています..."
+  },
+  "ui.raw.opening_secure_checkout.724601ce": {
+    "en": "Opening secure checkout…",
+    "t": "セキュアチェックアウトを開いています…"
+  },
+  "ui.raw.opening_the_clan.8a3149e2": {
+    "en": "Opening the clan…",
+    "t": "クランを開いています..."
+  },
+  "ui.raw.opening_your_email_app_for_a_data_access_request.fb492f60": {
+    "en": "Opening your email app for a data access request.",
+    "t": "データアクセスリクエストのためにメールアプリを開きます。"
+  },
+  "ui.raw.or.7ce4aa04": {
+    "en": "OR",
+    "t": "または"
+  },
+  "ui.raw.or_share_an_invite_link.5ef74a95": {
+    "en": "Or share an invite link:",
+    "t": "または招待リンクを共有してください。"
+  },
+  "ui.raw.overview.6a494fba": {
+    "en": "Overview",
+    "t": "概要"
+  },
+  "ui.raw.overview.f6e408da": {
+    "en": "OVERVIEW",
+    "t": "概要"
+  },
+  "ui.raw.owned.5eed5a2b": {
+    "en": "✓  OWNED",
+    "t": "✓  所有済み"
+  },
+  "ui.raw.owned.79d8b62f": {
+    "en": "✓ OWNED",
+    "t": "✓ 所有済み"
+  },
+  "ui.raw.owned.8b316e1e": {
+    "en": "OWNED",
+    "t": "所有済み"
+  },
+  "ui.raw.owned.e367307e": {
+    "en": "owned",
+    "t": "所有している"
+  },
+  "ui.raw.p.d50c118f": {
+    "en": "P",
+    "t": "P"
+  },
+  "ui.raw.p0_wins.7c48799a": {
+    "en": "P{0} WINS",
+    "t": "P{0} 勝利"
+  },
+  "ui.raw.parkour.f34687a5": {
+    "en": "PARKOUR",
+    "t": "パルクール"
+  },
+  "ui.raw.party.32b29937": {
+    "en": "Party",
+    "t": "パーティー"
+  },
+  "ui.raw.party.f51b2bb7": {
+    "en": "PARTY",
+    "t": "パーティー"
+  },
+  "ui.raw.party_0.40be0b5b": {
+    "en": "Party — 0",
+    "t": "パーティ"
+  },
+  "ui.raw.party_0.f697617d": {
+    "en": "Party — {0}",
+    "t": "パーティー — {0}"
+  },
+  "ui.raw.party_battlemaster_queues_the_rematch.8854f18": {
+    "en": "Party battlemaster queues the rematch.",
+    "t": "パーティーのバトルマスターが再戦をキューに入れます。"
+  },
+  "ui.raw.party_battlemaster_queues_the_squad.455d280": {
+    "en": "Party battlemaster queues the squad.",
+    "t": "パーティーのバトルマスターが部隊をキューに入れます。"
+  },
+  "ui.raw.party_chat_ready.ddcf2c72": {
+    "en": "Party chat ready.",
+    "t": "パーティーチャット準備完了。"
+  },
+  "ui.raw.party_invite.a87292c0": {
+    "en": "PARTY INVITE",
+    "t": "パーティーへの招待"
+  },
+  "ui.raw.party_invite_from_0.1635906c": {
+    "en": "Party invite from {0}.",
+    "t": "{0} からのパーティー招待。"
+  },
+  "ui.raw.party_invite_sent_to_name.a9b5d836": {
+    "en": "Party invite sent to {name}.",
+    "t": "{name}にパーティー招待を送信しました。"
+  },
+  "ui.raw.party_invites_not_available_yet.3cbe3221": {
+    "en": "Party invites not available yet.",
+    "t": "パーティー招待はまだ利用できません。"
+  },
+  "ui.raw.party_leader_starts_matchmaking.173efc5d": {
+    "en": "Party leader starts matchmaking.",
+    "t": "パーティーリーダーがマッチングを開始します。"
+  },
+  "ui.raw.party_leader_starts_the_rematch.4ff5852a": {
+    "en": "Party leader starts the rematch.",
+    "t": "パーティーリーダーが再戦を開始します。"
+  },
+  "ui.raw.party_not_active.34f82cf2": {
+    "en": "Party not active.",
+    "t": "パーティーがアクティブではありません。"
+  },
+  "ui.raw.party_service_unavailable.3461c600": {
+    "en": "Party service unavailable.",
+    "t": "パーティーサービスはご利用いただけません。"
+  },
+  "ui.raw.party_service_unavailable_sign_in_connect_first.a824376f": {
+    "en": "Party service unavailable — sign in / connect first.",
+    "t": "パーティー サービスは利用できません — まずサインイン/接続してください。"
+  },
+  "ui.raw.pass.24965098": {
+    "en": "PASS",
+    "t": "パス"
+  },
+  "ui.raw.pass_holders.dd242d7f": {
+    "en": "Pass holders",
+    "t": "パスホルダー"
+  },
+  "ui.raw.passive.f41c993e": {
+    "en": "PASSIVE",
+    "t": "パッシブ"
+  },
+  "ui.raw.passive_0.ffdbe849": {
+    "en": "PASSIVE · {0}",
+    "t": "パッシブ · {0}"
+  },
+  "ui.raw.password.21102718": {
+    "en": "PASSWORD",
+    "t": "パスワード"
+  },
+  "ui.raw.password.2cc30838": {
+    "en": "Password",
+    "t": "パスワード"
+  },
+  "ui.raw.password_reset_emails_are_not_yet_available.7fc67fc8": {
+    "en": "Password reset emails are not yet available.",
+    "t": "パスワードリセットメールはまだ利用できません。"
+  },
+  "ui.raw.patch_notes_and_updates.5db69443": {
+    "en": "Patch notes and updates",
+    "t": "パッチノートとアップデート"
+  },
+  "ui.raw.patch_notes_are_unavailable_right_now_see_ninjap.b7d8d7f2": {
+    "en": "Patch notes are unavailable right now — see ninjapvp.com",
+    "t": "パッチノートは現在利用できません。ninjapvp.com を確認してください"
+  },
+  "ui.raw.pattern.4a381e09": {
+    "en": "PATTERN",
+    "t": "パターン"
+  },
+  "ui.raw.pause.44f9bf2d": {
+    "en": "Pause",
+    "t": "一時停止"
+  },
+  "ui.raw.pause.4762b66d": {
+    "en": "PAUSE",
+    "t": "一時停止"
+  },
+  "ui.raw.paused.8964c28b": {
+    "en": "PAUSED",
+    "t": "一時停止"
+  },
+  "ui.raw.pending.119c511c": {
+    "en": "PENDING",
+    "t": "ＰＥＮＤＩＮＧ"
+  },
+  "ui.raw.pending.3352afdc": {
+    "en": "Pending",
+    "t": "保留中"
+  },
+  "ui.raw.per_mode.567c7d4f": {
+    "en": "PER MODE",
+    "t": "モード別"
+  },
+  "ui.raw.perks.797d6bca": {
+    "en": "PERKS",
+    "t": "パーク"
+  },
+  "ui.raw.pick_a_clan_to_share_shinobi.8a302cff": {
+    "en": "Pick a clan to share, shinobi.",
+    "t": "シェアするクランを選ぶんだ、忍。"
+  },
+  "ui.raw.pick_a_trinket_slot_to_choose_a_perk.5021baa7": {
+    "en": "Pick a trinket slot to choose a perk.",
+    "t": "トリンケット枠を選んでパークを選択してください。"
+  },
+  "ui.raw.pick_the_shuriken_you_take_into_battle_each_thro.ef7e909e": {
+    "en": "Pick the shuriken you take into battle — each throws differently.",
+    "t": "戦いに持ち込む手裏剣を選択します。それぞれ投げ方が異なります。"
+  },
+  "ui.raw.pick_your_shinobi_you_can_change_cosmetics_later.2cfaf31a": {
+    "en": "Pick your shinobi — you can change cosmetics later in the Locker.",
+    "t": "忍を選んでください。化粧品は後でロッカーで変更できます。"
+  },
+  "ui.raw.ping_drop.d9e466b2": {
+    "en": "PING DROP",
+    "t": "降下地点をマーク"
+  },
+  "ui.raw.ping_landing.926350aa": {
+    "en": "PING LANDING",
+    "t": "着地点をマーク"
+  },
+  "ui.raw.placed.51e0efc8": {
+    "en": "PLACED",
+    "t": "順位"
+  },
+  "ui.raw.placement.8eb25d20": {
+    "en": "Placement",
+    "t": "順位"
+  },
+  "ui.raw.placement.9b8a4ee0": {
+    "en": "PLACEMENT",
+    "t": "順位"
+  },
+  "ui.raw.placement_bonus.1d6b9797": {
+    "en": "PLACEMENT BONUS",
+    "t": "順位ボーナス"
+  },
+  "ui.raw.plates.ad614890": {
+    "en": "PLATES",
+    "t": "鋼板"
+  },
+  "ui.raw.platform_sign-in_failed_try_again.ea027a1": {
+    "en": "Platform sign-in failed. Try again.",
+    "t": "プラットフォームのサインインに失敗しました。もう一度お試しください。"
+  },
+  "ui.raw.play.ac85eb63": {
+    "en": "PLAY",
+    "t": "プレイ"
+  },
+  "ui.raw.play_again.74c5642b": {
+    "en": "PLAY AGAIN",
+    "t": "もう一度"
+  },
+  "ui.raw.play_as_guest.b2a93d5d": {
+    "en": "PLAY AS GUEST",
+    "t": "ゲストでプレイ"
+  },
+  "ui.raw.play_matches_to_earn_xp_and_level_up_rewards_unl.92b4d8dc": {
+    "en": "Play matches to earn XP and level up — rewards unlock at each level!",
+    "t": "試合をプレイして XP を獲得し、レベルアップします。各レベルで報酬のロックが解除されます。"
+  },
+  "ui.raw.play_private.4065c500": {
+    "en": "PLAY PRIVATE",
+    "t": "プライベートでプレイ"
+  },
+  "ui.raw.player.bd490d80": {
+    "en": "PLAYER",
+    "t": "プレイヤー"
+  },
+  "ui.raw.player_blocked.d15b092": {
+    "en": "Player blocked.",
+    "t": "プレイヤーをブロックしました。"
+  },
+  "ui.raw.player_unblocked.433a38c9": {
+    "en": "Player unblocked.",
+    "t": "プレイヤーのブロックを解除しました。"
+  },
+  "ui.raw.playername_blocked.2ce2a56f": {
+    "en": "{playerName} blocked.",
+    "t": "{playerName}をブロックしました。"
+  },
+  "ui.raw.players.cd00c329": {
+    "en": "PLAYERS",
+    "t": "プレイヤー"
+  },
+  "ui.raw.players_0_1_preparing_match.3017b37d": {
+    "en": "Players  {0} / {1}  ·  Preparing match",
+    "t": "プレイヤー  {0} / {1}  ·  マッチ準備中"
+  },
+  "ui.raw.playing_elsewhere.7e9d5c45": {
+    "en": "PLAYING ELSEWHERE",
+    "t": "他の場所でプレイする"
+  },
+  "ui.raw.pledging_to_the_clan.7b56099d": {
+    "en": "Pledging to the clan…",
+    "t": "一族に忠誠を誓う…"
+  },
+  "ui.raw.poki.f3b40e68": {
+    "en": "Poki",
+    "t": "ポキ"
+  },
+  "ui.raw.power.8cca7226": {
+    "en": "POWER",
+    "t": "パワー"
+  },
+  "ui.raw.practice.615b40b0": {
+    "en": "PRACTICE",
+    "t": "練習する"
+  },
+  "ui.raw.practice_movement_jutsu.5f4b8e47": {
+    "en": "PRACTICE MOVEMENT + JUTSU",
+    "t": "動きの練習 + JUTSU"
+  },
+  "ui.raw.practice_range.3564e2e5": {
+    "en": "PRACTICE RANGE",
+    "t": "練習場"
+  },
+  "ui.raw.practice_shurikens_and_jutsu_with_no_timer.3c59b6de": {
+    "en": "Practice shurikens and jutsu with no timer.",
+    "t": "タイマーなしで手裏剣や術の練習ができます。"
+  },
+  "ui.raw.premium.bcff419e": {
+    "en": "PREMIUM",
+    "t": "プレミアム"
+  },
+  "ui.raw.premium_active.45f8f3ec": {
+    "en": "PREMIUM ACTIVE",
+    "t": "プレミアムパス・アクティブ"
+  },
+  "ui.raw.premium_pass_required.6824232c": {
+    "en": "PREMIUM PASS REQUIRED",
+    "t": "プレミアムパスが必要です"
+  },
+  "ui.raw.premium_real_money.d617d4ad": {
+    "en": "PREMIUM · REAL MONEY",
+    "t": "プレミアム・リアルマネー"
+  },
+  "ui.raw.premium_track.78f2ee89": {
+    "en": "PREMIUM TRACK",
+    "t": "プレミアムトラック"
+  },
+  "ui.raw.preparing.edd72faf": {
+    "en": "PREPARING",
+    "t": "準備中"
+  },
+  "ui.raw.preparing_match.327fd7be": {
+    "en": "Preparing match",
+    "t": "マッチ準備中"
+  },
+  "ui.raw.press_0.656744f6": {
+    "en": "Press {0}",
+    "t": "{0} を押してください"
+  },
+  "ui.raw.press_done_to_save_-_settings_are_stored_on_this.d5c3370c": {
+    "en": "Press DONE to save - settings are stored on this device.",
+    "t": "完了を押して保存 - 設定はこの端末に保存されます。"
+  },
+  "ui.raw.prestige.43867b18": {
+    "en": "PRESTIGE",
+    "t": "プレステージ"
+  },
+  "ui.raw.prestige.73b3de65": {
+    "en": "PRESTIGE?",
+    "t": "プレステージ？"
+  },
+  "ui.raw.prestige_rewards.6e49a264": {
+    "en": "PRESTIGE REWARDS",
+    "t": "プレステージ報酬"
+  },
+  "ui.raw.prestige_unavailable_check_your_connection.e357c437": {
+    "en": "Prestige unavailable — check your connection.",
+    "t": "プレステージが利用できません — 接続を確認してください。"
+  },
+  "ui.raw.prestiged_to_rank_0_level_reset_to_1.78f5aeff": {
+    "en": "Prestiged to rank {0}! Level reset to {1}.",
+    "t": "プレステージ ランク {0} に到達！レベルが {1} にリセットされました。"
+  },
+  "ui.raw.prestiging.99032c6f": {
+    "en": "Prestiging…",
+    "t": "威信をかけて…"
+  },
+  "ui.raw.prev.78ea38f0": {
+    "en": "PREV",
+    "t": "前"
+  },
+  "ui.raw.primary_throwable.68d2d9dd": {
+    "en": "PRIMARY THROWABLE",
+    "t": "プライマリ・スロワブル"
+  },
+  "ui.raw.privacy.a0bbe527": {
+    "en": "PRIVACY",
+    "t": "プライバシー"
+  },
+  "ui.raw.privacy_policy.2526541f": {
+    "en": "Privacy Policy",
+    "t": "プライバシーポリシー"
+  },
+  "ui.raw.privacy_policy.979caf7f": {
+    "en": "PRIVACY POLICY",
+    "t": "プライバシーポリシー"
+  },
+  "ui.raw.private.c4e0eeac": {
+    "en": "PRIVATE",
+    "t": "非公開"
+  },
+  "ui.raw.private_invite_only_no_random_fill.402c794a": {
+    "en": "Private — invite only. No random fill.",
+    "t": "プライベート—招待者のみ。ランダムな記入はできません。"
+  },
+  "ui.raw.private_match.7aac087d": {
+    "en": "PRIVATE MATCH",
+    "t": "プライベートマッチ"
+  },
+  "ui.raw.private_party_no_longer_available_finding_a_new_.e32ef7f0": {
+    "en": "Private party no longer available. Finding a new match...",
+    "t": "貸切パーティーはご利用いただけなくなりました。新しいマッチを探しています..."
+  },
+  "ui.raw.private_squad_ready_invite_or_share_the_code.bceb1bfe": {
+    "en": "Private squad ready — invite or share the code.",
+    "t": "プライベートチームの準備ができました—コードを招待または共有してください。"
+  },
+  "ui.raw.processing.34c199e6": {
+    "en": "Processing",
+    "t": "加工"
+  },
+  "ui.raw.profile_id_0_full_profile_viewer_coming_in_a_fut.a6b9b966": {
+    "en": "Profile ID: {0}\nFull profile viewer coming in a future update.",
+    "t": "プロフィールID: {0}\n完全なプロフィール表示は今後のアップデートで追加されます。"
+  },
+  "ui.raw.profile_rank_and_combat_record.97225d12": {
+    "en": "Profile, rank, and combat record.",
+    "t": "プロフィール、階級、戦績など。"
+  },
+  "ui.raw.profile_unavailable_check_your_connection.beab8ca9": {
+    "en": "Profile unavailable — check your connection.",
+    "t": "プロフィールを取得できません。接続を確認してください。"
+  },
+  "ui.raw.progress_saves_only_on_this_device.2ef06335": {
+    "en": "Progress saves only on this device",
+    "t": "進行状況はこの端末にのみ保存されます"
+  },
+  "ui.raw.progression.d5f39488": {
+    "en": "PROGRESSION",
+    "t": "進行"
+  },
+  "ui.raw.public.34a99880": {
+    "en": "PUBLIC",
+    "t": "公開"
+  },
+  "ui.raw.public_open_slots_fill_from_matchmaking.502e15b0": {
+    "en": "Public — open slots fill from matchmaking.",
+    "t": "公開—マッチメイキングから空いているスロットがいっぱいになります。"
+  },
+  "ui.raw.purchase.7d279ba2": {
+    "en": "PURCHASE",
+    "t": "購入"
+  },
+  "ui.raw.purchase_complete.72ca653d": {
+    "en": "Purchase Complete",
+    "t": "購入完了"
+  },
+  "ui.raw.purchase_complete_adding_0n01_to_your_balance.11d728a9": {
+    "en": "Purchase complete — adding {0:N0}{1} to your balance…",
+    "t": "購入完了 — {0:N0}{1} を残高に追加しています…"
+  },
+  "ui.raw.purchase_failed.6c51e1e7": {
+    "en": "PURCHASE FAILED",
+    "t": "購入に失敗しました"
+  },
+  "ui.raw.purchase_history.5b5441ee": {
+    "en": "PURCHASE HISTORY",
+    "t": "購入履歴"
+  },
+  "ui.raw.purchase_history.ab35904e": {
+    "en": "Purchase History",
+    "t": "購入履歴"
+  },
+  "ui.raw.purchase_ryo_coming_soon.cd204d44": {
+    "en": "Purchase Ryo — coming soon.",
+    "t": "リョウを購入する — 近日発売予定。"
+  },
+  "ui.raw.purchase_started.f30ab3a7": {
+    "en": "Purchase Started",
+    "t": "購入開始"
+  },
+  "ui.raw.purchase_unavailable.7e1d5f18": {
+    "en": "Purchase Unavailable",
+    "t": "購入できません"
+  },
+  "ui.raw.put_it_all_together_-_take_down_a_training_dummy.31b97273": {
+    "en": "Put it all together - take down a training dummy.",
+    "t": "すべてをまとめて、トレーニングダミーを倒してください。"
+  },
+  "ui.raw.q_e.2cb1459a": {
+    "en": "Q · E",
+    "t": "Q · E"
+  },
+  "ui.raw.quads_16-64_competitors.1896da31": {
+    "en": "Quads · 16-64 competitors",
+    "t": "クアッド · 16-64人"
+  },
+  "ui.raw.quality.6644bac6": {
+    "en": "QUALITY",
+    "t": "品質"
+  },
+  "ui.raw.quality_preset.57cefc29": {
+    "en": "Quality Preset",
+    "t": "品質プリセット"
+  },
+  "ui.raw.quest.af8c40dd": {
+    "en": "Quest",
+    "t": "クエスト"
+  },
+  "ui.raw.quest_xp_feeds_the_pass.e03bac9a": {
+    "en": "QUEST XP FEEDS THE PASS",
+    "t": "クエストXPがパスを進める"
+  },
+  "ui.raw.quests.2476f2ca": {
+    "en": "QUESTS",
+    "t": "クエスト"
+  },
+  "ui.raw.quests_advanced.f098fedc": {
+    "en": "QUESTS ADVANCED",
+    "t": "クエスト進行"
+  },
+  "ui.raw.queue_closes_in_0.e4d79b8": {
+    "en": "Queue closes in {0}…",
+    "t": "待機列は {0} 後に締め切られます…"
+  },
+  "ui.raw.quick-dash.a3955eff": {
+    "en": "QUICK-DASH",
+    "t": "クイックダッシュ"
+  },
+  "ui.raw.quick-dash_while_airborne_to_chase_or_escape_in_.35c038f9": {
+    "en": "Quick-dash while airborne to chase or escape in the air.",
+    "t": "空中でクイックダッシュして、追撃や離脱に使います。"
+  },
+  "ui.raw.quick_match.5af6220d": {
+    "en": "QUICK MATCH",
+    "t": "クイックマッチ"
+  },
+  "ui.raw.quick_match.5af65acd": {
+    "en": "Quick Match",
+    "t": "クイックマッチ"
+  },
+  "ui.raw.quick_match_the_arena.4478158c": {
+    "en": "Quick Match · The Arena",
+    "t": "クイックマッチ・アリーナ"
+  },
+  "ui.raw.quick_play.5969d6fe": {
+    "en": "Quick Play",
+    "t": "クイックプレイ"
+  },
+  "ui.raw.quick_rounds_sharp_movement_no_wasted_chrome.2c8e3877": {
+    "en": "Quick rounds. Sharp movement. No wasted chrome.",
+    "t": "クイックラウンド。鋭い動き。無駄なクロムはありません。"
+  },
+  "ui.raw.quick_settings.bc06e739": {
+    "en": "QUICK SETTINGS",
+    "t": "クイック設定"
+  },
+  "ui.raw.quit_to_lobby.fc243d83": {
+    "en": "Quit to Lobby",
+    "t": "ロビーへ戻る"
+  },
+  "ui.raw.quit_to_menu.21c7c7ca": {
+    "en": "QUIT TO MENU",
+    "t": "メニューに戻る"
+  },
+  "ui.raw.r.d70c14b5": {
+    "en": "R",
+    "t": "R"
+  },
+  "ui.raw.rage.7c047f4c": {
+    "en": "RAGE",
+    "t": "怒り"
+  },
+  "ui.raw.raise_your_sword_guard_to_reduce_frontal_hits.df5bcb1d": {
+    "en": "Raise your sword guard to reduce frontal hits.",
+    "t": "刀で構えて、正面からの攻撃のダメージを軽減します。"
+  },
+  "ui.raw.rampage.d6ab0e9b": {
+    "en": "RAMPAGE!",
+    "t": "ランページ!"
+  },
+  "ui.raw.random_color.11768a69": {
+    "en": "RANDOM COLOR",
+    "t": "ランダムな着色"
+  },
+  "ui.raw.randomize.caea225c": {
+    "en": "RANDOMIZE",
+    "t": "ランダム"
+  },
+  "ui.raw.rank_0.b4c0a54": {
+    "en": "RANK #{0}",
+    "t": "ランク #{0}"
+  },
+  "ui.raw.rank_reached.6c3a5f59": {
+    "en": "RANK REACHED",
+    "t": "ランクに到達しました"
+  },
+  "ui.raw.rank_sync.f5901d5a": {
+    "en": "RANK SYNC",
+    "t": "ランク同期"
+  },
+  "ui.raw.rank_up.7e173313": {
+    "en": "RANK UP!",
+    "t": "ランクアップ！"
+  },
+  "ui.raw.ranks.b73ee4dc": {
+    "en": "RANKS",
+    "t": "ランク"
+  },
+  "ui.raw.rarity.b1596d4a": {
+    "en": "RARITY",
+    "t": "レアリティ"
+  },
+  "ui.raw.rate.abd56ca7": {
+    "en": "RATE",
+    "t": "レート"
+  },
+  "ui.raw.rating.95487d10": {
+    "en": "RATING",
+    "t": "評価"
+  },
+  "ui.raw.reach_level_0.d6a94e2c": {
+    "en": "REACH LEVEL {0}",
+    "t": "レベル {0} に到達"
+  },
+  "ui.raw.reach_level_0_to_prestige_youre_at_1.58bea6cc": {
+    "en": "Reach level {0} to prestige (you're at {1}).",
+    "t": "プレステージするにはレベル {0} に到達してください（現在 {1}）。"
+  },
+  "ui.raw.reach_the_prestige_rank_to_unlock_the_reward.600d36b1": {
+    "en": "Reach the prestige rank to unlock the reward.",
+    "t": "名声ランクに到達して報酬をアンロックしましょう。"
+  },
+  "ui.raw.ready.3022c9c5": {
+    "en": "✓ READY",
+    "t": "✓ 準備完了"
+  },
+  "ui.raw.ready.cdda2cd4": {
+    "en": "READY",
+    "t": "準備完了"
+  },
+  "ui.raw.ready_to_claim.e13c4f21": {
+    "en": "READY TO CLAIM",
+    "t": "受け取り可能"
+  },
+  "ui.raw.ready_up.d6010061": {
+    "en": "READY UP",
+    "t": "準備完了 UP"
+  },
+  "ui.raw.recent.e87f4c5e": {
+    "en": "RECENT",
+    "t": "最近の"
+  },
+  "ui.raw.recommended.543a0e8c": {
+    "en": "RECOMMENDED",
+    "t": "おすすめ"
+  },
+  "ui.raw.recon.b4955c94": {
+    "en": "RECON",
+    "t": "偵察"
+  },
+  "ui.raw.reconnect_your_controller_to_continue.32ee50f1": {
+    "en": "Reconnect your controller to continue",
+    "t": "続行するにはコントローラーを再接続してください"
+  },
+  "ui.raw.reconnecting.23145faa": {
+    "en": "RECONNECTING",
+    "t": "再接続中"
+  },
+  "ui.raw.record_0_assists_across_all_modes.c970c5e2": {
+    "en": "Record {0} assists across all modes.",
+    "t": "全モードで {0} 回アシストを記録する。"
+  },
+  "ui.raw.record_1_assist_across_all_modes.521bfe6": {
+    "en": "Record 1 assist across all modes.",
+    "t": "すべてのモードでアシストを1回記録します。"
+  },
+  "ui.raw.recruiting.2018e51f": {
+    "en": "Recruiting",
+    "t": "求人"
+  },
+  "ui.raw.recruiting.2bfe14bf": {
+    "en": "RECRUITING",
+    "t": "求人"
+  },
+  "ui.raw.red.83ce97fc": {
+    "en": "RED",
+    "t": "赤"
+  },
+  "ui.raw.red.a37f187c": {
+    "en": "Red",
+    "t": "赤"
+  },
+  "ui.raw.red_caps.6bf56bd5": {
+    "en": "Red caps",
+    "t": "赤い帽子"
+  },
+  "ui.raw.redeem.df786e35": {
+    "en": "REDEEM",
+    "t": "確定"
+  },
+  "ui.raw.redeem_a_code.ea4393a3": {
+    "en": "Redeem a code",
+    "t": "コードを利用する"
+  },
+  "ui.raw.refill.6c198db1": {
+    "en": "Refill",
+    "t": "補充"
+  },
+  "ui.raw.refresh.29cc0994": {
+    "en": "REFRESH",
+    "t": "リフレッシュ"
+  },
+  "ui.raw.refresh.815aad4": {
+    "en": "Refresh",
+    "t": "再表示"
+  },
+  "ui.raw.refresh_now.5b9875e4": {
+    "en": "REFRESH NOW",
+    "t": "今すぐ更新"
+  },
+  "ui.raw.refunded.4360ca3e": {
+    "en": "Refunded",
+    "t": "返金済み"
+  },
+  "ui.raw.region.492e789d": {
+    "en": "Region",
+    "t": "地域"
+  },
+  "ui.raw.region_chat_be_respectful.8bdccd5b": {
+    "en": "Region chat — be respectful.",
+    "t": "地域チャット — マナーを守ろう。"
+  },
+  "ui.raw.regular_matches_pick_this_loadout_at_spawn_battl.a8abfbda": {
+    "en": "Regular matches: pick this loadout at spawn.   ·   Battle Royale: call it in via a Loadout Drop.",
+    "t": "通常マッチ：スポーン時にこのロードアウトを選択。   ·   バトルロイヤル：ロードアウト投下で呼び出し。"
+  },
+  "ui.raw.rejoining_the_match.f973845c": {
+    "en": "Rejoining the match…",
+    "t": "マッチに再参加中…"
+  },
+  "ui.raw.remove.b9dbb73d": {
+    "en": "REMOVE",
+    "t": "削除"
+  },
+  "ui.raw.remove_0.219d0a14": {
+    "en": "Remove {0}?",
+    "t": "{0} を削除しますか？"
+  },
+  "ui.raw.remove_friend.1b6055cb": {
+    "en": "Remove friend",
+    "t": "友達を削除"
+  },
+  "ui.raw.remove_node.49d4f767": {
+    "en": "REMOVE NODE",
+    "t": "ノードを削除"
+  },
+  "ui.raw.removing_friend.92911a0c": {
+    "en": "Removing friend...",
+    "t": "友達を削除しています..."
+  },
+  "ui.raw.rename.203bf453": {
+    "en": "RENAME",
+    "t": "名前変更"
+  },
+  "ui.raw.rename_loadout.9c70b45f": {
+    "en": "RENAME LOADOUT",
+    "t": "LOADOUT の名前を変更"
+  },
+  "ui.raw.replay_the_guided_tutorial.200a489b": {
+    "en": "Replay the guided tutorial",
+    "t": "ガイド付きチュートリアルをもう一度見る"
+  },
+  "ui.raw.report.4681fa0b": {
+    "en": "Report",
+    "t": "報告"
+  },
+  "ui.raw.report_0.ba6a295": {
+    "en": "Report {0}",
+    "t": "{0} を報告"
+  },
+  "ui.raw.report_0_for.df2210a0": {
+    "en": "Report {0} for:",
+    "t": "{0} を通報する理由："
+  },
+  "ui.raw.report_a_bug.410cdb3a": {
+    "en": "Report a Bug",
+    "t": "バグを報告"
+  },
+  "ui.raw.report_a_player.986ad7a5": {
+    "en": "Report a Player",
+    "t": "プレイヤーを報告"
+  },
+  "ui.raw.report_failed_please_try_again.f9ea12f5": {
+    "en": "Report failed. Please try again.",
+    "t": "レポートに失敗しました。もう一度お試しください。"
+  },
+  "ui.raw.report_player.8398b21c": {
+    "en": "Report Player",
+    "t": "プレイヤーを通報"
+  },
+  "ui.raw.report_playername.70d361fb": {
+    "en": "Report {playerName}",
+    "t": "{playerName}を通報"
+  },
+  "ui.raw.report_submitted.7c567658": {
+    "en": "Report submitted.",
+    "t": "通報を送信しました。"
+  },
+  "ui.raw.reports_are_reviewed_within_24h_thank_you_for_ke.ea3a5970": {
+    "en": "Reports are reviewed within 24h. Thank you for keeping matches fair.",
+    "t": "通報は24時間以内に確認されます。公平な試合へのご協力ありがとうございます。"
+  },
+  "ui.raw.reports_go_to_moderation_review_false_reporting_.4ea3a1a8": {
+    "en": "Reports go to moderation review. False reporting is itself against the rules.",
+    "t": "レポートはモデレーションレビューに送られます。虚偽の報告自体がルール違反です。"
+  },
+  "ui.raw.request_a_copy_of_my_data.491ff8b5": {
+    "en": "Request a copy of my data",
+    "t": "個人データのコピーをリクエストする"
+  },
+  "ui.raw.request_account_deletion.b46c4955": {
+    "en": "REQUEST ACCOUNT DELETION",
+    "t": "アカウントの削除をリクエストする"
+  },
+  "ui.raw.request_account_deletion.e2b2ccf5": {
+    "en": "Request account deletion",
+    "t": "アカウントの削除をリクエストする"
+  },
+  "ui.raw.request_data.bcafdb96": {
+    "en": "REQUEST DATA",
+    "t": "リクエストデータ"
+  },
+  "ui.raw.request_deletion.aed72550": {
+    "en": "REQUEST DELETION",
+    "t": "削除をリクエスト"
+  },
+  "ui.raw.request_sent.f874275c": {
+    "en": "request sent",
+    "t": "申請送信済み"
+  },
+  "ui.raw.requests.340586f3": {
+    "en": "Requests",
+    "t": "リクエスト"
+  },
+  "ui.raw.requires.68e4d675": {
+    "en": "Requires",
+    "t": "必要"
+  },
+  "ui.raw.requires.6f3d5e5d": {
+    "en": "Requires:",
+    "t": "必要："
+  },
+  "ui.raw.reroll.a4d01f6b": {
+    "en": "REROLL",
+    "t": "やり直す"
+  },
+  "ui.raw.reset.d76d520": {
+    "en": "RESET",
+    "t": "リセット"
+  },
+  "ui.raw.reset_color.171d2e77": {
+    "en": "RESET COLOR",
+    "t": "色をリセット"
+  },
+  "ui.raw.reset_settings.117a0856": {
+    "en": "RESET SETTINGS?",
+    "t": "設定をリセット？"
+  },
+  "ui.raw.reset_targets.bbf1160e": {
+    "en": "Reset targets",
+    "t": "ターゲットをリセット"
+  },
+  "ui.raw.resets_every_day.576a5398": {
+    "en": "RESETS EVERY DAY",
+    "t": "毎日リセット"
+  },
+  "ui.raw.resets_every_day_earn_ryo_xp.2da2efe7": {
+    "en": "RESETS EVERY DAY · EARN RYO & XP",
+    "t": "毎日リセット · Ryo と XP を獲得"
+  },
+  "ui.raw.resets_in_7_days.de5a9280": {
+    "en": "RESETS IN 7 DAYS",
+    "t": "7日後にリセット"
+  },
+  "ui.raw.resource.915138f5": {
+    "en": "RESOURCE",
+    "t": "リソース"
+  },
+  "ui.raw.resource_0.a4da7842": {
+    "en": "RESOURCE · {0}",
+    "t": "リソース · {0}"
+  },
+  "ui.raw.respawning.e1849d59": {
+    "en": "Respawning",
+    "t": "リスポーン"
+  },
+  "ui.raw.restore_default_bindings.c2672722": {
+    "en": "Restore default bindings",
+    "t": "デフォルトのバインディングを復元する"
+  },
+  "ui.raw.restore_defaults.a4f11b45": {
+    "en": "RESTORE DEFAULTS",
+    "t": "初期設定に戻す"
+  },
+  "ui.raw.restore_gameplay_controls_video_audio_social_and.8f07cb59": {
+    "en": "Restore gameplay, controls, video, audio, social, and matchmaking preferences to defaults. Press DONE after reset to save them.",
+    "t": "ゲームプレイ、操作、ビデオ、オーディオ、ソーシャル、マッチメイクの設定を初期値に戻します。リセット後に「完了」を押して保存してください。"
+  },
+  "ui.raw.restyle_your_emblem.cd589dc2": {
+    "en": "RESTYLE YOUR EMBLEM",
+    "t": "エンブレムのスタイルを変更する"
+  },
+  "ui.raw.resume.454d1d8a": {
+    "en": "Resume",
+    "t": "再開"
+  },
+  "ui.raw.ret.73ce7ecc": {
+    "en": "RET",
+    "t": "返還"
+  },
+  "ui.raw.retry.82457b59": {
+    "en": "RETRY",
+    "t": "リトライ"
+  },
+  "ui.raw.return_0_flags_to_base_in_ctf.77b0cf92": {
+    "en": "Return {0} flags to base in CTF.",
+    "t": "CTFで {0} 個のフラグを基地に戻す。"
+  },
+  "ui.raw.return_1_flag_to_base_in_ctf.2c1f5df6": {
+    "en": "Return 1 flag to base in CTF.",
+    "t": "CTFのベースにフラグを1つ戻す。"
+  },
+  "ui.raw.returning_to_menu.b3322f99": {
+    "en": "Returning to menu…",
+    "t": "メニューに戻ります…"
+  },
+  "ui.raw.returning_to_party.da915f6c": {
+    "en": "Returning to party...",
+    "t": "パーティーに戻ります..."
+  },
+  "ui.raw.returning_to_private_party.f5a8cca9": {
+    "en": "Returning to private party...",
+    "t": "プライベートパーティーに戻ります..."
+  },
+  "ui.raw.returns.37d3da44": {
+    "en": "RETURNS",
+    "t": "返還数"
+  },
+  "ui.raw.revive_buyback.bc1a5932": {
+    "en": "REVIVE / BUYBACK",
+    "t": "蘇生 / バイバック"
+  },
+  "ui.raw.revive_squadmate.a5ff302f": {
+    "en": "REVIVE SQUADMATE",
+    "t": "分隊員を蘇生"
+  },
+  "ui.raw.revives_buybacks.92576694": {
+    "en": "REVIVES / BUYBACKS",
+    "t": "蘇生 / 復活購入"
+  },
+  "ui.raw.reward.ff857d9a": {
+    "en": "REWARD",
+    "t": "報酬"
+  },
+  "ui.raw.reward_claimed_0_ryo.709a0d8b": {
+    "en": "Reward claimed — {0} RYO",
+    "t": "報酬を受け取りました — {0} RYO"
+  },
+  "ui.raw.reward_failed.ba2a80ef": {
+    "en": "REWARD FAILED",
+    "t": "報酬に失敗しました"
+  },
+  "ui.raw.reward_failed.f08746f": {
+    "en": "Reward Failed",
+    "t": "報酬の付与に失敗"
+  },
+  "ui.raw.rewarded_ads_are_not_available_in_this_portal.b3d13c58": {
+    "en": "Rewarded ads are not available in this portal.",
+    "t": "このポータルでは報酬広告を利用できません。"
+  },
+  "ui.raw.rewarded_ads_are_unavailable_for_restricted_acco.97955df5": {
+    "en": "Rewarded ads are unavailable for restricted accounts.",
+    "t": "制限付きアカウントでは報酬広告を利用できません。"
+  },
+  "ui.raw.rewards_unavailable_check_your_connection.1bd69ec6": {
+    "en": "Rewards unavailable — check your connection.",
+    "t": "特典を利用できません — 接続を確認してください。"
+  },
+  "ui.raw.right-click.dc826870": {
+    "en": "Right-click",
+    "t": "右クリック"
+  },
+  "ui.raw.role.4d516719": {
+    "en": "ROLE",
+    "t": "ロール"
+  },
+  "ui.raw.roll_dodge.f158ade8": {
+    "en": "ROLL / DODGE",
+    "t": "ローリング / 回避"
+  },
+  "ui.raw.roll_through_danger_this_costs_chakra_and_gives_.90adea65": {
+    "en": "Roll through danger. This costs chakra and gives brief i-frames.",
+    "t": "危険を回避するローリング。チャクラを消費し、短い無敵時間を得ます。"
+  },
+  "ui.raw.roster.ed4ee802": {
+    "en": "ROSTER",
+    "t": "チーム名簿"
+  },
+  "ui.raw.roster_full_-_starting.58006642": {
+    "en": "Roster full - starting...",
+    "t": "チーム満員 - 開始中..."
+  },
+  "ui.raw.rotate.443e398a": {
+    "en": "ROTATE",
+    "t": "回転"
+  },
+  "ui.raw.rotation.21ac415f": {
+    "en": "rotation",
+    "t": "回転"
+  },
+  "ui.raw.rotation_changes_weekly_check_the_store.1ac6efe7": {
+    "en": "Rotation changes weekly — check the store.",
+    "t": "ローテーションは毎週変わります — ストアをチェック。"
+  },
+  "ui.raw.rules.3f846580": {
+    "en": "RULES",
+    "t": "ルール"
+  },
+  "ui.raw.run_around_the_dojo.ada77dbc": {
+    "en": "Run around the dojo.",
+    "t": "道場を走り回ります。"
+  },
+  "ui.raw.ryo_already_doubled_for_this_match.fafea3c0": {
+    "en": "Ryo already doubled for this match.",
+    "t": "このマッチのRyoはすでに倍増済みです。"
+  },
+  "ui.raw.ryo_doubled_your_bonus_will_arrive_shortly.1a7eb265": {
+    "en": "Ryo doubled! Your bonus will arrive shortly.",
+    "t": "Ryo倍増！ボーナスはまもなく届きます。"
+  },
+  "ui.raw.ryo_is_earned_by_playing_and_stored_as_in-game_c.4b5c49ab": {
+    "en": "Ryo is earned by playing and stored as in-game currency. Shards are the premium currency — skins, bundles and faster economy. Prices are placeholders.",
+    "t": "リョウはプレイして獲得し、ゲーム内通貨として保存されます。かけらはプレミアム通貨です—スキン、パック、より速い経済性。価格はプレースホルダーです。"
+  },
+  "ui.raw.s.d60c1322": {
+    "en": "S",
+    "t": "S"
+  },
+  "ui.raw.sale_-0.2b3b8d84": {
+    "en": "SALE -{0}%",
+    "t": "セール -{0}%"
+  },
+  "ui.raw.save.ca52e188": {
+    "en": "SAVE",
+    "t": "保存"
+  },
+  "ui.raw.save_crest.51e72dd3": {
+    "en": "SAVE CREST",
+    "t": "紋章を保存"
+  },
+  "ui.raw.save_loadout.c53e1118": {
+    "en": "SAVE LOADOUT",
+    "t": "ロードアウトを保存"
+  },
+  "ui.raw.save_your_progress.df9e0582": {
+    "en": "SAVE YOUR PROGRESS",
+    "t": "進行状況を保存"
+  },
+  "ui.raw.saved.2795124d": {
+    "en": "Saved ✓",
+    "t": "保存済み ✓"
+  },
+  "ui.raw.saves.99699181": {
+    "en": "Saves",
+    "t": "セーブ"
+  },
+  "ui.raw.saving.74119e7f": {
+    "en": "Saving…",
+    "t": "保存中…"
+  },
+  "ui.raw.saving_crest.998b287e": {
+    "en": "Saving crest…",
+    "t": "紋章を保存しています…"
+  },
+  "ui.raw.saving_selected_class.7f5d0846": {
+    "en": "Saving selected class...",
+    "t": "選択したクラスを保存しています..."
+  },
+  "ui.raw.scavenge.663982cb": {
+    "en": "SCAVENGE",
+    "t": "スカベンジ"
+  },
+  "ui.raw.scavenge_cache.a2455281": {
+    "en": "SCAVENGE CACHE",
+    "t": "スカベンジキャッシュ"
+  },
+  "ui.raw.scavenge_loot_cache.43469f59": {
+    "en": "SCAVENGE LOOT CACHE",
+    "t": "スカベンジ戦利品キャッシュ"
+  },
+  "ui.raw.score.75839df5": {
+    "en": "SCORE",
+    "t": "スコア"
+  },
+  "ui.raw.score_0_flag_captures_in_ctf.53ee4b0": {
+    "en": "Score {0} flag captures in CTF.",
+    "t": "CTFでフラッグキャプチャを {0} 回決める。"
+  },
+  "ui.raw.score_1_flag_capture_in_ctf.e1b4ac18": {
+    "en": "Score 1 flag capture in CTF.",
+    "t": "CTFでフラッグキャプチャを1点獲得します。"
+  },
+  "ui.raw.scoreboard.2d5caffb": {
+    "en": "SCOREBOARD",
+    "t": "スコアボード"
+  },
+  "ui.raw.scoreboard.47de571b": {
+    "en": "Scoreboard",
+    "t": "スコアボード"
+  },
+  "ui.raw.scouting_the_clans.1835551": {
+    "en": "Scouting the clans…",
+    "t": "一族を偵察しています..."
+  },
+  "ui.raw.seal_5_d-pad_up.95a9d05b": {
+    "en": "Seal 5 / D-pad Up",
+    "t": "シール5/Dパッド上"
+  },
+  "ui.raw.seal_input_order.5d4f2f04": {
+    "en": "SEAL INPUT ORDER",
+    "t": "シール入力順"
+  },
+  "ui.raw.seal_recipes_keys_1-5.9d4d00cb": {
+    "en": "SEAL RECIPES / KEYS 1-5",
+    "t": "シールレシピ/キー1 -5"
+  },
+  "ui.raw.search.36d11e29": {
+    "en": "SEARCH",
+    "t": "検索"
+  },
+  "ui.raw.search.c646a2c9": {
+    "en": "Search",
+    "t": "検索"
+  },
+  "ui.raw.search_0.9cd18236": {
+    "en": "SEARCH · {0}",
+    "t": "検索 · {0}"
+  },
+  "ui.raw.search_failed_check_your_connection_and_try_agai.35eb137f": {
+    "en": "Search failed — check your connection and try again.",
+    "t": "検索に失敗しました。接続を確認してもう一度お試しください。"
+  },
+  "ui.raw.search_open_clans_or_create_your_own.c7c22252": {
+    "en": "Search open clans or create your own.",
+    "t": "公開クランを探すか自分で作成してください。"
+  },
+  "ui.raw.search_results.889e0303": {
+    "en": "SEARCH RESULTS",
+    "t": "検索結果"
+  },
+  "ui.raw.search_results_0.9748a140": {
+    "en": "SEARCH RESULTS · {0}",
+    "t": "検索結果 · {0}"
+  },
+  "ui.raw.search_unavailable_check_your_connection.cac87e30": {
+    "en": "Search unavailable — check your connection.",
+    "t": "検索は利用できません — 接続を確認してください。"
+  },
+  "ui.raw.searching.2713de23": {
+    "en": "Searching…",
+    "t": "検索中…"
+  },
+  "ui.raw.searching.a889b573": {
+    "en": "Searching...",
+    "t": "検索中..."
+  },
+  "ui.raw.searching_clans.c275d168": {
+    "en": "Searching clans...",
+    "t": "クラン検索中..."
+  },
+  "ui.raw.searching_for_0.a9364888": {
+    "en": "Searching for {0}...",
+    "t": "{0} を検索中..."
+  },
+  "ui.raw.season_sync_unavailable.c4fe4b75": {
+    "en": "Season sync unavailable",
+    "t": "シーズン同期不可"
+  },
+  "ui.raw.season_xp.3842b2c0": {
+    "en": "season XP",
+    "t": "シーズンXP"
+  },
+  "ui.raw.secure_your_progress_with_an_email.d529cfd9": {
+    "en": "Secure your progress with an email",
+    "t": "メールで進行状況を保護しよう"
+  },
+  "ui.raw.select.b4293aad": {
+    "en": "SELECT",
+    "t": "選択"
+  },
+  "ui.raw.select_a_node_to_see_its_bonus_prerequisites_and.a4f08128": {
+    "en": "Select a node to see its bonus, prerequisites and unlock state.",
+    "t": "ノードを選択すると、そのボーナス、前提条件、解放状態が表示されます。"
+  },
+  "ui.raw.select_a_trinket_slot_in_the_center_to_see_the_p.a6f2c4fb": {
+    "en": "Select a trinket slot in the center to see the perks available for it.",
+    "t": "中央のトリンケットスロットを選択して利用できるパークを確認してください。"
+  },
+  "ui.raw.select_an_item.872c05a3": {
+    "en": "SELECT AN ITEM",
+    "t": "アイテムを選択"
+  },
+  "ui.raw.select_loadout.42e73321": {
+    "en": "SELECT LOADOUT",
+    "t": "LOADOUT を選択してください"
+  },
+  "ui.raw.select_mode.3858d710": {
+    "en": "SELECT MODE",
+    "t": "セレクトモード"
+  },
+  "ui.raw.select_your_clan_first.20412268": {
+    "en": "Select your clan first.",
+    "t": "最初にクランを選択してください。"
+  },
+  "ui.raw.selected.b4cc2434": {
+    "en": "SELECTED",
+    "t": "選択中"
+  },
+  "ui.raw.selected_0.30f4e740": {
+    "en": "Selected: {0}",
+    "t": "選択: {0}"
+  },
+  "ui.raw.self-filling_vault.4f2ad7d9": {
+    "en": "SELF-FILLING VAULT",
+    "t": "セルフフィリングボールト"
+  },
+  "ui.raw.self_revive.7004b300": {
+    "en": "SELF REVIVE",
+    "t": "自己復活"
+  },
+  "ui.raw.self_revive_ready.aab404b7": {
+    "en": "SELF REVIVE READY",
+    "t": "自己蘇生準備完了"
+  },
+  "ui.raw.send.b051ce6f": {
+    "en": "SEND",
+    "t": "送信"
+  },
+  "ui.raw.send_feedback_or_report_a_bug.cf069bb6": {
+    "en": "Send feedback or report a bug",
+    "t": "フィードバックを送る、またはバグを報告する"
+  },
+  "ui.raw.send_friend_request.4aaeb700": {
+    "en": "SEND FRIEND REQUEST",
+    "t": "フレンド申請を送信"
+  },
+  "ui.raw.send_friend_request.719d5c00": {
+    "en": "Send friend request",
+    "t": "友達リクエストを送信"
+  },
+  "ui.raw.send_friend_request.7afc9500": {
+    "en": "Send Friend Request",
+    "t": "フレンド申請を送る"
+  },
+  "ui.raw.send_message.d97db31c": {
+    "en": "Send message",
+    "t": "メッセージを送信"
+  },
+  "ui.raw.sending.967aa5dd": {
+    "en": "Sending…",
+    "t": "送信中…"
+  },
+  "ui.raw.sending_friend_request.bfbac488": {
+    "en": "Sending friend request...",
+    "t": "友達リクエストを送信中..."
+  },
+  "ui.raw.sending_invite.c084bf54": {
+    "en": "Sending invite...",
+    "t": "招待状を送信中..."
+  },
+  "ui.raw.sending_message.2f3e7200": {
+    "en": "Sending message...",
+    "t": "メッセージ送信中….."
+  },
+  "ui.raw.sending_reset_email.42131cb4": {
+    "en": "Sending reset email…",
+    "t": "リセットメールを送信中…"
+  },
+  "ui.raw.sensitivity.1cb79ac": {
+    "en": "Sensitivity",
+    "t": "感度"
+  },
+  "ui.raw.sent.e28dfb9f": {
+    "en": "Sent",
+    "t": "送信済み"
+  },
+  "ui.raw.sent_you_a_request.560bbc72": {
+    "en": "sent you a request",
+    "t": "申請が届きました"
+  },
+  "ui.raw.servers_offline.fa81e104": {
+    "en": "SERVERS OFFLINE",
+    "t": "サーバーがオフラインです"
+  },
+  "ui.raw.session.b4004d7": {
+    "en": "SESSION",
+    "t": "セッション"
+  },
+  "ui.raw.settings.4b058728": {
+    "en": "Settings",
+    "t": "設定"
+  },
+  "ui.raw.settings.611eac08": {
+    "en": "SETTINGS",
+    "t": "設定"
+  },
+  "ui.raw.settlement_sync_pending.f26a3726": {
+    "en": "SETTLEMENT SYNC PENDING",
+    "t": "決済同期保留中"
+  },
+  "ui.raw.sfx.52f943dc": {
+    "en": "SFX",
+    "t": "特撮"
+  },
+  "ui.raw.shadow_techniques.731c25c8": {
+    "en": "SHADOW TECHNIQUES",
+    "t": "シャドウテクニック"
+  },
+  "ui.raw.shard_packs_will_be_purchasable_in_a_future_upda.30f9c2b0": {
+    "en": "Shard packs will be purchasable in a future update. Stay tuned!",
+    "t": "かけらパックは今後のアップデートで購入可能になります。お楽しみに！"
+  },
+  "ui.raw.shard_purchase_is_still_processing_wallet_will_u.ffa7176d": {
+    "en": "Shard purchase is still processing. Wallet will update after payment completes.",
+    "t": "かけらの購入はまだ処理中です。お支払いが完了するとウォレットが更新されます。"
+  },
+  "ui.raw.shard_purchase_started_0n01.1c20de2": {
+    "en": "Shard purchase started: {0:N0}{1}.",
+    "t": "シャード購入を開始: {0:N0}{1}。"
+  },
+  "ui.raw.shard_purchase_started_0n01_your_balance_updates.134ef783": {
+    "en": "Shard purchase started: {0:N0}{1}. Your balance updates after payment completes.",
+    "t": "シャード購入を開始: {0:N0}{1}。支払い完了後に残高が更新されます。"
+  },
+  "ui.raw.shard_purchases_are_turned_off_for_age-restricte.147dc40f": {
+    "en": "Shard purchases are turned off for age-restricted accounts. This is an account setting, not a payment problem.",
+    "t": "シャードの購入は、年齢制限のあるアカウントではオフになっています。これはアカウント設定であり、支払いの問題ではありません。"
+  },
+  "ui.raw.shard_purchases_are_unavailable_for_restricted_a.5468b32f": {
+    "en": "Shard purchases are unavailable for restricted accounts.",
+    "t": "シャードの購入は、制限されたアカウントでは利用できません。"
+  },
+  "ui.raw.shards.36bb6868": {
+    "en": "SHARDS",
+    "t": "シャード"
+  },
+  "ui.raw.shards.da0de2c8": {
+    "en": "Shards",
+    "t": "かけら"
+  },
+  "ui.raw.share_anonymous_analytics.2d72f0dd": {
+    "en": "Share Anonymous Analytics",
+    "t": "匿名アナリティクスを共有"
+  },
+  "ui.raw.shield.798a26d0": {
+    "en": "Shield",
+    "t": "シールド"
+  },
+  "ui.raw.shield.d1208570": {
+    "en": "SHIELD",
+    "t": "シールド"
+  },
+  "ui.raw.shift_l3.78b1bcc3": {
+    "en": "Shift / L3",
+    "t": "シフト / L3"
+  },
+  "ui.raw.shinobi-0000.a440636a": {
+    "en": "Shinobi-0000",
+    "t": "忍-0000"
+  },
+  "ui.raw.shinobi.6f5aff69": {
+    "en": "♂ SHINOBI",
+    "t": "♂ 忍"
+  },
+  "ui.raw.shinobi_clans.117e1286": {
+    "en": "SHINOBI CLANS",
+    "t": "忍氏"
+  },
+  "ui.raw.shinobi_clans.2d71cfc6": {
+    "en": "Shinobi Clans",
+    "t": "忍氏"
+  },
+  "ui.raw.show_damage_numbers.a1e52797": {
+    "en": "Show Damage Numbers",
+    "t": "ダメージ数値を表示"
+  },
+  "ui.raw.show_fps_counter.b1a4e267": {
+    "en": "Show FPS Counter",
+    "t": "FPS表示"
+  },
+  "ui.raw.show_kill_feed.c71bc318": {
+    "en": "Show Kill Feed",
+    "t": "キルフィードを表示"
+  },
+  "ui.raw.show_ping.d4fb18c": {
+    "en": "Show Ping",
+    "t": "Pingを表示"
+  },
+  "ui.raw.show_ping_meter.90b542cd": {
+    "en": "Show Ping Meter",
+    "t": "Pingメーターを表示"
+  },
+  "ui.raw.shrine.676471ba": {
+    "en": "SHRINE",
+    "t": "神社"
+  },
+  "ui.raw.shuriken.3490aa66": {
+    "en": "SHURIKEN",
+    "t": "手裏剣"
+  },
+  "ui.raw.shuriken.b4e03706": {
+    "en": "Shuriken",
+    "t": "手裏剣"
+  },
+  "ui.raw.shuriken_thrown.b111e8e4": {
+    "en": "SHURIKEN THROWN",
+    "t": "手裏剣投げ"
+  },
+  "ui.raw.sign_in.cdb7f9c3": {
+    "en": "SIGN IN",
+    "t": "サインイン"
+  },
+  "ui.raw.sign_in_to_invite_friends.118a3e16": {
+    "en": "Sign in to invite friends.",
+    "t": "サインインして友達を招待します。"
+  },
+  "ui.raw.sign_in_to_play.c875767a": {
+    "en": "SIGN IN TO PLAY",
+    "t": "サインイン TO PLAY"
+  },
+  "ui.raw.sign_out.2ca65cdd": {
+    "en": "SIGN OUT?",
+    "t": "サインアウト?"
+  },
+  "ui.raw.sign_out.9110edf0": {
+    "en": "SIGN OUT",
+    "t": "サインアウト"
+  },
+  "ui.raw.sign_out_of_this_account.469e4660": {
+    "en": "Sign out of this account",
+    "t": "このアカウントからサインアウトする"
+  },
+  "ui.raw.sign_up.c3e986d1": {
+    "en": "SIGN UP",
+    "t": "登録"
+  },
+  "ui.raw.signed_out.f7c918a1": {
+    "en": "SIGNED OUT",
+    "t": "サインアウトしました"
+  },
+  "ui.raw.signing_in.1a982eaf": {
+    "en": "Signing in…",
+    "t": "サインイン中…"
+  },
+  "ui.raw.signing_in.a49e0c13": {
+    "en": "SIGNING IN",
+    "t": "サインイン"
+  },
+  "ui.raw.signing_in_as_guest.3c85d171": {
+    "en": "Signing in as guest…",
+    "t": "ゲストとしてサインイン中…"
+  },
+  "ui.raw.signing_in_with_0.c5bda27f": {
+    "en": "Signing in with {0}…",
+    "t": "{0} でサインイン中…"
+  },
+  "ui.raw.signing_in_with_discord.a8415709": {
+    "en": "Signing in with Discord…",
+    "t": "Discord でサインイン中…"
+  },
+  "ui.raw.sil.610aa307": {
+    "en": "SIL",
+    "t": "SIL"
+  },
+  "ui.raw.six_perk_slots_tap_a_slot_to_choose_its_trinket_.fd6c06e7": {
+    "en": "Six perk slots — tap a slot to choose its trinket on the right.",
+    "t": "6つのパークスロット — スロットをタップして右側のトリンケットを選択します。"
+  },
+  "ui.raw.skin_tone.585a4108": {
+    "en": "SKIN TONE",
+    "t": "肌の色合い"
+  },
+  "ui.raw.skip.7ebdb0c2": {
+    "en": "SKIP",
+    "t": "スキップ"
+  },
+  "ui.raw.skip.85ab35b4": {
+    "en": "SKIP ›",
+    "t": "スキップ"
+  },
+  "ui.raw.sky_dragon_drop_loot_contracts_buy_shrines.8d379bc5": {
+    "en": "Sky Dragon drop, loot, contracts, buy shrines.",
+    "t": "スカイドラゴン降下、戦利品、契約、購入祠。"
+  },
+  "ui.raw.slot.ae854d31": {
+    "en": "SLOT",
+    "t": "スロット"
+  },
+  "ui.raw.slot_0_1.7c075281": {
+    "en": "SLOT {0} · {1}",
+    "t": "スロット {0} · {1}"
+  },
+  "ui.raw.snow.81d67b32": {
+    "en": "SNOW",
+    "t": "雪原"
+  },
+  "ui.raw.social.91367812": {
+    "en": "SOCIAL",
+    "t": "ソーシャル"
+  },
+  "ui.raw.social.f90050f2": {
+    "en": "Social",
+    "t": "ソーシャル"
+  },
+  "ui.raw.social_chat.3a9c7966": {
+    "en": "Social & Chat",
+    "t": "ソーシャルとチャット"
+  },
+  "ui.raw.solo.e6b51b8a": {
+    "en": "SOLO",
+    "t": "ソロ"
+  },
+  "ui.raw.solo_no_pressure.eecfd0cd": {
+    "en": "Solo · No Pressure",
+    "t": "ソロ · 気楽に"
+  },
+  "ui.raw.solo_unlimited.d39d46cc": {
+    "en": "Solo · unlimited",
+    "t": "ソロ・無制限"
+  },
+  "ui.raw.solos.81ad69b": {
+    "en": "SOLOS",
+    "t": "ソロ"
+  },
+  "ui.raw.sort.17f2c11": {
+    "en": "SORT",
+    "t": "選別"
+  },
+  "ui.raw.sound_effects.f9a09ec2": {
+    "en": "Sound Effects",
+    "t": "効果音"
+  },
+  "ui.raw.space_a.fdd35f43": {
+    "en": "Space / A",
+    "t": "スペース/A"
+  },
+  "ui.raw.spectating.69da349d": {
+    "en": "SPECTATING",
+    "t": "観戦中"
+  },
+  "ui.raw.spend_5_jutsu_in_a_match.17258c3c": {
+    "en": "Spend 5 jutsu in a match",
+    "t": "試合中に術を 5 消費する"
+  },
+  "ui.raw.sprint.52665e55": {
+    "en": "SPRINT",
+    "t": "スプリント"
+  },
+  "ui.raw.sprint.e943dc75": {
+    "en": "Sprint",
+    "t": "ダッシュ"
+  },
+  "ui.raw.sprint_into_a_wall_to_wall-run_or_dash_to_close_.a8b48bea": {
+    "en": "Sprint into a wall to WALL-RUN, or DASH to close distance.",
+    "t": "壁に向かって走るとWALL-RUN、DASHで距離を詰められます。"
+  },
+  "ui.raw.squad.bd8af791": {
+    "en": "SQUAD",
+    "t": "部隊"
+  },
+  "ui.raw.squad.fb7afd51": {
+    "en": "Squad",
+    "t": "部隊"
+  },
+  "ui.raw.squad_0.fed55acf": {
+    "en": "SQUAD {0}",
+    "t": "分隊 {0}"
+  },
+  "ui.raw.squad_ranking.a0212d7": {
+    "en": "SQUAD RANKING",
+    "t": "分隊ランキング"
+  },
+  "ui.raw.squad_saves.1cb4b8d7": {
+    "en": "Squad Saves",
+    "t": "部隊救助"
+  },
+  "ui.raw.squad_spectate.d06d3540": {
+    "en": "SQUAD SPECTATE",
+    "t": "分隊を観戦"
+  },
+  "ui.raw.squads.23c40666": {
+    "en": "SQUADS",
+    "t": "部隊"
+  },
+  "ui.raw.squads_last_alive.ba8547d4": {
+    "en": "Squads · Last Alive",
+    "t": "スクワッド · 最後の生存者"
+  },
+  "ui.raw.standby_roster.db5d7c65": {
+    "en": "Standby roster",
+    "t": "控えメンバー"
+  },
+  "ui.raw.standings.f1866e92": {
+    "en": "STANDINGS",
+    "t": "順位"
+  },
+  "ui.raw.start.ae8097f": {
+    "en": "Start",
+    "t": "開始"
+  },
+  "ui.raw.start.d94a63f": {
+    "en": "START",
+    "t": "開始"
+  },
+  "ui.raw.start_tutorial.5ecea227": {
+    "en": "START TUTORIAL",
+    "t": "チュートリアルを開始する"
+  },
+  "ui.raw.starting.15c5788d": {
+    "en": "Starting…",
+    "t": "開始中…"
+  },
+  "ui.raw.starting_in_0.7ef3ab4c": {
+    "en": "Starting in {0}…",
+    "t": "{0} 後に開始…"
+  },
+  "ui.raw.starting_match_get_ready.df539e8": {
+    "en": "Starting match… get ready!",
+    "t": "試合開始…準備は万端！"
+  },
+  "ui.raw.status.5ef20f": {
+    "en": "Status",
+    "t": "ステータス"
+  },
+  "ui.raw.stay.38d5320": {
+    "en": "STAY",
+    "t": "残る"
+  },
+  "ui.raw.stay_mobile_-_a_moving_target_is_harder_to_hit.cb0edb49": {
+    "en": "Stay mobile - a moving target is harder to hit.",
+    "t": "動き続けてください - 動いているターゲットを攻撃するのは難しくなります。"
+  },
+  "ui.raw.steal_the_enemy_banner_and_run_it_home_push_toge.82da9756": {
+    "en": "Steal the enemy banner and run it home — push together or get picked apart.",
+    "t": "敵の旗を奪って持ち帰れ。連携しなければ各個撃破される。"
+  },
+  "ui.raw.steal_the_flag_and_return_it_home.dfaa472e": {
+    "en": "Steal the flag and return it home.",
+    "t": "旗を盗んで家に返してください。"
+  },
+  "ui.raw.step.c4977d4f": {
+    "en": "STEP",
+    "t": "ステップ"
+  },
+  "ui.raw.step_1_of_1_charter_your_clan.5c0c06cd": {
+    "en": "STEP 1 OF 1 · CHARTER YOUR CLAN",
+    "t": "STEP 1 OF 1・クランをチャーターする"
+  },
+  "ui.raw.still_couldnt_reach_the_main_menu_tap_continue_t.3bdf6b0b": {
+    "en": "Still couldn't reach the main menu — tap CONTINUE to try again.",
+    "t": "それでもメインメニューにアクセスできませんでした。[続行]をタップしてもう一度お試しください。"
+  },
+  "ui.raw.stop_searching_for_a_match_and_return_to_the_lob.ae141889": {
+    "en": "Stop searching for a match and return to the lobby.",
+    "t": "マッチ検索を停止してロビーに戻ります。"
+  },
+  "ui.raw.stop_the_match_and_return_to_the_menu.c2c15935": {
+    "en": "Stop the match and return to the menu.",
+    "t": "マッチを停止してメニューに戻ります。"
+  },
+  "ui.raw.stop_waiting_for_the_roster_to_fill_and_return_t.8a25fe15": {
+    "en": "Stop waiting for the roster to fill and return to the menu.",
+    "t": "チーム名簿がいっぱいになるのを待つのをやめて、メニューに戻りましょう。"
+  },
+  "ui.raw.store.70515d8e": {
+    "en": "STORE",
+    "t": "ストア"
+  },
+  "ui.raw.store_coming_soon.6f49a63c": {
+    "en": "Store Coming Soon",
+    "t": "ストアは近日公開"
+  },
+  "ui.raw.stun.1abf1421": {
+    "en": "STUN",
+    "t": "気絶"
+  },
+  "ui.raw.sub.1f285035": {
+    "en": "SUB",
+    "t": "サブ"
+  },
+  "ui.raw.submit_report.35fdc821": {
+    "en": "SUBMIT REPORT",
+    "t": "通報する"
+  },
+  "ui.raw.substitute.9a5e74d1": {
+    "en": "Substitute",
+    "t": "身代わり"
+  },
+  "ui.raw.success.6d8303b0": {
+    "en": "Success",
+    "t": "成功"
+  },
+  "ui.raw.success_your_0n0_shards1_are_being_added_to_your.31931ebd": {
+    "en": "Success! Your {0:N0} Shards{1} are being added to your balance now.",
+    "t": "成功！残高に{0: N 0}かけら {1} が追加されました。"
+  },
+  "ui.raw.sudden_death.cc497d0c": {
+    "en": "SUDDEN DEATH",
+    "t": "サドンデス"
+  },
+  "ui.raw.summoning.f7b04d06": {
+    "en": "Summoning",
+    "t": "召喚魔術"
+  },
+  "ui.raw.support.77253288": {
+    "en": "SUPPORT",
+    "t": "サポート"
+  },
+  "ui.raw.support_code_0.719aa16b": {
+    "en": "Support code: {0}",
+    "t": "サポートコード: {0}"
+  },
+  "ui.raw.survival.b8852faf": {
+    "en": "SURVIVAL",
+    "t": "サバイバル"
+  },
+  "ui.raw.swap.a2df200e": {
+    "en": "SWAP",
+    "t": "交換"
+  },
+  "ui.raw.swap_weapon.3a5d3e6a": {
+    "en": "Swap Weapon",
+    "t": "武器切替"
+  },
+  "ui.raw.swap_weapon.6222cfea": {
+    "en": "SWAP WEAPON",
+    "t": "武器切替"
+  },
+  "ui.raw.switch.36e504b1": {
+    "en": "SWITCH",
+    "t": "スイッチ"
+  },
+  "ui.raw.switch_account.71dac6db": {
+    "en": "SWITCH ACCOUNT?",
+    "t": "アカウントを変更"
+  },
+  "ui.raw.switching_to_label.525953be": {
+    "en": "Switching to {label}...",
+    "t": "{label} に切り替え中..."
+  },
+  "ui.raw.sword_guard_can_deflect_throwables_your_own_thro.193adbee": {
+    "en": "Sword guard can deflect throwables. Your own throwables can also clash with incoming blades.",
+    "t": "刀の構えで投擲武器を弾けます。自分の投擲武器も敵の刃と相殺できます。"
+  },
+  "ui.raw.symmetric_combat_arena_clean_lanes_fast_rotation.4326d55c": {
+    "en": "Symmetric combat arena. Clean lanes, fast rotations, hard cover.",
+    "t": "対称的な戦闘アリーナ。きれいなレーン、速いローテーション、ハードカバー。"
+  },
+  "ui.raw.tab.fb8358ec": {
+    "en": "Tab",
+    "t": "タブ"
+  },
+  "ui.raw.tactical.51574b74": {
+    "en": "Tactical",
+    "t": "タクティカル"
+  },
+  "ui.raw.tactical_arena_combat.9ccbbccd": {
+    "en": "TACTICAL ARENA COMBAT",
+    "t": "戦術アリーナ戦闘"
+  },
+  "ui.raw.tactical_map.a27941c2": {
+    "en": "TACTICAL MAP",
+    "t": "戦術マップ"
+  },
+  "ui.raw.tag.2a93930d": {
+    "en": "[TAG]",
+    "t": "タグ"
+  },
+  "ui.raw.tag_2-5_letters_or_numbers.c412c555": {
+    "en": "Tag 2-5 letters or numbers.",
+    "t": "タグは2〜5文字の英数字です。"
+  },
+  "ui.raw.tag_must_be_2-5_letters_or_numbers.879b73a7": {
+    "en": "Tag must be 2-5 letters or numbers.",
+    "t": "タグは2〜5文字または数字でなければなりません。"
+  },
+  "ui.raw.taijutsu.135805b8": {
+    "en": "TAIJUTSU",
+    "t": "体術"
+  },
+  "ui.raw.taijutsu_passive_tree.b633145e": {
+    "en": "TAIJUTSU  (passive tree)",
+    "t": "体術  (パッシブツリー)"
+  },
+  "ui.raw.taking_longer_than_expected.4d030227": {
+    "en": "Taking longer than expected…",
+    "t": "予想よりも時間がかかっています..."
+  },
+  "ui.raw.talk.d9adb08f": {
+    "en": "TALK",
+    "t": "会話"
+  },
+  "ui.raw.tanky_frontline_shields_and_sustain_over_speed.a82eeb6a": {
+    "en": "Tanky frontline. Shields and sustain over speed.",
+    "t": "タンク型の前衛。速度より盾と持久力。"
+  },
+  "ui.raw.tap_0.49d11238": {
+    "en": "Tap {0}",
+    "t": "{0} をタップします"
+  },
+  "ui.raw.tap_dash.9b39c03e": {
+    "en": "Tap DASH",
+    "t": "「DASH」をタップします"
+  },
+  "ui.raw.tap_fire.f9d2fa5a": {
+    "en": "Tap FIRE",
+    "t": "「FIRE」をタップします"
+  },
+  "ui.raw.tap_fire_or_melee.6d90c43f": {
+    "en": "Tap FIRE or MELEE",
+    "t": "「FIRE」か「MELEE」をタップします"
+  },
+  "ui.raw.tap_jump.e05cf08e": {
+    "en": "Tap JUMP",
+    "t": "「JUMP」をタップします"
+  },
+  "ui.raw.tap_jutsu.fe07fe5": {
+    "en": "Tap JUTSU",
+    "t": "「JUTSU」をタップします"
+  },
+  "ui.raw.tap_lmb_or_right-click.73d33045": {
+    "en": "Tap LMB or right-click",
+    "t": "「LMB」をタップするか右クリックします"
+  },
+  "ui.raw.tap_lt.560e7e5e": {
+    "en": "Tap LT",
+    "t": "タップLT"
+  },
+  "ui.raw.tap_melee.56bd80be": {
+    "en": "Tap MELEE",
+    "t": "「MELEE」をタップします"
+  },
+  "ui.raw.tap_quick_dash.c056c517": {
+    "en": "Tap QUICK DASH",
+    "t": "「QUICK DASH」をタップします"
+  },
+  "ui.raw.tap_rt_or_lt.cc15a17": {
+    "en": "Tap RT or LT",
+    "t": "「RT」か「LT」をタップします"
+  },
+  "ui.raw.tap_swap.2d906ee1": {
+    "en": "Tap SWAP",
+    "t": "「SWAP」をタップします"
+  },
+  "ui.raw.tap_to_continue.abf5f7c0": {
+    "en": "TAP TO CONTINUE",
+    "t": "タップして続行"
+  },
+  "ui.raw.target_frame_rate.24f31a5": {
+    "en": "Target Frame Rate",
+    "t": "目標フレームレート"
+  },
+  "ui.raw.tdm_first_to_0.3fc697fa": {
+    "en": "TDM / FIRST TO {0}",
+    "t": "{0} へのTDM/FIRST"
+  },
+  "ui.raw.tdm_wins.3e44b7cf": {
+    "en": "TDM WINS",
+    "t": "TDM勝利数"
+  },
+  "ui.raw.tdm_wins.4326850f": {
+    "en": "TDM wins",
+    "t": "TDMの勝利"
+  },
+  "ui.raw.team.6603e04c": {
+    "en": "TEAM",
+    "t": "チーム"
+  },
+  "ui.raw.team_deathmatch.1c0fffef": {
+    "en": "TEAM DEATHMATCH",
+    "t": "チームデスマッチ"
+  },
+  "ui.raw.team_deathmatch.fea9262f": {
+    "en": "Team Deathmatch",
+    "t": "チームデスマッチ"
+  },
+  "ui.raw.team_deathmatch_first_team_to_target.708a1230": {
+    "en": "TEAM DEATHMATCH — FIRST TEAM TO TARGET",
+    "t": "チームデスマッチ—最初のターゲットチーム"
+  },
+  "ui.raw.team_deathmatch_the_arena.c983b382": {
+    "en": "TEAM DEATHMATCH · THE ARENA",
+    "t": "チームデスマッチ・アリーナ"
+  },
+  "ui.raw.team_kills.f0cc2b05": {
+    "en": "TEAM KILLS",
+    "t": "チームキル"
+  },
+  "ui.raw.team_spectate.c2d94603": {
+    "en": "TEAM SPECTATE",
+    "t": "チームスペクテイト"
+  },
+  "ui.raw.teammate_down.ede66237": {
+    "en": "TEAMMATE DOWN",
+    "t": "チームメイトダウン"
+  },
+  "ui.raw.teammates.f79f817e": {
+    "en": "TEAMMATES",
+    "t": "チームメイト"
+  },
+  "ui.raw.techniques.52e08f8e": {
+    "en": "TECHNIQUES",
+    "t": "技術"
+  },
+  "ui.raw.terms_of_service.257ba092": {
+    "en": "TERMS OF SERVICE",
+    "t": "利用規約"
+  },
+  "ui.raw.terms_of_service.a96add92": {
+    "en": "Terms of Service",
+    "t": "利用規約"
+  },
+  "ui.raw.text_chat.d9d02e4": {
+    "en": "TEXT CHAT",
+    "t": "テキストチャット"
+  },
+  "ui.raw.text_chat_is_disabled_in_settings.45568dae": {
+    "en": "Text chat is disabled in Settings.",
+    "t": "テキストチャットは設定で無効になっています。"
+  },
+  "ui.raw.thank_you_your_0n0_shards1_are_on_the_way_and_wi.83d1322b": {
+    "en": "Thank you! Your {0:N0} Shards{1} are on the way and will land in your balance any moment now. Enjoy!",
+    "t": "ありがとうございます！あなたの{0: N 0}かけら {1} が向かっています。すぐにあなたのバランスに入ります。お楽しみください！"
+  },
+  "ui.raw.thanks_for_joining_early_the_exclusive_founders_.4b457f77": {
+    "en": "Thanks for joining early! The exclusive Founder's Insignia banner is yours — equip it from the Locker.",
+    "t": "お早めにご参加いただきありがとうございます！限定の創設者の記章バナーはあなたのものです。ロッカーから装備しましょう。"
+  },
+  "ui.raw.thanks_support_code_0.bab7b676": {
+    "en": "Thanks. Support code: {0}",
+    "t": "ありがとうございます。サポートコード: {0}"
+  },
+  "ui.raw.thanks_your_report_of_0_was_submitted_for_review.898dfebf": {
+    "en": "Thanks, your report of {0} was submitted for review.",
+    "t": "ありがとうございます。{0} の報告を審査に送信しました。"
+  },
+  "ui.raw.that_clan_could_not_be_found.19af8271": {
+    "en": "That clan could not be found.",
+    "t": "見つかりません"
+  },
+  "ui.raw.that_clan_has_vanished.a0acd010": {
+    "en": "That clan has vanished.",
+    "t": "あの一族は消えてしまった。"
+  },
+  "ui.raw.that_invite_link_is_invalid_or_expired.7abdc280": {
+    "en": "That invite link is invalid or expired.",
+    "t": "招待リンクが無効または期限切れです。"
+  },
+  "ui.raw.that_technique_is_not_compatible_with_this_slot.7f28e9d1": {
+    "en": "That technique is not compatible with this slot.",
+    "t": "そのテクニックはこのスロットと互換性がありません。"
+  },
+  "ui.raw.that_was_a_summon-style_jutsu_other_loadouts_can.5a7ce5ac": {
+    "en": "That was a summon-style jutsu. Other loadouts can shield, dash, heal, burst, clone, or summon different allies.",
+    "t": "今のは召喚系の術です。他のロードアウトでは盾、ダッシュ、回復、爆発、分身、別の仲間の召喚などが使えます。"
+  },
+  "ui.raw.the_clan_could_not_be_forged.77fca5c4": {
+    "en": "The clan could not be forged.",
+    "t": "クランを偽造することはできませんでした。"
+  },
+  "ui.raw.the_storm_wins.69f96fb4": {
+    "en": "THE STORM WINS",
+    "t": "嵐の勝利"
+  },
+  "ui.raw.they_wont_be_able_to_message_you_invite_you_or_j.80101e3c": {
+    "en": "They won't be able to message you, invite you, or join your lobbies. You can unblock them from Social → Blocked.",
+    "t": "この相手はメッセージ送信、招待、ロビー参加ができなくなります。Social → Blocked から解除できます。"
+  },
+  "ui.raw.they_wont_see_your_presence_and_cant_invite_you_.6d59a8f5": {
+    "en": "They won't see your presence and can't invite you to parties. Blocking also removes {0} from your friends.",
+    "t": "相手にはあなたのステータスが見えず、パーティーに招待できなくなります。ブロックすると {0} もフレンドから削除されます。"
+  },
+  "ui.raw.this_adds_email_sign-in_to_your_current_account.459ed4d4": {
+    "en": "This adds email sign-in to your current account.",
+    "t": "これにより、現在のアカウントにメールサインインが追加されます。"
+  },
+  "ui.raw.this_build_is_not_running_inside_a_portal_accoun.6dc2d13b": {
+    "en": "This build is not running inside a portal account shell.",
+    "t": "このビルドは、ポータルアカウントシェル内で実行されていません。"
+  },
+  "ui.raw.this_clan.8a100513": {
+    "en": "this clan",
+    "t": "このクラン"
+  },
+  "ui.raw.this_closes_the_party_for_everyone_and_returns_y.596493e5": {
+    "en": "This closes the party for everyone and returns you to solo queue.",
+    "t": "全員のパーティーが解散され、ソロのキューに戻ります。"
+  },
+  "ui.raw.this_ninja.9dbbb29": {
+    "en": "this ninja",
+    "t": "この忍者"
+  },
+  "ui.raw.this_player.cdcbb9a2": {
+    "en": "this player",
+    "t": "このプレイヤー"
+  },
+  "ui.raw.this_removes_label_sign-in_from_this_ninja_accou.2e1efdff": {
+    "en": "This removes {label} sign-in from this Ninja account. Keep at least one linked sign-in so you can recover this progress.",
+    "t": "これにより、このNinjaアカウントから{label}サインインが削除されます。この進行状況を回復できるように、少なくとも1つのリンクされたサインインを維持してください。"
+  },
+  "ui.raw.this_week.d3569d53": {
+    "en": "THIS WEEK",
+    "t": "今週"
+  },
+  "ui.raw.this_will_stop_the_search_for_everyone_in_your_p.5f047da8": {
+    "en": "This will stop the search for everyone in your party and return the squad to the lobby.",
+    "t": "パーティー全員の検索を停止し、部隊はロビーに戻ります。"
+  },
+  "ui.raw.threat.c4f0b821": {
+    "en": "THREAT",
+    "t": "脅威"
+  },
+  "ui.raw.throw.2033e7cf": {
+    "en": "Throw",
+    "t": "投げる"
+  },
+  "ui.raw.throw_a_blade_at_the_dummies_ahead.c6664941": {
+    "en": "Throw a blade at the dummies ahead.",
+    "t": "前方の人形に刃を投げます。"
+  },
+  "ui.raw.throw_trainer.d3177a6a": {
+    "en": "Throw trainer",
+    "t": "スロートレーナー"
+  },
+  "ui.raw.throwable.4e2027b": {
+    "en": "THROWABLE",
+    "t": "スロワブル"
+  },
+  "ui.raw.tier.61d2e609": {
+    "en": "TIER",
+    "t": "ティア"
+  },
+  "ui.raw.tier.d4b7c28": {
+    "en": "Tier –",
+    "t": "ティア –"
+  },
+  "ui.raw.tier_0.32de22e7": {
+    "en": "TIER {0}",
+    "t": "ティア {0}"
+  },
+  "ui.raw.tier_0.ee043307": {
+    "en": "Tier {0}",
+    "t": "ティア {0}"
+  },
+  "ui.raw.tier_0_1.cfc6850d": {
+    "en": "Tier {0} ({1})",
+    "t": "ティア {0}（{1}）"
+  },
+  "ui.raw.tier_0_1_season_xp.dad4add2": {
+    "en": "TIER {0} · {1} SEASON XP",
+    "t": "ティア {0} · {1} シーズンXP"
+  },
+  "ui.raw.tier_up.d95b4b1e": {
+    "en": "TIER UP",
+    "t": "ティア上昇"
+  },
+  "ui.raw.tiers.59009fae": {
+    "en": "TIERS",
+    "t": "ティア"
+  },
+  "ui.raw.today.25b07d1e": {
+    "en": "TODAY",
+    "t": "本日"
+  },
+  "ui.raw.top.294bf45c": {
+    "en": "TOP",
+    "t": "上位"
+  },
+  "ui.raw.top_100.37fa27f7": {
+    "en": "Top 100",
+    "t": "トップ100"
+  },
+  "ui.raw.top_100.d8523077": {
+    "en": "TOP 100",
+    "t": "上位100"
+  },
+  "ui.raw.top_3.46a21805": {
+    "en": "TOP 3",
+    "t": "トップ3"
+  },
+  "ui.raw.top_kills_wins.a079fddc": {
+    "en": "TOP KILLS WINS",
+    "t": "トップキル勝利"
+  },
+  "ui.raw.top_ninja_all-time_kills.ac31f0ad": {
+    "en": "TOP NINJA · ALL-TIME KILLS",
+    "t": "TOP NINJA · ALL-TIME キル"
+  },
+  "ui.raw.total.aa59d0dd": {
+    "en": "TOTAL",
+    "t": "合計"
+  },
+  "ui.raw.touch_controls.ae9f0cea": {
+    "en": "TOUCH CONTROLS",
+    "t": "タッチコントロール"
+  },
+  "ui.raw.training.7b9b7437": {
+    "en": "training",
+    "t": "トレーニング"
+  },
+  "ui.raw.training.885f2857": {
+    "en": "Training",
+    "t": "トレーニング"
+  },
+  "ui.raw.training.c2b7c9b7": {
+    "en": "TRAINING",
+    "t": "トレーニング"
+  },
+  "ui.raw.training_dojo.93b13c9f": {
+    "en": "TRAINING DOJO",
+    "t": "トレーニング道場"
+  },
+  "ui.raw.training_range.29d850a2": {
+    "en": "TRAINING RANGE",
+    "t": "訓練場"
+  },
+  "ui.raw.treasury.9a3f91b0": {
+    "en": "TREASURY",
+    "t": "トレジャリー"
+  },
+  "ui.raw.trinket.8251e408": {
+    "en": "TRINKET",
+    "t": "策動"
+  },
+  "ui.raw.trinket_slots.39ee6d5": {
+    "en": "TRINKET SLOTS",
+    "t": "トリンケットスロット"
+  },
+  "ui.raw.trinkets.81ea7b41": {
+    "en": "TRINKETS",
+    "t": "トリンケット"
+  },
+  "ui.raw.triple_kill.390cba": {
+    "en": "TRIPLE KILL!",
+    "t": "トリプルキル!"
+  },
+  "ui.raw.trophies.e7800fb7": {
+    "en": "TROPHIES",
+    "t": "トロフィー"
+  },
+  "ui.raw.try_in_loadout.41808b33": {
+    "en": "Try in Loadout ›",
+    "t": "ロードアウトで試す ›"
+  },
+  "ui.raw.tutorial.5374d92f": {
+    "en": "TUTORIAL",
+    "t": "チュートリアル"
+  },
+  "ui.raw.two_blessings_are_free_rotation_changes_weekly.a53554eb": {
+    "en": "Two blessings are free — rotation changes weekly.",
+    "t": "2つの祝福は無料です—ローテーションは毎週変更されます。"
+  },
+  "ui.raw.two_squads_one_scoreboard_out-frag_the_enemy_tea.7854dcbe": {
+    "en": "Two squads, one scoreboard. Out-frag the enemy team to win.",
+    "t": "2つの分隊、1つのスコアボード。敵チームより多く撃破して勝利しましょう。"
+  },
+  "ui.raw.two_squads_one_scoreboard_out-frag_the_enemy_tea.d22127": {
+    "en": "Two squads, one scoreboard. Out-frag the enemy team to win the round.",
+    "t": "2つの分隊、1つのスコア。敵チームより多く倒してラウンドに勝利しよう。"
+  },
+  "ui.raw.type_at_least_3_characters.4b258b58": {
+    "en": "Type at least 3 characters.",
+    "t": "3文字以上入力してください"
+  },
+  "ui.raw.type_delete_in_english_letters_to_confirm_accoun.930f928c": {
+    "en": "Type DELETE in English letters to confirm account deletion.",
+    "t": "アカウントの削除を確認するには、英語の文字でdeleteと入力します。"
+  },
+  "ui.raw.type_delete_in_english_letters_to_confirm_this_a.a995af77": {
+    "en": "Type DELETE in English letters to confirm this account request.",
+    "t": "このアカウントリクエストを確認するには、英字で「DELETE」と入力します。"
+  },
+  "ui.raw.type_delete_in_english_letters_to_file_a_deletio.1febc217": {
+    "en": "Type DELETE in English letters to file a deletion request",
+    "t": "削除リクエストを提出するには、英字で DELETE と入力します"
+  },
+  "ui.raw.type_delete_in_english_letters_to_open_brainclou.356ba9b1": {
+    "en": "Type DELETE in English letters to open BrainCloud account deletion",
+    "t": "BrainCloudアカウントの削除を開くには、英字でDELETEと入力します"
+  },
+  "ui.raw.ui_pause.cc255778": {
+    "en": "UI / Pause",
+    "t": "UI / 一時停止"
+  },
+  "ui.raw.ui_theme.bdec3536": {
+    "en": "UI Theme",
+    "t": "UIテーマ"
+  },
+  "ui.raw.ui_volume.87af0a8b": {
+    "en": "UI Volume",
+    "t": "UI音量"
+  },
+  "ui.raw.ult.b9aa75a0": {
+    "en": "ULT",
+    "t": "奥義"
+  },
+  "ui.raw.ultimate_unleashed.568fad5f": {
+    "en": "ULTIMATE UNLEASHED",
+    "t": "ULTIMATE 解き放たれた"
+  },
+  "ui.raw.unavailable.da4baaa9": {
+    "en": "Unavailable",
+    "t": "利用不可"
+  },
+  "ui.raw.unblock.987c7d5f": {
+    "en": "Unblock",
+    "t": "ブロック解除"
+  },
+  "ui.raw.unblocking.1be9139d": {
+    "en": "Unblocking...",
+    "t": "ブロック解除中..."
+  },
+  "ui.raw.under_maintenance.b14cc39e": {
+    "en": "UNDER MAINTENANCE",
+    "t": "メンテナンス中"
+  },
+  "ui.raw.unequip.19aa251a": {
+    "en": "UNEQUIP",
+    "t": "装備を外す"
+  },
+  "ui.raw.unleash_a_jutsu_-_it_spends_chakra.c7faa89a": {
+    "en": "Unleash a jutsu - it spends chakra.",
+    "t": "術を解き放つ - チャクラを消費する。"
+  },
+  "ui.raw.unleash_your_active_jutsu_it_spends_chakra_and_d.fca3fb1b": {
+    "en": "Unleash your active jutsu. It spends chakra and depends on your loadout.",
+    "t": "アクティブな術を放ちます。チャクラを消費し、ロードアウトによって変わります。"
+  },
+  "ui.raw.unleash_your_ultimate.c490a98d": {
+    "en": "UNLEASH YOUR ULTIMATE",
+    "t": "ULTIMATE を解き放て"
+  },
+  "ui.raw.unlink_labeltoupperinvariant.c9cf8a11": {
+    "en": "UNLINK {label.ToUpperInvariant()}?",
+    "t": "{label.ToUpperInvariant ()}のリンクを解除しますか？"
+  },
+  "ui.raw.unlink_labeltoupperinvariant.f8b11c74": {
+    "en": "UNLINK {label.ToUpperInvariant()}",
+    "t": "{label.ToUpperInvariant ()}のリンクを解除"
+  },
+  "ui.raw.unlock.34105cd5": {
+    "en": "UNLOCK",
+    "t": "アンロック"
+  },
+  "ui.raw.unlock_0_for_1.524c93f4": {
+    "en": "Unlock {0} for {1}?",
+    "t": "{1} で {0} をアンロックしますか？"
+  },
+  "ui.raw.unlock_0_for_1_ryo_you_have_2_ryo.1bd1caa1": {
+    "en": "Unlock {0} for {1} Ryo?\nYou have {2} Ryo.",
+    "t": "{1} リョウのために {0} をアンロックしますか？\nリョウを {2} 持っている。"
+  },
+  "ui.raw.unlock_failed_try_again.60d1e2af": {
+    "en": "Unlock failed — try again.",
+    "t": "ロック解除に失敗しました。もう一度お試しください。"
+  },
+  "ui.raw.unlock_its_prerequisite_node_first.c249a11f": {
+    "en": "Unlock its prerequisite node first.",
+    "t": "先に前提となるノードを解放してください。"
+  },
+  "ui.raw.unlock_node.1a13870f": {
+    "en": "UNLOCK NODE",
+    "t": "ノードを解放"
+  },
+  "ui.raw.unlock_the_premium_battle-pass_track_to_claim_ev.8b39d363": {
+    "en": "Unlock the PREMIUM battle-pass track to claim every premium-tier reward this season. This costs {0} Shards.",
+    "t": "バトルパスのPREMIUMトラックを解放すると、今シーズンのプレミアム報酬をすべて受け取れます。費用は {0} かけらです。"
+  },
+  "ui.raw.unlock_with_ryo.b7368401": {
+    "en": "UNLOCK WITH RYO",
+    "t": "RYOでアンロック"
+  },
+  "ui.raw.unlocked.83f3021c": {
+    "en": "UNLOCKED",
+    "t": "解放済み"
+  },
+  "ui.raw.unlocking_premium_pass.41db3293": {
+    "en": "Unlocking premium pass…",
+    "t": "プレミアムパスのロックを解除中…"
+  },
+  "ui.raw.unranked.6375033d": {
+    "en": "UNRANKED",
+    "t": "ランクなし"
+  },
+  "ui.raw.unranked.772c81dd": {
+    "en": "Unranked",
+    "t": "ランクなし"
+  },
+  "ui.raw.up_to_24_last_alive.8b4a4a51": {
+    "en": "Up to 24 · last alive",
+    "t": "最大24・最後に生存"
+  },
+  "ui.raw.update_available.a38e069f": {
+    "en": "UPDATE AVAILABLE",
+    "t": "更新が可能です"
+  },
+  "ui.raw.upgrade.d423b17": {
+    "en": "Upgrade",
+    "t": "アップグレード"
+  },
+  "ui.raw.upgrade_pass.9342c388": {
+    "en": "UPGRADE PASS",
+    "t": "パスをアップグレード"
+  },
+  "ui.raw.upgrade_to_premium.71dba166": {
+    "en": "Upgrade to Premium?",
+    "t": "プレミアム版へアップグレード"
+  },
+  "ui.raw.use.9a6bdc14": {
+    "en": "USE",
+    "t": "目的"
+  },
+  "ui.raw.use_0.2b78136": {
+    "en": "Use {0}",
+    "t": "{0} を使用する"
+  },
+  "ui.raw.use_armor_plate.c266b31f": {
+    "en": "USE ARMOR PLATE",
+    "t": "アーマープレートを使う"
+  },
+  "ui.raw.use_login_to_save_from_the_main_menu_to_upgrade_.95f45c30": {
+    "en": "Use Login to Save from the main menu to upgrade this guest account.",
+    "t": "このゲストアカウントをアップグレードするには、メインメニューから[ログインして保存]を使用します。"
+  },
+  "ui.raw.use_sprint_dash.69c3f25b": {
+    "en": "Use SPRINT / DASH",
+    "t": "SPRINT / DASH を使用します"
+  },
+  "ui.raw.use_the_left_stick_to_move.b9b018da": {
+    "en": "Use the left stick to move",
+    "t": "左スティックを使用して移動します"
+  },
+  "ui.raw.use_your_account_create_one_or_jump_in_as_a_gues.504c0949": {
+    "en": "Use your account, create one, or jump in as a guest.",
+    "t": "アカウントを使用するか、アカウントを作成するか、ゲストとして参加します。"
+  },
+  "ui.raw.v-sync.b17ed60f": {
+    "en": "V-Sync",
+    "t": "垂直同期"
+  },
+  "ui.raw.variants.3a8228af": {
+    "en": "VARIANTS",
+    "t": "バリエーション"
+  },
+  "ui.raw.vault.e7fe154f": {
+    "en": "VAULT",
+    "t": "金庫"
+  },
+  "ui.raw.vault_full.d7e90f74": {
+    "en": "VAULT FULL",
+    "t": "ボールトがいっぱいです"
+  },
+  "ui.raw.victory.793c83b5": {
+    "en": "VICTORY",
+    "t": "勝利"
+  },
+  "ui.raw.victory_-_the_arena.8a8aea": {
+    "en": "VICTORY - THE ARENA",
+    "t": "勝利 - アリーナ"
+  },
+  "ui.raw.victory_bonus.b5534a82": {
+    "en": "Victory bonus",
+    "t": "勝利ボーナス"
+  },
+  "ui.raw.victory_royale.2f2a6311": {
+    "en": "VICTORY ROYALE",
+    "t": "ビクトリーロイヤル"
+  },
+  "ui.raw.video.5b67c80c": {
+    "en": "Video",
+    "t": "ビデオ"
+  },
+  "ui.raw.view_all.801dd111": {
+    "en": "VIEW ALL ›",
+    "t": "すべて表示"
+  },
+  "ui.raw.view_patch_notes.29c6a3f7": {
+    "en": "View patch notes",
+    "t": "パッチノート"
+  },
+  "ui.raw.view_profile.fb7c66cd": {
+    "en": "View Profile",
+    "t": "プロフィールを見る"
+  },
+  "ui.raw.village.50d572c3": {
+    "en": "VILLAGE",
+    "t": "里"
+  },
+  "ui.raw.voice.29e07099": {
+    "en": "VOICE",
+    "t": "ボイス"
+  },
+  "ui.raw.voice_chat.8bd179c5": {
+    "en": "Voice Chat",
+    "t": "ボイスチャット"
+  },
+  "ui.raw.voice_live.9e5a9d99": {
+    "en": "VOICE LIVE",
+    "t": "ボイス送信中"
+  },
+  "ui.raw.volume.cd29a60f": {
+    "en": "VOLUME",
+    "t": "音量"
+  },
+  "ui.raw.vote_next_map.34991b4": {
+    "en": "VOTE NEXT MAP",
+    "t": "次のマップに投票"
+  },
+  "ui.raw.wait_for_squad_revive.21570812": {
+    "en": "WAIT FOR SQUAD REVIVE",
+    "t": "分隊の復活を待つ"
+  },
+  "ui.raw.waiting_for_a_living_player.9776a23a": {
+    "en": "Waiting for a living player",
+    "t": "生きているプレイヤーを待っています"
+  },
+  "ui.raw.waiting_for_a_surviving_player.9b993f32": {
+    "en": "Waiting for a surviving player",
+    "t": "生き残ったプレイヤーを待っています"
+  },
+  "ui.raw.waiting_for_local_player.40679301": {
+    "en": "Waiting for local player...",
+    "t": "ローカルプレイヤーを待っています..."
+  },
+  "ui.raw.warm-up_match_sharpen_up_against_bots.a32f471a": {
+    "en": "Warm-up match — sharpen up against bots.",
+    "t": "ウォームアップマッチ—トランスフォーマーに対してシャープになります。"
+  },
+  "ui.raw.wasd_left_stick.dde88d04": {
+    "en": "WASD / Left Stick",
+    "t": "WASD / 左スティック"
+  },
+  "ui.raw.watch_ad.12e5a82d": {
+    "en": "WATCH AD",
+    "t": "広告を見る"
+  },
+  "ui.raw.we_couldnt_complete_that_purchase_please_try_aga.1764971": {
+    "en": "We couldn't complete that purchase. Please try again.",
+    "t": "購入を完了できませんでした。もう一度お試しください。"
+  },
+  "ui.raw.we_couldnt_grant_that_ad_credit_please_try_again.87427f4f": {
+    "en": "We couldn't grant that ad credit. Please try again.",
+    "t": "広告クレジットを付与できませんでした。もう一度お試しください。"
+  },
+  "ui.raw.we_couldnt_grant_that_reward_please_try_again.ec8b353c": {
+    "en": "We couldn't grant that reward. Please try again.",
+    "t": "その報酬を与えることはできませんでした。もう一度お試しください。"
+  },
+  "ui.raw.weapon.589aa7c1": {
+    "en": "WEAPON",
+    "t": "武器"
+  },
+  "ui.raw.weapon_locked_unlock_it_first_then_equip_it.f1bf70bc": {
+    "en": "Weapon locked. Unlock it first, then equip it.",
+    "t": "武器がロック中です。先にアンロックしてから装備しよう。"
+  },
+  "ui.raw.weapon_swapped.a581966d": {
+    "en": "WEAPON SWAPPED",
+    "t": "武器切替完了"
+  },
+  "ui.raw.weapons.d75cad6": {
+    "en": "WEAPONS",
+    "t": "武器"
+  },
+  "ui.raw.weekly.abc299ae": {
+    "en": "WEEKLY",
+    "t": "ウィークリー"
+  },
+  "ui.raw.weekly_kills_tournament_play_to_rank_up.3f78621c": {
+    "en": "Weekly kills tournament — play to rank up.",
+    "t": "週間キルトーナメント — プレイしてランクを上げよう。"
+  },
+  "ui.raw.weekly_quests_coming_soon.6ff42d3f": {
+    "en": "WEEKLY QUESTS COMING SOON",
+    "t": "ウィークリークエストは近日公開"
+  },
+  "ui.raw.weekly_rotation.ef780758": {
+    "en": "Weekly Rotation",
+    "t": "週間ローテーション"
+  },
+  "ui.raw.weekly_top_0_1_bracket.36a4f77a": {
+    "en": "Weekly top {0} — {1} bracket.",
+    "t": "週間トップ {0} — {1} 区分。"
+  },
+  "ui.raw.weekly_tournament.23609e05": {
+    "en": "WEEKLY TOURNAMENT",
+    "t": "ウィークリートーナメント"
+  },
+  "ui.raw.weekly_xp.9da7ffb2": {
+    "en": "WEEKLY XP",
+    "t": "ウィークリーXP"
+  },
+  "ui.raw.welcome_back.39b09f05": {
+    "en": "WELCOME BACK!",
+    "t": "おかえりなさい！"
+  },
+  "ui.raw.welcome_ninja.e31a5945": {
+    "en": "WELCOME, NINJA",
+    "t": "ようこそ、忍者"
+  },
+  "ui.raw.welcome_to_the_dojo_in_about_a_minute_youll_lear.c6e14747": {
+    "en": "Welcome to the dojo. In about a minute you'll learn movement, your blades, jutsu and more - right here on the training dummies. Do each prompted action to advance.",
+    "t": "道場へようこそ。約 1 分で、動き、刃、術などをトレーニングダミーで学びます。指示された各アクションを実行して先に進みます。"
+  },
+  "ui.raw.welcome_to_the_dojo_youll_learn_movement_weapons.97ae5cce": {
+    "en": "Welcome to the dojo. You'll learn movement, weapons, defense, air combat, jutsu and match basics - right here on the training dummies. Do each prompted action to advance.",
+    "t": "道場へようこそ。移動、武器、防御、空中戦、術、試合の基本を、ここにある訓練用の人形で学べます。表示されたアクションをこなして進みましょう。"
+  },
+  "ui.raw.were_performing_scheduled_maintenance_please_try.ba251d4e": {
+    "en": "We're performing scheduled maintenance. Please try again shortly — refresh to retry.",
+    "t": "定期メンテナンスを実施しています。しばらくしてから再度お試しください。更新して再試行してください。"
+  },
+  "ui.raw.whats_new.fb16d853": {
+    "en": "WHAT'S NEW",
+    "t": "最新情報"
+  },
+  "ui.raw.win_0_battle_royale_matches.1c798dc8": {
+    "en": "Win {0} Battle Royale matches.",
+    "t": "バトルロワイヤルマッチで {0} 勝する。"
+  },
+  "ui.raw.win_0_ctf_matches.f6b2c63d": {
+    "en": "Win {0} CTF matches.",
+    "t": "CTFマッチで {0} 勝する。"
+  },
+  "ui.raw.win_0_free_for_all_matches.9d73b9a0": {
+    "en": "Win {0} Free For All matches.",
+    "t": "Free For All マッチで {0} 勝する。"
+  },
+  "ui.raw.win_0_matches_across_all_modes.e928692e": {
+    "en": "Win {0} matches across all modes.",
+    "t": "全モードで {0} 回勝利する。"
+  },
+  "ui.raw.win_0_team_deathmatch_matches.ed30c3d8": {
+    "en": "Win {0} Team Deathmatch matches.",
+    "t": "チームデスマッチで {0} 勝する。"
+  },
+  "ui.raw.win_1_battle_royale_match.33f2fbeb": {
+    "en": "Win 1 Battle Royale match.",
+    "t": "バトルロワイヤルマッチで1勝する。"
+  },
+  "ui.raw.win_1_ctf_match.bc5ff17e": {
+    "en": "Win 1 CTF match.",
+    "t": "CTFマッチに1回勝利する。"
+  },
+  "ui.raw.win_1_free_for_all_match.b1f5fa59": {
+    "en": "Win 1 Free For All match.",
+    "t": "すべての試合で無料で1勝する。"
+  },
+  "ui.raw.win_1_match_across_all_modes.e131922b": {
+    "en": "Win 1 match across all modes.",
+    "t": "全モードで1試合に勝利する。"
+  },
+  "ui.raw.win_1_team_deathmatch_match.88911353": {
+    "en": "Win 1 Team Deathmatch match.",
+    "t": "チームデスマッチのマッチに1回勝利する。"
+  },
+  "ui.raw.win_2_quick_matches.ffdbb45": {
+    "en": "Win 2 Quick Matches",
+    "t": "クイックマッチで 2 回勝利する"
+  },
+  "ui.raw.win_rate.8e2bff21": {
+    "en": "WIN RATE",
+    "t": "勝率"
+  },
+  "ui.raw.wins.37dca5e": {
+    "en": "WINS",
+    "t": "勝利"
+  },
+  "ui.raw.with_your_melee_weapon_drawn_hold_attack_to_arm_.443368d6": {
+    "en": "With your melee weapon drawn, hold attack to arm a special strike.",
+    "t": "近接武器を構えた状態で攻撃を長押しすると、特殊な一撃を放てます。"
+  },
+  "ui.raw.withdraw_a_pending_deletion_request.f9b18f72": {
+    "en": "Withdraw a pending deletion request",
+    "t": "保留中の削除リクエストを撤回する"
+  },
+  "ui.raw.withdraw_deletion_request.c0c220bf": {
+    "en": "WITHDRAW DELETION REQUEST?",
+    "t": "削除リクエストを撤回しますか？"
+  },
+  "ui.raw.withdraw_request.2cf31ee2": {
+    "en": "WITHDRAW REQUEST",
+    "t": "リクエストを取り下げる"
+  },
+  "ui.raw.xp_boost_already_claimed_today.a063a51c": {
+    "en": "XP boost already claimed today.",
+    "t": "今日のXPブーストはすでに受け取り済みです。"
+  },
+  "ui.raw.xp_event.575c2e0d": {
+    "en": "XP EVENT",
+    "t": "XPイベント"
+  },
+  "ui.raw.xp_event.ada0eccd": {
+    "en": "XP Event",
+    "t": "XPイベント"
+  },
+  "ui.raw.xz_d-pad_right.92b9d062": {
+    "en": "X,Z / D-pad Right",
+    "t": "X、Z / 十字キー右"
+  },
+  "ui.raw.year.155ee43c": {
+    "en": "Year",
+    "t": "年"
+  },
+  "ui.raw.you.956decfc": {
+    "en": "YOU",
+    "t": "あなた"
+  },
+  "ui.raw.you.b5bdd13c": {
+    "en": "You",
+    "t": "あなた"
+  },
+  "ui.raw.you_are_not_in_a_clan_yet.23f36415": {
+    "en": "You are not in a clan yet.",
+    "t": "まだクランに入っていません。"
+  },
+  "ui.raw.you_dont_have_enough_ryo_for_this_item_yet_earn_.c57dd015": {
+    "en": "You don't have enough Ryo for this item yet. Earn more by playing matches.",
+    "t": "このアイテムに十分なリョウがありません。マッチをプレイして収入を増やしましょう。"
+  },
+  "ui.raw.you_dont_have_enough_shards_for_this_item_yet.91c1fadb": {
+    "en": "You don't have enough Shards for this item yet.",
+    "t": "このアイテムのかけらが足りません。"
+  },
+  "ui.raw.you_earned.62b5cc17": {
+    "en": "YOU EARNED",
+    "t": "獲得"
+  },
+  "ui.raw.you_earned_0_ryo.60713d4c": {
+    "en": "You earned +{0} RYO.",
+    "t": "+{0} RYO を獲得しました。"
+  },
+  "ui.raw.you_have_flag.c10eaba0": {
+    "en": "YOU HAVE FLAG",
+    "t": "自分"
+  },
+  "ui.raw.you_have_the_flag_return_to_base.d0987ede": {
+    "en": "YOU HAVE THE FLAG — RETURN TO BASE!",
+    "t": "旗を持っています - 基地へ戻れ!"
+  },
+  "ui.raw.you_will_disconnect_from_this_match_and_return_t.e75c09a8": {
+    "en": "You will disconnect from this match and return to the main menu.",
+    "t": "このマッチから切断され、メインメニューに戻ります。"
+  },
+  "ui.raw.you_will_leave_the_party_and_return_to_solo_queu.c14eeec0": {
+    "en": "You will leave the party and return to solo queue.",
+    "t": "パーティーを退出してソロのキューに戻ります。"
+  },
+  "ui.raw.you_will_leave_the_party_and_stop_following_this.c37565a2": {
+    "en": "You will leave the party and stop following this matchmaking search.",
+    "t": "パーティーを退出し、このマッチ検索から外れます。"
+  },
+  "ui.raw.you_will_return_to_the_login_screen_any_settings.326af4eb": {
+    "en": "You will return to the login screen. Any settings changes that were not applied will be discarded.",
+    "t": "ログイン画面に戻ります。適用されていない設定の変更は破棄されます。"
+  },
+  "ui.raw.you_win.80f021ba": {
+    "en": "YOU WIN",
+    "t": "あなたの勝利"
+  },
+  "ui.raw.youll_fight_as_0.3a2e9d1f": {
+    "en": "You'll fight as {0}",
+    "t": "{0} として戦う"
+  },
+  "ui.raw.your_clan_motto.81843cc3": {
+    "en": "Your clan motto…",
+    "t": "あなたのクランのモットーは…"
+  },
+  "ui.raw.your_classes.87253636": {
+    "en": "YOUR CLASSES",
+    "t": "あなたのクラス"
+  },
+  "ui.raw.your_connection_to_the_match_was_lost.7552a8ec": {
+    "en": "Your connection to the match was lost.",
+    "t": "マッチへの接続が失われました。"
+  },
+  "ui.raw.your_connection_to_the_match_was_lost_retry_to_s.9154247c": {
+    "en": "Your connection to the match was lost. Retry to search for a new match.",
+    "t": "マッチへの接続が失われました。再試行して新しいマッチを検索してください。"
+  },
+  "ui.raw.your_level_resets_to_1_and_your_prestige_rank_ri.7683100f": {
+    "en": "Your level resets to 1 and your prestige rank rises. Lifetime XP and unlocks are kept. This cannot be undone.",
+    "t": "レベルが1にリセットされ、プレステージランクが上がります。累計XPとアンロックは維持されます。この操作は取り消せません。"
+  },
+  "ui.raw.your_match.5a217417": {
+    "en": "YOUR MATCH",
+    "t": "あなたの試合"
+  },
+  "ui.raw.your_passive_all_five_abilities.3eb31639": {
+    "en": "Your passive + all five abilities",
+    "t": "パッシブ + 5つのアビリティすべて"
+  },
+  "ui.raw.your_self-filling_vault_is_full_it_fills_as_you_.740d4363": {
+    "en": "Your self-filling vault is full — it fills as you play and is capped. Crack it open in the store to claim your Ryo.",
+    "t": "自己充填ボールトはいっぱいです。プレイするといっぱいになり、上限が設けられています。ストアで亀裂を開けてリョウを受け取りましょう。"
+  },
+  "ui.raw.your_session_ended_and_couldnt_be_restored_refre.48d70a7d": {
+    "en": "Your session ended and couldn't be restored. Refresh the page to sign back in — you're offline until you do.",
+    "t": "セッションが終了し、復元できませんでした。ページを更新して再度サインインしてください。再サインインするまでオフラインになります。"
+  },
+  "ui.raw.your_shard_purchases.ffe2c69c": {
+    "en": "Your Shard purchases.",
+    "t": "かけらを購入します。"
+  },
+  "ui.raw.your_team_has_the_lead.4466291e": {
+    "en": "YOUR TEAM HAS THE LEAD",
+    "t": "味方チームがリード"
+  },
+  "ui.raw.youre_at_the_level_cap_prestige_to_reset_your_le.9e18937f": {
+    "en": "You're at the level cap — PRESTIGE to reset your level and rank up!",
+    "t": "レベル上限に到達しました — PRESTIGEでレベルをリセットしてランクアップ！"
+  },
+  "ui.raw.youre_playing_as_a_guest_link_a_login_to_keep_yo.76690c34": {
+    "en": "You're playing as a guest. Link a login to keep your level, unlocks, and stats — on any device.",
+    "t": "ゲストとしてプレイしています。ログインをリンクして、どのデバイスでもレベル、ロック解除、ステータスを維持できます。"
+  },
+  "ui.raw.youre_playing_as_a_guest_link_a_login_to_keep_yo.a35b80e8": {
+    "en": "You're playing as a guest. Link a login to keep your level, unlocks, and stats — on any device — and claim the exclusive Founder's Insignia banner, free for early-access ninja.",
+    "t": "ゲストとしてプレイしています。ログインをリンクして、レベル、ロック解除、ステータスをどのデバイスでも維持し、限定の創設者の記章バナーを早期アクセスの忍者に無料で受け取りましょう。"
+  },
+  "ui.raw.youre_ready.4ef6422e": {
+    "en": "YOU'RE READY!",
+    "t": "準備完了！"
+  },
+  "ui.raw.youre_the_owner_of_0_you_wont_lead_the_clan_anym.ebb24170": {
+    "en": "You're the owner of {0}. You won't lead the clan anymore once you leave, and this can't be undone.",
+    "t": "あなたは {0} のオーナーです。一度去ると、クランを率いることはできなくなり、元に戻すことはできません。"
+  },
+  "ui.raw.youve_been_invited_to_join_these_clans_accept_an.2fee1aeb": {
+    "en": "You've been invited to join these clans. Accept an invite to become a member.",
+    "t": "これらのクランから招待されています。招待を承認するとメンバーになれます。"
+  },
+  "ui.raw.youve_been_invited_to_join_this_clan_accept_to_b.a0186a59": {
+    "en": "You've been invited to join this clan. Accept to become a member.",
+    "t": "このクランに参加するよう招待されました。メンバーになることを承諾します。"
+  },
+  "ui.raw.youve_got_the_basics_down.60b5be6e": {
+    "en": "You've got the basics down.",
+    "t": "基本は押さえられていますね。"
+  },
+  "ui.raw.youve_joined_the_clan.51dfd2f0": {
+    "en": "You've joined the clan.",
+    "t": "クランに参加しました。"
+  },
+  "ui.raw.youve_left_the_clan.830e5060": {
+    "en": "You've left the clan.",
+    "t": "クランを脱退しました。"
+  },
+  "ui.raw.youve_reached_the_maximum_prestige_rank_legend.3d46eeb3": {
+    "en": "You've reached the maximum prestige rank — legend.",
+    "t": "あなたは最高の威信ランク、レジェンドに到達しました。"
+  },
+  "ui.raw.zone.86379167": {
+    "en": "Zone",
+    "t": "ゾーン"
+  }
+}

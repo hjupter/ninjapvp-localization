@@ -1,0 +1,7030 @@
+{
+  "ui.raw.01_ads.b4ff0677": {
+    "en": "{0}/{1} ADS",
+    "t": "ADS {0}/{1}"
+  },
+  "ui.raw.0_-_1m_away.9ded0aaa": {
+    "en": "{0} - {1}m away",
+    "t": "{0} - {1} m 거리"
+  },
+  "ui.raw.0_1_alive.700ad227": {
+    "en": "{0} {1} ALIVE",
+    "t": "{0} {1} 생존"
+  },
+  "ui.raw.0_1_nodes_unlocked_up_to_2_per_class.35f0ae8f": {
+    "en": "{0} / {1} nodes unlocked · up to {2} per class",
+    "t": "{0} / {1} 노드 잠금 해제 · 클래스당 최대 {2}"
+  },
+  "ui.raw.0_1_to_next_tier.535bbf83": {
+    "en": "{0} / {1} TO NEXT TIER",
+    "t": "다음 등급까지 {0} / {1}"
+  },
+  "ui.raw.0_alive.255e09dc": {
+    "en": "{0} ALIVE",
+    "t": "{0} 생존"
+  },
+  "ui.raw.0_allies_up.be0c942e": {
+    "en": "{0} ALLIES UP",
+    "t": "아군 {0} 명 증가"
+  },
+  "ui.raw.0_blocked.b568b751": {
+    "en": "{0} blocked.",
+    "t": "{0}님을 차단했습니다."
+  },
+  "ui.raw.0_bonus.ed7f7fdb": {
+    "en": "+{0} bonus",
+    "t": "+{0} 보너스"
+  },
+  "ui.raw.0_bot_fill.524bdf39": {
+    "en": "{0} BOT FILL",
+    "t": "{0} 봇 충원"
+  },
+  "ui.raw.0_friends.926b6f84": {
+    "en": "{0} friends",
+    "t": "친구 {0}명"
+  },
+  "ui.raw.0_invited_you_to_party_1.3d1912ed": {
+    "en": "{0} invited you to party {1}",
+    "t": "{0}님이 파티 {1}에 초대했습니다"
+  },
+  "ui.raw.0_is_a_battle_pass_reward.f8c9d7d8": {
+    "en": "{0} is a Battle Pass reward.",
+    "t": "{0} 은 (는) 전투 패스 보상입니다."
+  },
+  "ui.raw.0_level_1.aa8f195d": {
+    "en": "{0} · Level {1}",
+    "t": "{0} 레벨 {1}"
+  },
+  "ui.raw.0_lifetime_xp.f10892a8": {
+    "en": "{0} LIFETIME XP",
+    "t": "{0} 누적 XP"
+  },
+  "ui.raw.0_more.236f5d5d": {
+    "en": "+{0} MORE",
+    "t": "그 외{0}가지가 더!"
+  },
+  "ui.raw.0_more_in_ranks.bd0fbb6b": {
+    "en": "+{0} more in RANKS",
+    "t": "+ 랭크 {0} 개 더 보기"
+  },
+  "ui.raw.0_online.18afeb72": {
+    "en": "0 online",
+    "t": "온라인 0명"
+  },
+  "ui.raw.0_online.355d85c": {
+    "en": "{0} online",
+    "t": "{0}명 접속 중"
+  },
+  "ui.raw.0_packs_will_be_available_in_a_future_update_sta.c8f459d9": {
+    "en": "{0} packs will be available in a future update. Stay tuned!",
+    "t": "향후 업데이트에서 {0} 팩을 사용할 수 있습니다. 기대해 주세요!"
+  },
+  "ui.raw.0_pending_1_friends.e56d94a1": {
+    "en": "{0} pending · {1} friends",
+    "t": "대기 중 {0} 명 · 친구 {1} 명"
+  },
+  "ui.raw.0_players_1_2.c326a15": {
+    "en": "{0} PLAYERS / {1} {2}",
+    "t": "{0} 플레이어 / {1} {2}"
+  },
+  "ui.raw.0_players_1_squads.adf75de8": {
+    "en": "{0} PLAYERS / {1} SQUADS",
+    "t": "{0} 플레이어 / {1} 분대"
+  },
+  "ui.raw.0_ready.996460e2": {
+    "en": "{0} READY",
+    "t": "{0} 준비 완료"
+  },
+  "ui.raw.0_reroll_coming_soon.7d5bb2b7": {
+    "en": "{0} — reroll coming soon.",
+    "t": "{0} — 다시 뽑기 곧 제공 예정."
+  },
+  "ui.raw.0_sent_1_friends.5f6a0d0a": {
+    "en": "{0} sent · {1} friends",
+    "t": "{0} 님이 보냈습니다 · 친구 {1} 명"
+  },
+  "ui.raw.0_set_bonus_on.db663803": {
+    "en": "{0} SET BONUS ON",
+    "t": "{0} 세트 보너스 활성"
+  },
+  "ui.raw.0_shards.14157c3d": {
+    "en": "+{0} SHARDS",
+    "t": "+{0} 조각"
+  },
+  "ui.raw.0_shards.402913c2": {
+    "en": "{0} Shards",
+    "t": "{0} 조각"
+  },
+  "ui.raw.0_shards.5f4f0aa2": {
+    "en": "{0} SHARDS",
+    "t": "{0} 조각"
+  },
+  "ui.raw.0_shards.7c7eb8dd": {
+    "en": "+{0} Shards",
+    "t": "+{0} 조각"
+  },
+  "ui.raw.0_squad_alive.16eedfde": {
+    "en": "{0} SQUAD ALIVE",
+    "t": "{0} 분대 살아남음"
+  },
+  "ui.raw.0_unlocks_at_level_1.5ea5b8c6": {
+    "en": "{0} unlocks at level {1}.",
+    "t": "{0}은(는) 레벨 {1}에서 잠금 해제됩니다."
+  },
+  "ui.raw.0_will_be_removed_from_your_friends_list_youll_n.c35c5ab1": {
+    "en": "{0} will be removed from your friends list. You'll need a new friend request to add them back.",
+    "t": "{0} 이 (가) 친구 목록에서 제거됩니다. 친구를 다시 추가하려면 새로운 친구 요청이 필요합니다."
+  },
+  "ui.raw.0h_1m.dea4afaf": {
+    "en": "{0}h {1}m",
+    "t": "{0}시간 {1}분"
+  },
+  "ui.raw.0n0_ryo_added.2ee4ee70": {
+    "en": "+{0:N0} Ryo added.",
+    "t": "+ {0: N0} 료가 추가되었습니다."
+  },
+  "ui.raw.0n0_ryo_doubled.df85656b": {
+    "en": "+{0:N0} Ryo doubled.",
+    "t": "+{0:N0} Ryo 두 배 지급."
+  },
+  "ui.raw.0n0_season_xp_boosted.85045467": {
+    "en": "+{0:N0} Season XP boosted.",
+    "t": "시즌 XP +{0:N0} 부스트."
+  },
+  "ui.raw.1-5_ylbrbxup.42ae7803": {
+    "en": "1-5 / Y,LB,RB,X,Up",
+    "t": "1-5/Y, LB, RB, X, Up"
+  },
+  "ui.raw.1000_and_2200_shard_packs_remove_ads.51f97b33": {
+    "en": "1,000 and 2,200 Shard packs remove ads",
+    "t": "1,000 및 2,200 조각 팩은 광고를 제거합니다"
+  },
+  "ui.raw.16_players_4_squads.2fb515b4": {
+    "en": "16 PLAYERS / 4 SQUADS",
+    "t": "16 플레이어 / 4 분대"
+  },
+  "ui.raw.200_xp_watch_ad.b95038c8": {
+    "en": "+200 XP — WATCH AD",
+    "t": "+200 XP — 광고 보기"
+  },
+  "ui.raw.3_days_left.218a1936": {
+    "en": "3 days left",
+    "t": "3일 남음"
+  },
+  "ui.raw.42_days_left.74d4e79f": {
+    "en": "42 days left",
+    "t": "42일 남음"
+  },
+  "ui.raw.4v4_capture.7dd85866": {
+    "en": "4v4 · Capture",
+    "t": "4v4 · 점령"
+  },
+  "ui.raw.4v4_team_score.dbb962f3": {
+    "en": "4v4 · Team Score",
+    "t": "4v4 · 팀 점수"
+  },
+  "ui.raw.75_ryo_added.d09eb8be": {
+    "en": "+75 Ryo added",
+    "t": "+75 Ryo 추가"
+  },
+  "ui.raw.8_players_5_min.9ee2664b": {
+    "en": "8 players · 5 min",
+    "t": "8명 · 5분"
+  },
+  "ui.raw.8_players_first_to_3.66708526": {
+    "en": "8 players · first to 3",
+    "t": "8명 · 선착순 ~ 3명"
+  },
+  "ui.raw.8_players_solo.5f6884f3": {
+    "en": "8 Players · Solo",
+    "t": "8인 · 솔로"
+  },
+  "ui.raw.a_clan_tag_runs_2-5_letters_or_numbers.a94c2b50": {
+    "en": "A clan tag runs 2-5 letters or numbers.",
+    "t": "클랜 태그는 2 ~ 5개의 문자 또는 숫자로 구성됩니다."
+  },
+  "ui.raw.a_friend.690b9d7c": {
+    "en": "A friend",
+    "t": "친구"
+  },
+  "ui.raw.a_new_version_of_the_game_is_live_refresh_the_pa.6adceb97": {
+    "en": "A new version of the game is live. Refresh the page to update — you're playing offline until you do.",
+    "t": "새로운 버전의 게임이 출시되었습니다. 업데이트하려면 페이지를 새로 고침하세요. 업데이트할 때까지 오프라인으로 플레이하고 있습니다."
+  },
+  "ui.raw.a_ninja_invited_you_to_a_party.c09c7fe4": {
+    "en": "A ninja invited you to a party.",
+    "t": "닌자가 파티에 초대했습니다."
+  },
+  "ui.raw.ab_menu.7d6a21ba": {
+    "en": "A,B / Menu",
+    "t": "A,B / 메뉴"
+  },
+  "ui.raw.abilities.2605f2ed": {
+    "en": "ABILITIES",
+    "t": "능력"
+  },
+  "ui.raw.abilities_from_blessing.8cf4049f": {
+    "en": "ABILITIES  (from blessing)",
+    "t": "능력  (축복 기반)"
+  },
+  "ui.raw.ability.cfa424b1": {
+    "en": "ABILITY",
+    "t": "능력"
+  },
+  "ui.raw.ability_kit.13348ff5": {
+    "en": "ABILITY KIT",
+    "t": "능력 키트"
+  },
+  "ui.raw.ability_lab.1d916fa2": {
+    "en": "ABILITY LAB",
+    "t": "능력 실험실"
+  },
+  "ui.raw.accept.50b26149": {
+    "en": "Accept",
+    "t": "수락"
+  },
+  "ui.raw.account.59f8a2fc": {
+    "en": "Account",
+    "t": "계정"
+  },
+  "ui.raw.account.ea0a1cbc": {
+    "en": "ACCOUNT",
+    "t": "계정"
+  },
+  "ui.raw.account_sign-in.478d8e27": {
+    "en": "ACCOUNT SIGN-IN",
+    "t": "계정 로그인"
+  },
+  "ui.raw.account_state_unavailable_paid_purchases_stay_lo.e93b5701": {
+    "en": "Account state unavailable. Paid purchases stay locked until recovery is verified.",
+    "t": "계정 상태를 사용할 수 없습니다. 유료 구매는 복구가 확인될 때까지 잠긴 상태로 유지됩니다."
+  },
+  "ui.raw.account_update_failed.869045ba": {
+    "en": "ACCOUNT UPDATE FAILED",
+    "t": "계정 업데이트 실패"
+  },
+  "ui.raw.account_update_failed_try_again.8ad5eea1": {
+    "en": "Account update failed. Try again.",
+    "t": "계정 업데이트에 실패했습니다. 다시 시도하세요."
+  },
+  "ui.raw.achieve.8c41cd74": {
+    "en": "ACHIEVE",
+    "t": "성취하다"
+  },
+  "ui.raw.achievement_unlocked.205e1915": {
+    "en": "ACHIEVEMENT UNLOCKED",
+    "t": "도전 과제 잠금 해제\n"
+  },
+  "ui.raw.achievements_coming_soon.74ae011f": {
+    "en": "Achievements — coming soon",
+    "t": "성과 — 곧 공개 예정"
+  },
+  "ui.raw.achievements_unavailable_check_your_connection.df0726f8": {
+    "en": "Achievements unavailable — check your connection.",
+    "t": "업적을 불러올 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.active.1f89134f": {
+    "en": "Active",
+    "t": "활성"
+  },
+  "ui.raw.active.315033ef": {
+    "en": "ACTIVE",
+    "t": "활성"
+  },
+  "ui.raw.active_4.af598cab": {
+    "en": "Active 4",
+    "t": "활성 4"
+  },
+  "ui.raw.active_events_limited_modes_community_goals.b5bc96f0": {
+    "en": "ACTIVE EVENTS · LIMITED MODES & COMMUNITY GOALS",
+    "t": "진행 중인 이벤트 · 한정 모드 & 커뮤니티 목표"
+  },
+  "ui.raw.actives.5d4170f4": {
+    "en": "ACTIVES",
+    "t": "액티브"
+  },
+  "ui.raw.actives.e0c94774": {
+    "en": "Actives",
+    "t": "활성물질"
+  },
+  "ui.raw.ad_credit_earned_01_ads.933f37d0": {
+    "en": "Ad credit earned. {0}/{1} ads.",
+    "t": "광고 크레딧 획득. {0}/{1} ads."
+  },
+  "ui.raw.ad_credit_failed.ac71a532": {
+    "en": "AD CREDIT FAILED",
+    "t": "ADS 크레딧 실패"
+  },
+  "ui.raw.ad_was_not_completed.b159ba5": {
+    "en": "Ad was not completed.",
+    "t": "광고가 완료되지 않았습니다."
+  },
+  "ui.raw.add.7d7558d4": {
+    "en": "ADD",
+    "t": "추가"
+  },
+  "ui.raw.add.9dc3aa14": {
+    "en": "Add",
+    "t": "추가"
+  },
+  "ui.raw.add_a_short_description_before_sending.1a9237c6": {
+    "en": "Add a short description before sending.",
+    "t": "보내기 전에 간단한 설명을 추가하세요."
+  },
+  "ui.raw.add_friend.9c5c2a0b": {
+    "en": "+ ADD FRIEND",
+    "t": "친구 추가"
+  },
+  "ui.raw.add_friend.e3e775b4": {
+    "en": "ADD FRIEND",
+    "t": "친구 추가"
+  },
+  "ui.raw.after-action_report.f43c6120": {
+    "en": "After-Action Report",
+    "t": "전투 결과 보고서"
+  },
+  "ui.raw.after_action_report.c2e7195": {
+    "en": "AFTER ACTION REPORT",
+    "t": "결과 보고"
+  },
+  "ui.raw.aim_sensitivity.8f866987": {
+    "en": "AIM & SENSITIVITY",
+    "t": "조준 및 감도"
+  },
+  "ui.raw.aim_with_0.3d30e23c": {
+    "en": "Aim with {0}",
+    "t": "{0}로 조준하세요"
+  },
+  "ui.raw.air_combat.3ab92631": {
+    "en": "AIR COMBAT",
+    "t": "공중전"
+  },
+  "ui.raw.air_dash.da956345": {
+    "en": "AIR DASH",
+    "t": "공중 대시"
+  },
+  "ui.raw.alive.1111ba6": {
+    "en": "Alive",
+    "t": "살아있다"
+  },
+  "ui.raw.alive.aacc5ce6": {
+    "en": "ALIVE",
+    "t": "생존"
+  },
+  "ui.raw.all-time_mastery.7ebc6f": {
+    "en": "ALL-TIME MASTERY",
+    "t": "역대 마스터리"
+  },
+  "ui.raw.all.55619224": {
+    "en": "ALL",
+    "t": "전체"
+  },
+  "ui.raw.all.75afe364": {
+    "en": "All",
+    "t": "전체"
+  },
+  "ui.raw.all_0_taijutsu_slots_are_full.5e876839": {
+    "en": "All {0} taijutsu slots are full.",
+    "t": "{0}개의 체술 슬롯이 모두 찼습니다."
+  },
+  "ui.raw.all_items.e1812cd0": {
+    "en": "ALL ITEMS",
+    "t": "모든 아이템"
+  },
+  "ui.raw.ally_flag.87b374f7": {
+    "en": "ALLY FLAG",
+    "t": "아군"
+  },
+  "ui.raw.already_owned.a525bda0": {
+    "en": "Already owned.",
+    "t": "이미 보유 중입니다."
+  },
+  "ui.raw.alt_fire.16690dd8": {
+    "en": "ALT FIRE",
+    "t": "ALT FIRE"
+  },
+  "ui.raw.ambient.33f2678b": {
+    "en": "Ambient",
+    "t": "환경음"
+  },
+  "ui.raw.ammo.5909ff8b": {
+    "en": "∞  Ammo",
+    "t": "🎉 탄약"
+  },
+  "ui.raw.ammo.dbc759cf": {
+    "en": "Ammo",
+    "t": "탄약"
+  },
+  "ui.raw.and.f29c2a6": {
+    "en": "and",
+    "t": "그리고"
+  },
+  "ui.raw.appearance.a78cfcff": {
+    "en": "APPEARANCE",
+    "t": "외형"
+  },
+  "ui.raw.apple_sign-in_is_not_configured_in_this_build.26da47c": {
+    "en": "Apple sign-in is not configured in this build.",
+    "t": "Apple 로그인이 이 빌드에서 구성되지 않았습니다."
+  },
+  "ui.raw.apply_loadout.eeadce97": {
+    "en": "Apply loadout",
+    "t": "로드아웃 적용"
+  },
+  "ui.raw.ar.3cd53aba": {
+    "en": "AR",
+    "t": "방어"
+  },
+  "ui.raw.armor_full.3f2f65e1": {
+    "en": "ARMOR FULL",
+    "t": "방어구 가득 참"
+  },
+  "ui.raw.armor_plates.1f6bbc41": {
+    "en": "ARMOR PLATES",
+    "t": "갑옷판"
+  },
+  "ui.raw.assault.d533a72c": {
+    "en": "ASSAULT",
+    "t": "돌격"
+  },
+  "ui.raw.assists.140b5e7": {
+    "en": "ASSISTS",
+    "t": "어시스트"
+  },
+  "ui.raw.assists.3d55a727": {
+    "en": "Assists",
+    "t": "어시스트"
+  },
+  "ui.raw.attack.8ba9331d": {
+    "en": "Attack",
+    "t": "공격"
+  },
+  "ui.raw.audio.88971439": {
+    "en": "Audio",
+    "t": "오디오"
+  },
+  "ui.raw.auto.54a83616": {
+    "en": "AUTO",
+    "t": "자동"
+  },
+  "ui.raw.auto_cast.abeb04d1": {
+    "en": "AUTO CAST",
+    "t": "자동 시전"
+  },
+  "ui.raw.available.ef7a53b8": {
+    "en": "AVAILABLE",
+    "t": "사용 가능"
+  },
+  "ui.raw.axis.703275f4": {
+    "en": "AXIS",
+    "t": "중심선"
+  },
+  "ui.raw.back.1a468597": {
+    "en": "‹ BACK",
+    "t": "뒤로"
+  },
+  "ui.raw.back.45092e4a": {
+    "en": "← BACK",
+    "t": "← 뒤로"
+  },
+  "ui.raw.back.74a6822": {
+    "en": "BACK",
+    "t": "뒤로"
+  },
+  "ui.raw.back.c2954bc2": {
+    "en": "Back",
+    "t": "뒤로"
+  },
+  "ui.raw.band_together_to_climb_the_clan_ladder_joining_i.352e2a76": {
+    "en": "Band together to climb the clan ladder. Joining is free; founding unlocks at Level 5: first charter free, later charters cost 2500 Ryo.",
+    "t": "뭉쳐 클랜의 사다리를 오르세요. 가입은 무료입니다. 레벨 5에서 창립 잠금 해제: 첫 번째 전세 무료, 이후 전세는 2500 료입니다."
+  },
+  "ui.raw.band_together_to_climb_the_clan_ladder_joining_i.7e2c9bc0": {
+    "en": "Band together to climb the clan ladder. Joining is free - founding your own unlocks at Level 5 (first charter free, later charters cost 2,500 Ryo).",
+    "t": "뭉쳐 클랜의 사다리를 오르세요. 가입은 무료입니다 - 레벨 5에서 자신의 잠금 해제 창립 (첫 번째 전세 무료, 이후 전세는 2,500 료)."
+  },
+  "ui.raw.banner_color.76dba270": {
+    "en": "BANNER COLOR",
+    "t": "배너 텍스트 색상"
+  },
+  "ui.raw.banner_shape.30cac9be": {
+    "en": "BANNER SHAPE",
+    "t": "배너 모양"
+  },
+  "ui.raw.base_tone.2e2e5ca8": {
+    "en": "BASE TONE",
+    "t": "기본 톤"
+  },
+  "ui.raw.battle_pass.869cf168": {
+    "en": "BATTLE PASS",
+    "t": "전투 패스"
+  },
+  "ui.raw.battle_pass_rank_up.e50650bf": {
+    "en": "BATTLE PASS RANK UP",
+    "t": "전투 패스 등급 향상"
+  },
+  "ui.raw.battle_pass_unavailable_check_your_connection.7a3511c7": {
+    "en": "Battle pass unavailable — check your connection.",
+    "t": "배틀 패스를 사용할 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.battle_royale.ee91009f": {
+    "en": "BATTLE ROYALE",
+    "t": "배틀 로얄"
+  },
+  "ui.raw.battle_royale.f278a85f": {
+    "en": "Battle Royale",
+    "t": "배틀로얄"
+  },
+  "ui.raw.battle_royale_queue.6a89f7d0": {
+    "en": "BATTLE ROYALE QUEUE",
+    "t": "배틀로얄 대기열"
+  },
+  "ui.raw.battle_royale_wins.364e1326": {
+    "en": "Battle Royale wins",
+    "t": "배틀로얄 승리"
+  },
+  "ui.raw.battle_ryo.9c523d41": {
+    "en": "Battle Ryo",
+    "t": "전투 Ryo"
+  },
+  "ui.raw.battle_ryo.f9519b61": {
+    "en": "BATTLE RYO",
+    "t": "전투 RYO"
+  },
+  "ui.raw.battlemaster_queue.9fd522fe": {
+    "en": "BATTLEMASTER QUEUE",
+    "t": "배틀마스터 대기열"
+  },
+  "ui.raw.battlemaster_queue_opening_get_ready.7b839cce": {
+    "en": "Battlemaster queue opening… get ready!",
+    "t": "배틀마스터 대기열 여는 중... 준비하세요!"
+  },
+  "ui.raw.before_you_play.f37cf6fd": {
+    "en": "Before you play",
+    "t": "플레이하기 전에"
+  },
+  "ui.raw.begin.3f126d5e": {
+    "en": "BEGIN",
+    "t": "시작하다"
+  },
+  "ui.raw.best_kills.d945555e": {
+    "en": "BEST KILLS",
+    "t": "최고 킬"
+  },
+  "ui.raw.best_place.4111a73c": {
+    "en": "BEST PLACE",
+    "t": "최고 순위"
+  },
+  "ui.raw.best_streak.87abddd3": {
+    "en": "BEST STREAK",
+    "t": "최고의 연속"
+  },
+  "ui.raw.bl_1.e4d71960": {
+    "en": "BL 1",
+    "t": "BL 1"
+  },
+  "ui.raw.bl_2.e7d71e19": {
+    "en": "BL 2",
+    "t": "BL 2"
+  },
+  "ui.raw.bl_3.e6d71c86": {
+    "en": "BL 3",
+    "t": "BL 3"
+  },
+  "ui.raw.bl_4.e9d7213f": {
+    "en": "BL 4",
+    "t": "BL 4"
+  },
+  "ui.raw.blade.30fd84f1": {
+    "en": "Blade",
+    "t": "검"
+  },
+  "ui.raw.blades_shot.c2982415": {
+    "en": "BLADES / SHOT",
+    "t": "칼날 / 발사"
+  },
+  "ui.raw.blessing.c170730": {
+    "en": "BLESSING",
+    "t": "축복"
+  },
+  "ui.raw.blessing.cc207790": {
+    "en": "Blessing",
+    "t": "축복"
+  },
+  "ui.raw.blessing_arts.cfec7df2": {
+    "en": "BLESSING ARTS",
+    "t": "축복의 예술"
+  },
+  "ui.raw.blessing_locked_unlock_it_in_the_codex_or_wait_f.32670ce1": {
+    "en": "Blessing locked. Unlock it in the Codex or wait for rotation.",
+    "t": "축복이 잠겨 있습니다. 사본에서 잠금 해제하거나 로테이션을 기다리세요."
+  },
+  "ui.raw.blessing_unlocked.1970fadc": {
+    "en": "Blessing unlocked ✓",
+    "t": "축복 잠금 해제됨 ✓"
+  },
+  "ui.raw.blessings.6b40a0d9": {
+    "en": "BLESSINGS",
+    "t": "축복"
+  },
+  "ui.raw.block.bd074002": {
+    "en": "Block",
+    "t": "차단"
+  },
+  "ui.raw.block.faf8d8c2": {
+    "en": "BLOCK",
+    "t": "차단"
+  },
+  "ui.raw.block_0.51e06545": {
+    "en": "Block {0}?",
+    "t": "{0}님을 차단할까요?"
+  },
+  "ui.raw.block_player.518a95ef": {
+    "en": "Block Player",
+    "t": "플레이어 차단"
+  },
+  "ui.raw.block_playername.6643a755": {
+    "en": "Block {playerName}?",
+    "t": "{playerName} 차단?"
+  },
+  "ui.raw.block_remove.e2fbbdc8": {
+    "en": "BLOCK & REMOVE",
+    "t": "차단 후 삭제"
+  },
+  "ui.raw.blocked.e378ac53": {
+    "en": "Blocked",
+    "t": "차단됨"
+  },
+  "ui.raw.blocked_0.9bb51219": {
+    "en": "Blocked — {0}",
+    "t": "차단됨 — {0}"
+  },
+  "ui.raw.blocked_0.e48560ef": {
+    "en": "Blocked — 0",
+    "t": "차단됨 — 0"
+  },
+  "ui.raw.blocked_0_but_couldnt_remove_the_friend_try_agai.fc1920e4": {
+    "en": "Blocked {0} — but couldn't remove the friend, try again.",
+    "t": "{0}님을 차단했지만 친구를 삭제하지 못했습니다. 다시 시도하세요."
+  },
+  "ui.raw.blocked_and_removed_0.d03ee262": {
+    "en": "Blocked and removed {0}.",
+    "t": "{0}님을 차단하고 삭제했습니다."
+  },
+  "ui.raw.blocked_list_unavailable_check_your_connection.70426b74": {
+    "en": "Blocked list unavailable — check your connection.",
+    "t": "차단 목록을 불러올 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.blocking.55c50c5c": {
+    "en": "Blocking...",
+    "t": "차단 중..."
+  },
+  "ui.raw.blue.2cb7370d": {
+    "en": "BLUE",
+    "t": "블루"
+  },
+  "ui.raw.blue_caps.a4f62fb2": {
+    "en": "Blue caps",
+    "t": "파란색 모자"
+  },
+  "ui.raw.blue_team_wins.ace87a35": {
+    "en": "BLUE TEAM WINS",
+    "t": "블루 팀 승리"
+  },
+  "ui.raw.blue_you.a0bfc3e7": {
+    "en": "Blue (you)",
+    "t": "블루(너)"
+  },
+  "ui.raw.body_appearance.d6d5bcee": {
+    "en": "BODY + APPEARANCE",
+    "t": "신체 + 외모"
+  },
+  "ui.raw.body_arts_passive_tree.c5da3acb": {
+    "en": "BODY ARTS · PASSIVE TREE",
+    "t": "체술 · 패시브 트리"
+  },
+  "ui.raw.body_color.d4c4216b": {
+    "en": "BODY + COLOR",
+    "t": "바디 + 색상"
+  },
+  "ui.raw.body_color.d4fa08be": {
+    "en": "BODY COLOR",
+    "t": "몸 색상"
+  },
+  "ui.raw.body_colour_reset.4c3160a2": {
+    "en": "Body colour reset.",
+    "t": "체색 초기화."
+  },
+  "ui.raw.body_skin.e94df6a6": {
+    "en": "BODY SKIN",
+    "t": "바디 스킨"
+  },
+  "ui.raw.body_type.51302af7": {
+    "en": "BODY TYPE",
+    "t": "체형"
+  },
+  "ui.raw.bomb.7452c3d1": {
+    "en": "BOMB",
+    "t": "폭탄"
+  },
+  "ui.raw.boosted.27e82114": {
+    "en": "BOOSTED!",
+    "t": "부스트 완료!"
+  },
+  "ui.raw.bot_0.cfd2fb0c": {
+    "en": "BOT {0}",
+    "t": "봇 {0}"
+  },
+  "ui.raw.bot_fill.2e820107": {
+    "en": "BOT FILL",
+    "t": "봇 충원"
+  },
+  "ui.raw.bot_fill_in_0.e44bc43e": {
+    "en": "Bot fill in {0}…",
+    "t": "{0} 후 봇 충원…"
+  },
+  "ui.raw.bot_wins.db2069fd": {
+    "en": "BOT WINS",
+    "t": "봇 승리"
+  },
+  "ui.raw.bounty.82d5f46": {
+    "en": "BOUNTY",
+    "t": "현상금"
+  },
+  "ui.raw.br_win_rate.e0342d27": {
+    "en": "BR WIN RATE",
+    "t": "BR 승률"
+  },
+  "ui.raw.br_wins.b658385c": {
+    "en": "BR WINS",
+    "t": "BR 승리"
+  },
+  "ui.raw.braincloud_will_open_its_account_deletion_page_i.a7df3bd5": {
+    "en": "BrainCloud will open its account deletion page. If unavailable, a cancellable request is filed.",
+    "t": "BrainCloud는 계정 삭제 페이지를 엽니다. 예약이 불가능한 경우, 취소 가능한 요청이 제출됩니다."
+  },
+  "ui.raw.browse.76778ae7": {
+    "en": "BROWSE",
+    "t": "탐색하기"
+  },
+  "ui.raw.burn.fbb451d8": {
+    "en": "BURN",
+    "t": "불타오름"
+  },
+  "ui.raw.burst.cefcbc81": {
+    "en": "BURST",
+    "t": "점사"
+  },
+  "ui.raw.burst_in_a_direction_to_reposition.17e64fcf": {
+    "en": "Burst in a direction to reposition.",
+    "t": "원하는 방향으로 돌진해 위치를 바꾸세요."
+  },
+  "ui.raw.buy.ea8af88b": {
+    "en": "BUY",
+    "t": "구매"
+  },
+  "ui.raw.buy_0.479de57a": {
+    "en": "BUY ({0})",
+    "t": "구매 ({0})"
+  },
+  "ui.raw.buy_0_ads.a72923bb": {
+    "en": "BUY {0} ADS",
+    "t": "{0} ADS 구매"
+  },
+  "ui.raw.buy_shards.14f9d83c": {
+    "en": "BUY SHARDS",
+    "t": "샤드 구매"
+  },
+  "ui.raw.buy_shrine_0.ab0c64d4": {
+    "en": "BUY SHRINE {0}",
+    "t": "사당 {0} 구매"
+  },
+  "ui.raw.buy_weapon.5168206d": {
+    "en": "BUY WEAPON",
+    "t": "무기 구매"
+  },
+  "ui.raw.buyback.80083944": {
+    "en": "BUYBACK",
+    "t": "환매"
+  },
+  "ui.raw.buying_0.98d45d9f": {
+    "en": "Buying {0}...",
+    "t": "{0} 구매 중..."
+  },
+  "ui.raw.buying_0.f22a894f": {
+    "en": "Buying {0}…",
+    "t": "{0} 구매 중…"
+  },
+  "ui.raw.by_mode.e625817f": {
+    "en": "BY MODE",
+    "t": "모드별"
+  },
+  "ui.raw.by_playing_you_agree_to_our.f3778fe0": {
+    "en": "By playing you agree to our",
+    "t": "플레이함으로써 귀하는 다음 사항에 동의하게 됩니다."
+  },
+  "ui.raw.by_playing_you_agree_to_our_0_and_1.8c7aa18e": {
+    "en": "By playing you agree to our {0} and {1}.",
+    "t": "플레이하면 {0} 및 {1}에 동의하는 것입니다."
+  },
+  "ui.raw.cancel.35afca3b": {
+    "en": "Cancel",
+    "t": "취소"
+  },
+  "ui.raw.cancel.52fabbdb": {
+    "en": "CANCEL",
+    "t": "취소"
+  },
+  "ui.raw.cancel_matchmaking.299b089c": {
+    "en": "CANCEL MATCHMAKING?",
+    "t": "매치메이킹을 취소할까요?"
+  },
+  "ui.raw.cancel_search.c6598edd": {
+    "en": "CANCEL SEARCH",
+    "t": "검색 취소"
+  },
+  "ui.raw.canceling_friend_request.385630c4": {
+    "en": "Canceling friend request...",
+    "t": "친구 요청 취소 중..."
+  },
+  "ui.raw.caps.a274da18": {
+    "en": "CAPS",
+    "t": "점령"
+  },
+  "ui.raw.capture_0_flags.9cf02bd4": {
+    "en": "CAPTURE {0} FLAGS",
+    "t": "플래그 {0} 개 캡처"
+  },
+  "ui.raw.capture_enemy_flag.ae1f46d5": {
+    "en": "CAPTURE ENEMY FLAG",
+    "t": "적 깃발 캡처"
+  },
+  "ui.raw.capture_the_flag.1741f9c": {
+    "en": "Capture the Flag",
+    "t": "깃발 뺏기"
+  },
+  "ui.raw.capture_the_flag.6babb5c": {
+    "en": "CAPTURE THE FLAG",
+    "t": "깃발 뺏기"
+  },
+  "ui.raw.captures.22dcfb76": {
+    "en": "CAPTURES",
+    "t": "점령 수"
+  },
+  "ui.raw.captures.35f51656": {
+    "en": "Captures",
+    "t": "캡처"
+  },
+  "ui.raw.career.ee294c3b": {
+    "en": "CAREER",
+    "t": "직업"
+  },
+  "ui.raw.career_stats.93d21b50": {
+    "en": "CAREER STATS",
+    "t": "경력 통계"
+  },
+  "ui.raw.castle.786ce1d9": {
+    "en": "CASTLE",
+    "t": "성"
+  },
+  "ui.raw.chakra.cb6b303": {
+    "en": "CHAKRA",
+    "t": "차크라"
+  },
+  "ui.raw.chakra_adept_ability-driven_control_and_zoning.35449637": {
+    "en": "Chakra adept. Ability-driven control and zoning.",
+    "t": "차크라 숙련자. 능력 중심의 제어 및 구역 지정."
+  },
+  "ui.raw.challenges.fbbd9c37": {
+    "en": "CHALLENGES",
+    "t": "도전 과제"
+  },
+  "ui.raw.challenges_unavailable_check_your_connection.c6d45c1a": {
+    "en": "Challenges unavailable — check your connection.",
+    "t": "챌린지를 사용할 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.change_loadout.71c2d91": {
+    "en": "Change Loadout",
+    "t": "로드아웃 변경"
+  },
+  "ui.raw.change_name.2016b0a4": {
+    "en": "CHANGE NAME",
+    "t": "이름 변경"
+  },
+  "ui.raw.change_name.da9b2044": {
+    "en": "Change name",
+    "t": "이름 변경"
+  },
+  "ui.raw.changes_apply_instantly_synced_to_your_account.94bfc690": {
+    "en": "Changes apply instantly · synced to your account.",
+    "t": "변경사항은 즉시 적용되며 계정에 동기화됩니다."
+  },
+  "ui.raw.changes_apply_on_your_next_respawn.4efd9ce7": {
+    "en": "Changes apply on your next respawn",
+    "t": "다음번 부활 시 변경 사항이 적용됩니다."
+  },
+  "ui.raw.charge.4a3cdb31": {
+    "en": "CHARGE",
+    "t": "충전"
+  },
+  "ui.raw.charged_throw.c2bf2e57": {
+    "en": "CHARGED THROW",
+    "t": "차지드로우"
+  },
+  "ui.raw.charter_your_clan.85de1801": {
+    "en": "CHARTER YOUR CLAN",
+    "t": "클랜 전세 내기"
+  },
+  "ui.raw.chat.2279d8cb": {
+    "en": "Chat",
+    "t": "채팅"
+  },
+  "ui.raw.chat_is_disabled_by_this_platform.fe937d9b": {
+    "en": "Chat is disabled by this platform.",
+    "t": "이 플랫폼에서는 채팅이 비활성화되어 있습니다."
+  },
+  "ui.raw.checking.b44526b1": {
+    "en": "CHECKING",
+    "t": "확인 중"
+  },
+  "ui.raw.checking.d82e71b1": {
+    "en": "checking",
+    "t": "확인 중"
+  },
+  "ui.raw.checking_0_account.43986be6": {
+    "en": "Checking {0} account…",
+    "t": "{0} 계정 확인 중…"
+  },
+  "ui.raw.checking_account.7e8afb84": {
+    "en": "Checking account...",
+    "t": "수시 입출금 통장"
+  },
+  "ui.raw.checking_blessing_access.f965579e": {
+    "en": "Checking blessing access...",
+    "t": "축복 이용 가능 여부 확인 중..."
+  },
+  "ui.raw.checking_weapon_ownership.99ba1648": {
+    "en": "Checking weapon ownership...",
+    "t": "무기 보유 여부 확인 중..."
+  },
+  "ui.raw.chill.87e4ba65": {
+    "en": "CHILL",
+    "t": "컴포트"
+  },
+  "ui.raw.choose_a_clan_to_see_its_banner_region_and_shino.47bd918f": {
+    "en": "Choose a clan to see its banner, region, and shinobi roster.",
+    "t": "배너, 지역, 시노비 명단을 보려면 클랜을 선택하세요."
+  },
+  "ui.raw.choose_both_birth_month_and_birth_year.c97d76a1": {
+    "en": "Choose both birth month and birth year.",
+    "t": "출생월과 출생년도를 모두 선택하세요."
+  },
+  "ui.raw.choose_how_the_squad_enters_the_arena.fbd5bd70": {
+    "en": "Choose how the squad enters the arena.",
+    "t": "분대가 경기장에 입장하는 방법을 선택하세요."
+  },
+  "ui.raw.choose_the_class_youll_deploy_with.a25ecd74": {
+    "en": "Choose the class you'll deploy with",
+    "t": "배포할 클래스를 선택하세요."
+  },
+  "ui.raw.choose_your_birth_month_and_year_so_ninja_pvp_ca.4576e4a5": {
+    "en": "Choose your birth month and year so Ninja PvP can keep chat, purchases, and analytics age-appropriate.",
+    "t": "Ninja PvP가 채팅, 구매 및 분석 연령을 적절하게 유지할 수 있도록 생년월일을 선택하세요."
+  },
+  "ui.raw.choose_your_blessing.b7f7d9ec": {
+    "en": "CHOOSE YOUR BLESSING",
+    "t": "축복 선택"
+  },
+  "ui.raw.choose_your_clan_first_shinobi.b3a1c629": {
+    "en": "Choose your clan first, shinobi.",
+    "t": "먼저 씨족을 선택하세요, 시노비."
+  },
+  "ui.raw.choose_your_drop.90394fe8": {
+    "en": "CHOOSE YOUR DROP",
+    "t": "강하 지점 선택"
+  },
+  "ui.raw.choose_your_jutsu.a2b625bc": {
+    "en": "CHOOSE YOUR JUTSU",
+    "t": "술법 선택"
+  },
+  "ui.raw.choose_your_ninja.9f88e96f": {
+    "en": "CHOOSE YOUR NINJA",
+    "t": "닌자 선택"
+  },
+  "ui.raw.circle_closes_in_0.8e87c063": {
+    "en": "CIRCLE CLOSES IN {0}",
+    "t": "{0} 에 원이 닫힙니다"
+  },
+  "ui.raw.circle_closes_in_0s.6fb35930": {
+    "en": "CIRCLE CLOSES IN {0}s",
+    "t": "{0} 초 후에 원이 닫힙니다"
+  },
+  "ui.raw.circle_closes_soon.7c33175d": {
+    "en": "CIRCLE CLOSES SOON",
+    "t": "서클이 곧 마감됩니다"
+  },
+  "ui.raw.circle_closing.6d1d7982": {
+    "en": "CIRCLE CLOSING",
+    "t": "원형 닫기"
+  },
+  "ui.raw.circle_starting.6b6b4eb7": {
+    "en": "CIRCLE STARTING",
+    "t": "서클 시작"
+  },
+  "ui.raw.claim.24effc4f": {
+    "en": "CLAIM",
+    "t": "받기"
+  },
+  "ui.raw.claim.62e0020f": {
+    "en": "Claim",
+    "t": "받기"
+  },
+  "ui.raw.claim_reward.f8b23a52": {
+    "en": "CLAIM REWARD",
+    "t": "보상 받기"
+  },
+  "ui.raw.claim_reward.fb367937": {
+    "en": "Claim Reward?",
+    "t": "보상 받기"
+  },
+  "ui.raw.claim_rewards_for_reaching_each_level.a6af50cc": {
+    "en": "CLAIM REWARDS FOR REACHING EACH LEVEL",
+    "t": "받기 REWARDS FOR REACHING EACH 레벨"
+  },
+  "ui.raw.claim_the_tier_0_1_reward_2_3_this_can_only_be_c.9558b157": {
+    "en": "Claim the Tier {0} {1} reward — {2} {3}? This can only be claimed once.",
+    "t": "등급 {0}({1}) 보상 {2} {3}을(를) 받을까요? 한 번만 받을 수 있습니다."
+  },
+  "ui.raw.claim_xp-ladder_rewards_for_every_level_you_reac.f236bf9b": {
+    "en": "Claim XP-ladder rewards for every level you reach this season.",
+    "t": "이번 시즌에 도달한 모든 레벨의 XP 사다리 보상을 받으세요."
+  },
+  "ui.raw.claimed.349f828e": {
+    "en": "CLAIMED",
+    "t": "받기ED"
+  },
+  "ui.raw.claimed.a40057db": {
+    "en": "✓ CLAIMED",
+    "t": "✓ 받음"
+  },
+  "ui.raw.claimed_0.254ff247": {
+    "en": "Claimed {0}!",
+    "t": "{0} 수령 완료!"
+  },
+  "ui.raw.claimed_0_1_ryo_2_total.bbb8a76b": {
+    "en": "Claimed {0} — +{1} RYO  ({2} total)",
+    "t": "{0} 수령 — +{1} RYO  (총 {2})"
+  },
+  "ui.raw.claimed_0_1_xp.bfb17a08": {
+    "en": "Claimed {0} — +{1} XP",
+    "t": "{0} 수령 — +{1} XP"
+  },
+  "ui.raw.claimed_0_cosmetic_unlocked.5513a55f": {
+    "en": "Claimed {0} — cosmetic unlocked!",
+    "t": "{0} 수령 — 외형 잠금 해제!"
+  },
+  "ui.raw.claimed_today.f48bd5cb": {
+    "en": "CLAIMED TODAY",
+    "t": "오늘 수령함"
+  },
+  "ui.raw.claiming_0.ae2c90f3": {
+    "en": "Claiming {0}…",
+    "t": "{0} 수령 중…"
+  },
+  "ui.raw.claiming_ad_credit.316cc463": {
+    "en": "Claiming ad credit...",
+    "t": "광고 크레딧 받는 중..."
+  },
+  "ui.raw.claiming_doubled_ryo.9d3ad1a2": {
+    "en": "Claiming doubled Ryo...",
+    "t": "두 배 Ryo를 받는 중..."
+  },
+  "ui.raw.claiming_level_0_reward.d3cba3aa": {
+    "en": "Claiming Level {0} reward…",
+    "t": "레벨 {0} 보상 수령 중…"
+  },
+  "ui.raw.claiming_tier_0_1.b7961cb3": {
+    "en": "Claiming tier {0} ({1})…",
+    "t": "{0} 단계 ({1}) 수령 중…"
+  },
+  "ui.raw.claiming_xp_boost.b3669a8e": {
+    "en": "Claiming XP boost...",
+    "t": "XP 부스트 받는 중..."
+  },
+  "ui.raw.clan.3e76ca9d": {
+    "en": "CLAN",
+    "t": "가족"
+  },
+  "ui.raw.clan_chat.25a57259": {
+    "en": "CLAN CHAT",
+    "t": "클랜 채팅"
+  },
+  "ui.raw.clan_chat_is_offline_reconnecting.1b6c879b": {
+    "en": "Clan chat is offline — reconnecting.",
+    "t": "클랜 채팅이 오프라인 상태입니다 — 다시 연결 중입니다."
+  },
+  "ui.raw.clan_created.69c3344d": {
+    "en": "Clan created.",
+    "t": "클랜이 생성되었습니다."
+  },
+  "ui.raw.clan_created_createresultcost_ryo_spent.312e37c9": {
+    "en": "Clan created. {createResult.cost} Ryo spent.",
+    "t": "클랜이 생성되었습니다. {createResult.cost} 료가 지출되었습니다."
+  },
+  "ui.raw.clan_created_first_creation_was_free.abf38749": {
+    "en": "Clan created. First creation was free.",
+    "t": "클랜이 생성되었습니다. 첫 생성은 무료입니다."
+  },
+  "ui.raw.clan_created_resultcost_ryo_spent.1a11a5ad": {
+    "en": "Clan created. {result.cost} Ryo spent.",
+    "t": "클랜이 생성되었습니다. {result.cost} 료가 지출되었습니다."
+  },
+  "ui.raw.clan_forged_createresultcost_ryo_spent.23a7b5c2": {
+    "en": "Clan forged. {createResult.cost} Ryo spent.",
+    "t": "클랜이 위조되었습니다. {createResult.cost} 료가 지출했습니다."
+  },
+  "ui.raw.clan_forged_the_first_charter_was_free.3d0ce8d7": {
+    "en": "Clan forged. The first charter was free.",
+    "t": "클랜이 날조했습니다. 첫 번째 전세는 무료였습니다."
+  },
+  "ui.raw.clan_goals_are_unavailable_right_now.331a400f": {
+    "en": "Clan goals are unavailable right now.",
+    "t": "현재 가족 목표를 사용할 수 없습니다."
+  },
+  "ui.raw.clan_invitation.e5a291b8": {
+    "en": "CLAN INVITATION",
+    "t": "가족 가입 초청"
+  },
+  "ui.raw.clan_invitations.69ebb4f1": {
+    "en": "CLAN INVITATIONS",
+    "t": "클랜 초대"
+  },
+  "ui.raw.clan_leader.f34e1512": {
+    "en": "CLAN LEADER",
+    "t": "clan leader\n"
+  },
+  "ui.raw.clan_name.4a5a5684": {
+    "en": "CLAN NAME",
+    "t": "클랜 이름"
+  },
+  "ui.raw.clan_name.8d91e944": {
+    "en": "Clan Name",
+    "t": "가족 이름 :"
+  },
+  "ui.raw.clan_name.dbe3564": {
+    "en": "Clan name",
+    "t": "가족 이름 :"
+  },
+  "ui.raw.clan_name_required.20dc5351": {
+    "en": "CLAN NAME required.",
+    "t": "클랜 이름이 필요합니다."
+  },
+  "ui.raw.clan_name_required.6572c2b1": {
+    "en": "Clan name required.",
+    "t": "클랜 이름이 필요합니다."
+  },
+  "ui.raw.clan_perks.b3c33acc": {
+    "en": "CLAN PERKS",
+    "t": "클랜 혜택"
+  },
+  "ui.raw.clan_rank.c279a2c5": {
+    "en": "CLAN RANK",
+    "t": "클랜 순위"
+  },
+  "ui.raw.clan_search_unavailable_check_your_connection.25aa946a": {
+    "en": "Clan search unavailable — check your connection.",
+    "t": "클랜 검색을 사용할 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.clan_tag.5b0ffaed": {
+    "en": "Clan tag",
+    "t": "클랜 태그"
+  },
+  "ui.raw.clan_tag.985dc36d": {
+    "en": "CLAN TAG",
+    "t": "클랜 태그"
+  },
+  "ui.raw.clan_unavailable_check_your_connection.ecc9a5c": {
+    "en": "Clan unavailable — check your connection.",
+    "t": "클랜을 사용할 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.class.1307e4df": {
+    "en": "CLASS",
+    "t": "클래스"
+  },
+  "ui.raw.class_1.245c57d4": {
+    "en": "CLASS 1",
+    "t": "1 급"
+  },
+  "ui.raw.class_2.275c5c8d": {
+    "en": "CLASS 2",
+    "t": "2종<g id=\"1\"> 보통</g>"
+  },
+  "ui.raw.class_3.265c5afa": {
+    "en": "CLASS 3",
+    "t": "3 급"
+  },
+  "ui.raw.class_4.215c531b": {
+    "en": "CLASS 4",
+    "t": "4등급"
+  },
+  "ui.raw.class_5.205c5188": {
+    "en": "CLASS 5",
+    "t": "5등급"
+  },
+  "ui.raw.clear.4a57fc2": {
+    "en": "Clear",
+    "t": "지우기"
+  },
+  "ui.raw.clear_the_nodes_that_depend_on_this_one_first.2f3771d2": {
+    "en": "Clear the nodes that depend on this one first.",
+    "t": "먼저 이 노드에 의존하는 노드를 해제하세요."
+  },
+  "ui.raw.close.8f96a703": {
+    "en": "CLOSE",
+    "t": "닫기"
+  },
+  "ui.raw.close.cd86acc3": {
+    "en": "Close",
+    "t": "닫기"
+  },
+  "ui.raw.code.bef6a878": {
+    "en": "CODE —",
+    "t": "코드 —"
+  },
+  "ui.raw.code_0.5a744abe": {
+    "en": "CODE  {0}",
+    "t": "코드 {0}"
+  },
+  "ui.raw.code_0_1.58fb3fa2": {
+    "en": "CODE  {0}  ·  {1}",
+    "t": "코드  {0}  ·  {1}"
+  },
+  "ui.raw.code_copied_send_it_to_a_friend_then_create_the_.9f145e1e": {
+    "en": "Code copied — send it to a friend, then create the match.",
+    "t": "코드 복사됨 — 친구에게 보낸 다음 일치 항목을 만듭니다."
+  },
+  "ui.raw.codex.7d3781c4": {
+    "en": "CODEX",
+    "t": "사본"
+  },
+  "ui.raw.codex_opens_from_the_main_menu.f2413be2": {
+    "en": "Codex opens from the main menu.",
+    "t": "코덱스는 메인 메뉴에서 열립니다."
+  },
+  "ui.raw.collect_0_cosmetics_in_the_locker.6eded897": {
+    "en": "Collect {0} cosmetics in the Locker.",
+    "t": "보관함에서 화장품을 {0} 개 모으세요."
+  },
+  "ui.raw.collect_1_cosmetic_in_the_locker.5c36360d": {
+    "en": "Collect 1 cosmetic in the Locker.",
+    "t": "사물함에서 화장품 1개를 수집하세요."
+  },
+  "ui.raw.colorblind_mode.7acccf42": {
+    "en": "Colorblind Mode",
+    "t": "색맹 모드"
+  },
+  "ui.raw.combat_record.548f5722": {
+    "en": "COMBAT RECORD",
+    "t": "전투 기록"
+  },
+  "ui.raw.coming_soon.5ee423d9": {
+    "en": "COMING SOON",
+    "t": "곧 공개 예정"
+  },
+  "ui.raw.coming_soon.f47ca99": {
+    "en": "Coming Soon",
+    "t": "개봉 예정작"
+  },
+  "ui.raw.community_goal.299f0705": {
+    "en": "Community Goal",
+    "t": "커뮤니티 목표"
+  },
+  "ui.raw.community_goal.f1759d65": {
+    "en": "COMMUNITY GOAL",
+    "t": "커뮤니티 목표"
+  },
+  "ui.raw.complete.628ea1a2": {
+    "en": "Complete",
+    "t": "완료"
+  },
+  "ui.raw.complete_0_matches_in_any_mode.a0486a35": {
+    "en": "Complete {0} matches in any mode.",
+    "t": "임의의 모드에서 매치를 {0} 번 완료하세요."
+  },
+  "ui.raw.complete_1_match_in_any_mode.3904a4da": {
+    "en": "Complete 1 match in any mode.",
+    "t": "어떤 모드에서든 매치를 1번 완료하세요."
+  },
+  "ui.raw.completion_bonus.718cc9a4": {
+    "en": "Completion bonus",
+    "t": "완료 보너스"
+  },
+  "ui.raw.confirm.3d9f12f": {
+    "en": "CONFIRM",
+    "t": "확인"
+  },
+  "ui.raw.confirm_purchase.54635c6a": {
+    "en": "CONFIRM PURCHASE",
+    "t": "충전 확인"
+  },
+  "ui.raw.connecting.dee68c33": {
+    "en": "Connecting…",
+    "t": "연결 중…"
+  },
+  "ui.raw.connection_failed_0_tap_retry.f5a7da3b": {
+    "en": "Connection failed: {0}. Tap RETRY.",
+    "t": "연결 실패: {0}. 재시도를 누르세요."
+  },
+  "ui.raw.connection_hiccup_retrying_in_a_moment.6415013f": {
+    "en": "Connection hiccup — retrying in a moment…",
+    "t": "연결 문제 — 잠시 후 다시 시도 중..."
+  },
+  "ui.raw.connection_lost.26bdb9a9": {
+    "en": "CONNECTION LOST",
+    "t": "연결 끊김"
+  },
+  "ui.raw.continue.71395504": {
+    "en": "CONTINUE",
+    "t": "계속"
+  },
+  "ui.raw.continue_as_guest.896334bc": {
+    "en": "CONTINUE AS GUEST",
+    "t": "게스트로 계속하기"
+  },
+  "ui.raw.continue_with_0.b6727986": {
+    "en": "Continue with {0}",
+    "t": "{0}(으)로 계속"
+  },
+  "ui.raw.continue_with_apple.fcfa8cf4": {
+    "en": "Continue with Apple",
+    "t": "Apple로 계속"
+  },
+  "ui.raw.continue_with_discord.7adbc28c": {
+    "en": "Continue with Discord",
+    "t": "Discord로 계속"
+  },
+  "ui.raw.continue_with_google.1ef2c91b": {
+    "en": "Continue with Google",
+    "t": "Google로 계속"
+  },
+  "ui.raw.continue_with_portal.9cff189a": {
+    "en": "Continue with Portal",
+    "t": "포털로 계속하기"
+  },
+  "ui.raw.contract.a7aa5b03": {
+    "en": "CONTRACT",
+    "t": "계약"
+  },
+  "ui.raw.contracts.412dbef0": {
+    "en": "CONTRACTS",
+    "t": "계약"
+  },
+  "ui.raw.contracts.47091bf0": {
+    "en": "Contracts",
+    "t": "계약"
+  },
+  "ui.raw.control_opacity.2c166eab": {
+    "en": "Control Opacity",
+    "t": "불투명도 제어"
+  },
+  "ui.raw.control_size.d8b5d03": {
+    "en": "Control Size",
+    "t": "줌 Zoom 콘트롤 사이즈"
+  },
+  "ui.raw.controller_disconnected.49965870": {
+    "en": "CONTROLLER DISCONNECTED",
+    "t": "컨트롤러 연결 끊김"
+  },
+  "ui.raw.controls.bce611d7": {
+    "en": "CONTROLS",
+    "t": "통제 수단"
+  },
+  "ui.raw.controls.f6f22637": {
+    "en": "Controls",
+    "t": "조작"
+  },
+  "ui.raw.controls_aim.d773ae28": {
+    "en": "Controls & Aim",
+    "t": "조작 및 조준"
+  },
+  "ui.raw.copy.22b51f44": {
+    "en": "COPY",
+    "t": "COPY"
+  },
+  "ui.raw.copy_invite_link.a7c3b223": {
+    "en": "Copy invite link",
+    "t": "초대 링크 복사"
+  },
+  "ui.raw.copy_invite_link.d1639803": {
+    "en": "COPY INVITE LINK",
+    "t": "초대 링크 복사"
+  },
+  "ui.raw.copy_link.fec4763c": {
+    "en": "COPY LINK",
+    "t": "링크 복사"
+  },
+  "ui.raw.cosmetic.212b4886": {
+    "en": "COSMETIC",
+    "t": "Cosmetic"
+  },
+  "ui.raw.cosmetic_only_no_effect_on_stats_or_hitboxes.45735397": {
+    "en": "Cosmetic only — no effect on stats or hitboxes.",
+    "t": "장식용만 — 통계나 히트박스에는 영향을 주지 않습니다."
+  },
+  "ui.raw.cosmetics_collector_milestone.82df2cbc": {
+    "en": "Cosmetics collector milestone.",
+    "t": "화장품 수집가 이정표."
+  },
+  "ui.raw.cosmetics_effects_and_arena_style.909cbc1c": {
+    "en": "Cosmetics, effects, and arena style.",
+    "t": "외형, 효과, 경기장 스타일."
+  },
+  "ui.raw.cosmetics_open_from_the_locker.fd1aadba": {
+    "en": "Cosmetics open from the Locker.",
+    "t": "코스메틱은 사물함에서 열립니다."
+  },
+  "ui.raw.could_not_claim_reward_try_again.e5b13a57": {
+    "en": "Could not claim reward — try again.",
+    "t": "보상을 청구할 수 없습니다. 다시 시도하세요."
+  },
+  "ui.raw.could_not_claim_try_again.28ba0578": {
+    "en": "Could not claim — try again.",
+    "t": "요청할 수 없음 — 다시 시도하십시오."
+  },
+  "ui.raw.could_not_forge_the_invite_scroll.17fa5ac9": {
+    "en": "Could not forge the invite scroll.",
+    "t": "초대 스크롤을 위조할 수 없습니다."
+  },
+  "ui.raw.could_not_load_profile_to_save_taijutsu.38a23833": {
+    "en": "Could not load profile to save taijutsu.",
+    "t": "체술을 저장할 프로필을 불러오지 못했습니다."
+  },
+  "ui.raw.could_not_load_your_classes.f980ae2e": {
+    "en": "Could not load your classes.",
+    "t": "수업을 로드할 수 없습니다."
+  },
+  "ui.raw.could_not_refresh_blessing_access.d5984a89": {
+    "en": "Could not refresh blessing access.",
+    "t": "축복 이용 정보를 갱신하지 못했습니다."
+  },
+  "ui.raw.could_not_refresh_weapon_ownership.97ab9e79": {
+    "en": "Could not refresh weapon ownership.",
+    "t": "무기 보유 정보를 갱신하지 못했습니다."
+  },
+  "ui.raw.could_not_save_name.8579790f": {
+    "en": "Could not save name.",
+    "t": "이름을 저장할 수 없습니다."
+  },
+  "ui.raw.could_not_save_selected_class_try_again.6fc201fa": {
+    "en": "Could not save selected class. Try again.",
+    "t": "선택한 수업을 저장할 수 없습니다. 다시 시도해 보세요."
+  },
+  "ui.raw.could_not_unlink_labeltoupperinvariant.aa7574b4": {
+    "en": "COULD NOT UNLINK {label.ToUpperInvariant()}",
+    "t": "{label.ToUpperInvariant ()} 의 연결을 해제할 수 없습니다"
+  },
+  "ui.raw.couldnt_block_player.d4ee7f27": {
+    "en": "Couldn't block player.",
+    "t": "플레이어를 차단하지 못했습니다."
+  },
+  "ui.raw.couldnt_create_a_party.94451828": {
+    "en": "Couldn't create a party.",
+    "t": "파티를 만들 수 없습니다."
+  },
+  "ui.raw.couldnt_create_clan.397d544f": {
+    "en": "Couldn't create clan.",
+    "t": "클랜을 만들 수 없습니다."
+  },
+  "ui.raw.couldnt_create_the_party_try_again.5822a92b": {
+    "en": "Couldn't create the party — try again.",
+    "t": "파티를 만들 수 없습니다. 다시 시도하세요."
+  },
+  "ui.raw.couldnt_create_the_private_match.13cf6256": {
+    "en": "Couldn't create the private match.",
+    "t": "비공개 매칭을 생성할 수 없습니다."
+  },
+  "ui.raw.couldnt_create_the_private_match_try_again.b21552cd": {
+    "en": "Couldn't create the private match — try again.",
+    "t": "비공개 매칭을 생성할 수 없습니다. 다시 시도하세요."
+  },
+  "ui.raw.couldnt_join_clan.66e21bb": {
+    "en": "Couldn't join clan.",
+    "t": "클랜에 가입할 수 없습니다."
+  },
+  "ui.raw.couldnt_join_that_party.8073b2a0": {
+    "en": "Couldn't join that party.",
+    "t": "해당 파티에 참여할 수 없습니다."
+  },
+  "ui.raw.couldnt_join_the_private_match.13cf84e2": {
+    "en": "Couldn't join the private match.",
+    "t": "비공개 매치에 참여할 수 없습니다."
+  },
+  "ui.raw.couldnt_leave_clan.cf2f54a": {
+    "en": "Couldn't leave clan.",
+    "t": "클랜을 떠날 수 없습니다."
+  },
+  "ui.raw.couldnt_link_the_email_try_again.66903c09": {
+    "en": "Couldn't link the email. Try again.",
+    "t": "이메일을 연결하지 못했습니다. 다시 시도하세요."
+  },
+  "ui.raw.couldnt_load_the_main_menu_retrying.c6895f22": {
+    "en": "Couldn't load the main menu — retrying…",
+    "t": "메인 메뉴를 로드할 수 없음 — 다시 시도 중..."
+  },
+  "ui.raw.couldnt_load_try_again.af07f48a": {
+    "en": "Couldn't load — try again.",
+    "t": "로드할 수 없습니다. 다시 시도하세요."
+  },
+  "ui.raw.couldnt_open_message.7d911740": {
+    "en": "Couldn't open message.",
+    "t": "메시지를 열 수 없습니다."
+  },
+  "ui.raw.couldnt_save_restored_your_last_saved_look.8e4448df": {
+    "en": "Couldn't save — restored your last saved look.",
+    "t": "저장하지 못했습니다 — 마지막으로 저장한 모습으로 복원했습니다."
+  },
+  "ui.raw.couldnt_save_the_name_try_again.bd31df4b": {
+    "en": "Couldn't save the name — try again.",
+    "t": "이름을 저장하지 못했습니다 — 다시 시도하세요."
+  },
+  "ui.raw.couldnt_send_friend_request.caafc13e": {
+    "en": "Couldn't send friend request.",
+    "t": "친구 요청을 보낼 수 없습니다."
+  },
+  "ui.raw.couldnt_send_invite.4cdb8936": {
+    "en": "Couldn't send invite.",
+    "t": "초대장을 보낼 수 없습니다."
+  },
+  "ui.raw.couldnt_unblock_player.40e70db6": {
+    "en": "Couldn't unblock player.",
+    "t": "플레이어 차단을 해제할 수 없습니다."
+  },
+  "ui.raw.couldnt_unlock_the_premium_pass_check_your_ryo_b.6b6ad1ca": {
+    "en": "Couldn't unlock the premium pass — check your Ryo balance and connection.",
+    "t": "프리미엄 패스를 해제하지 못했습니다 — Ryo 잔액과 연결을 확인하세요."
+  },
+  "ui.raw.couldnt_unlock_the_premium_pass_check_your_shard.e2a6e13c": {
+    "en": "Couldn't unlock the premium pass — check your Shard balance and connection.",
+    "t": "프리미엄 패스를 잠금 해제할 수 없습니다. 조각 잔액과 연결을 확인하세요."
+  },
+  "ui.raw.counter.7a36fbc6": {
+    "en": "COUNTER!",
+    "t": "카운터"
+  },
+  "ui.raw.courtyard.8fdb3648": {
+    "en": "COURTYARD",
+    "t": "안뜰"
+  },
+  "ui.raw.crack.de4e40c1": {
+    "en": "CRACK",
+    "t": "갈라진 틈"
+  },
+  "ui.raw.crazygames.28c81d": {
+    "en": "CrazyGames",
+    "t": "CrazyGames"
+  },
+  "ui.raw.crazygames_friend.6283dcb": {
+    "en": "CrazyGames friend",
+    "t": "CrazyGames 친구"
+  },
+  "ui.raw.create.990de47d": {
+    "en": "Create",
+    "t": "생성"
+  },
+  "ui.raw.create.c19230dd": {
+    "en": "CREATE",
+    "t": "가입하기"
+  },
+  "ui.raw.create_a_party_or_join_a_friends_by_code.bf93e48c": {
+    "en": "Create a party or join a friend's by code.",
+    "t": "코드로 파티를 만들거나 친구의 파티에 참여하세요."
+  },
+  "ui.raw.create_account.7e3faf22": {
+    "en": "CREATE ACCOUNT",
+    "t": "계정 생성"
+  },
+  "ui.raw.create_clan.e98b7fa7": {
+    "en": "CREATE CLAN",
+    "t": "클랜 만들기"
+  },
+  "ui.raw.create_match.2990f960": {
+    "en": "CREATE MATCH",
+    "t": "새 경기 생성"
+  },
+  "ui.raw.create_party.99f0cd9": {
+    "en": "CREATE PARTY",
+    "t": "파티 만들기"
+  },
+  "ui.raw.creating_clan.1b2e4b3c": {
+    "en": "Creating clan...",
+    "t": "클랜 생성 중..."
+  },
+  "ui.raw.creating_friends_room.f8269648": {
+    "en": "Creating friends room...",
+    "t": "친구방 생성 중..."
+  },
+  "ui.raw.creating_party.13cf83ac": {
+    "en": "Creating party...",
+    "t": "파티를 만드는 중..."
+  },
+  "ui.raw.creating_party.a4a5edb8": {
+    "en": "Creating party…",
+    "t": "파티 생성 중…"
+  },
+  "ui.raw.creating_private_match.61386f06": {
+    "en": "Creating private match…",
+    "t": "비공개 매칭 생성 중..."
+  },
+  "ui.raw.crest.5281119a": {
+    "en": "crest.",
+    "t": "크레스트 증후군"
+  },
+  "ui.raw.crest.7bfe9d70": {
+    "en": "CREST",
+    "t": "크레스트 증후군"
+  },
+  "ui.raw.crest_color.38441427": {
+    "en": "CREST COLOR",
+    "t": "문장 색상"
+  },
+  "ui.raw.crest_glyph.8d2fc6fe": {
+    "en": "CREST GLYPH",
+    "t": "문장 글리프"
+  },
+  "ui.raw.crosshair_style.1d6505aa": {
+    "en": "Crosshair Style",
+    "t": "십자선 스타일"
+  },
+  "ui.raw.ctf_ally_has_the_flag.codex02": {
+    "en": "ALLY HAS THE FLAG",
+    "t": "아군이 깃발 보유"
+  },
+  "ui.raw.ctf_blue_flag_dropped.codex13": {
+    "en": "BLUE FLAG DROPPED",
+    "t": "파란 깃발 떨어짐"
+  },
+  "ui.raw.ctf_blue_flag_returned.codex15": {
+    "en": "BLUE FLAG RETURNED",
+    "t": "파란 깃발 반환"
+  },
+  "ui.raw.ctf_blue_flag_taken.codex11": {
+    "en": "BLUE FLAG TAKEN",
+    "t": "파란 깃발 탈취"
+  },
+  "ui.raw.ctf_blue_team_scored.codex17": {
+    "en": "BLUE TEAM SCORED",
+    "t": "파란 팀 득점"
+  },
+  "ui.raw.ctf_enemy_captured_the_flag.codex10": {
+    "en": "ENEMY CAPTURED THE FLAG",
+    "t": "적이 깃발 점령"
+  },
+  "ui.raw.ctf_enemy_flag_dropped.codex05": {
+    "en": "ENEMY FLAG DROPPED",
+    "t": "적 깃발이 떨어짐"
+  },
+  "ui.raw.ctf_enemy_flag_returned.codex07": {
+    "en": "ENEMY FLAG RETURNED",
+    "t": "적 깃발 반환"
+  },
+  "ui.raw.ctf_enemy_took_your_flag.codex03": {
+    "en": "ENEMY TOOK YOUR FLAG",
+    "t": "적이 우리 깃발을 탈취"
+  },
+  "ui.raw.ctf_first_to_0.68daf2e6": {
+    "en": "CTF / FIRST TO {0}",
+    "t": "CTF/FIRST TO {0}"
+  },
+  "ui.raw.ctf_red_flag_dropped.codex14": {
+    "en": "RED FLAG DROPPED",
+    "t": "빨간 깃발 떨어짐"
+  },
+  "ui.raw.ctf_red_flag_returned.codex16": {
+    "en": "RED FLAG RETURNED",
+    "t": "빨간 깃발 반환"
+  },
+  "ui.raw.ctf_red_flag_taken.codex12": {
+    "en": "RED FLAG TAKEN",
+    "t": "빨간 깃발 탈취"
+  },
+  "ui.raw.ctf_red_team_scored.codex18": {
+    "en": "RED TEAM SCORED",
+    "t": "빨간 팀 득점"
+  },
+  "ui.raw.ctf_wins.d09b244b": {
+    "en": "CTF wins",
+    "t": "CTF 승리"
+  },
+  "ui.raw.ctf_wins.ded594b": {
+    "en": "CTF WINS",
+    "t": "CTF 승리"
+  },
+  "ui.raw.ctf_you_captured_the_flag.codex08": {
+    "en": "YOU CAPTURED THE FLAG",
+    "t": "깃발 점령"
+  },
+  "ui.raw.ctf_you_took_the_flag.codex01": {
+    "en": "YOU TOOK THE FLAG",
+    "t": "깃발을 획득"
+  },
+  "ui.raw.ctf_your_flag_dropped.codex04": {
+    "en": "YOUR FLAG DROPPED",
+    "t": "우리 깃발이 떨어짐"
+  },
+  "ui.raw.ctf_your_flag_returned.codex06": {
+    "en": "YOUR FLAG RETURNED",
+    "t": "우리 깃발 반환"
+  },
+  "ui.raw.ctf_your_team_captured_the_flag.codex09": {
+    "en": "YOUR TEAM CAPTURED THE FLAG",
+    "t": "우리 팀이 깃발 점령"
+  },
+  "ui.raw.ctrl_b.ed771ddb": {
+    "en": "Ctrl / B",
+    "t": "Ctrl / B"
+  },
+  "ui.raw.currency.146f2256": {
+    "en": "Currency",
+    "t": "화폐"
+  },
+  "ui.raw.currency_shop.76cd12fe": {
+    "en": "CURRENCY SHOP",
+    "t": "재화 상점"
+  },
+  "ui.raw.currencyname_packs_will_be_available_in_a_future.674450c5": {
+    "en": "{currencyName} packs will be available in a future update. Stay tuned!",
+    "t": "{currencyName} 팩은 향후 업데이트에서 제공됩니다. 기대해 주세요!"
+  },
+  "ui.raw.current_rank.748f6c28": {
+    "en": "CURRENT RANK",
+    "t": "현재 계급장"
+  },
+  "ui.raw.customization.407d3d16": {
+    "en": "CUSTOMIZATION",
+    "t": "맞춤 설정"
+  },
+  "ui.raw.customize.d67a0838": {
+    "en": "CUSTOMIZE",
+    "t": "사용자 정의"
+  },
+  "ui.raw.cycle.3f9f1551": {
+    "en": "CYCLE",
+    "t": "전환"
+  },
+  "ui.raw.daily.67ced03e": {
+    "en": "DAILY",
+    "t": "일일"
+  },
+  "ui.raw.daily_ad_rewards_reached.7a0544a9": {
+    "en": "Daily ad rewards reached.",
+    "t": "일일 광고 보상 한도에 도달했습니다."
+  },
+  "ui.raw.daily_challenges.4b70ef98": {
+    "en": "Daily Challenges",
+    "t": "일일 도전"
+  },
+  "ui.raw.daily_limit.17901bc9": {
+    "en": "DAILY LIMIT",
+    "t": "일일 한도"
+  },
+  "ui.raw.daily_login_reward_already_doubled.18446ea9": {
+    "en": "Daily login reward already doubled.",
+    "t": "일일 로그인 보상은 이미 두 배로 받았습니다."
+  },
+  "ui.raw.daily_login_reward_is_not_ready.97b99942": {
+    "en": "Daily login reward is not ready.",
+    "t": "일일 로그인 보상이 아직 준비되지 않았습니다."
+  },
+  "ui.raw.daily_quests.95d34bc5": {
+    "en": "DAILY QUESTS",
+    "t": "일일 퀘스트"
+  },
+  "ui.raw.daily_quests_unavailable_check_your_connection.a400c6e4": {
+    "en": "Daily quests unavailable — check your connection.",
+    "t": "일일 퀘스트를 사용할 수 없습니다. 연결 상태를 확인하세요."
+  },
+  "ui.raw.daily_reward.45a637a5": {
+    "en": "DAILY REWARD",
+    "t": "일일 보상"
+  },
+  "ui.raw.daily_rotation.ae9d2e68": {
+    "en": "DAILY ROTATION",
+    "t": "일일 로테이션"
+  },
+  "ui.raw.daily_ryo_ad_reward_already_claimed.a64cfe9": {
+    "en": "Daily Ryo ad reward already claimed.",
+    "t": "일일 RYO 광고 보상이 이미 수령되었습니다."
+  },
+  "ui.raw.damage.2df7d460": {
+    "en": "Damage",
+    "t": "피해"
+  },
+  "ui.raw.damage.c4d55280": {
+    "en": "DAMAGE",
+    "t": "피해"
+  },
+  "ui.raw.dash.68597615": {
+    "en": "Dash",
+    "t": "대시"
+  },
+  "ui.raw.dash.ad102575": {
+    "en": "DASH",
+    "t": "돌진"
+  },
+  "ui.raw.data_deletion.7e0e8b73": {
+    "en": "DATA & DELETION",
+    "t": "데이터 및 삭제"
+  },
+  "ui.raw.day_0_streak.35718be7": {
+    "en": "Day {0} streak",
+    "t": "{0}일 연속"
+  },
+  "ui.raw.day_1_streak.ccb363c": {
+    "en": "Day 1 streak",
+    "t": "1일 연속"
+  },
+  "ui.raw.day_1_streak_welcome.74dc0e8f": {
+    "en": "Day 1 streak — welcome!",
+    "t": "1일 차 연속 — 환영합니다!"
+  },
+  "ui.raw.dealing_damage_fills_your_heat_meter.cfd9d2cc": {
+    "en": "Dealing damage fills your HEAT meter.",
+    "t": "피해를 입히면 HEAT 미터가 채워집니다."
+  },
+  "ui.raw.deaths.84147b1a": {
+    "en": "DEATHS",
+    "t": "사망자"
+  },
+  "ui.raw.deaths.dbaad9ba": {
+    "en": "Deaths",
+    "t": "데스"
+  },
+  "ui.raw.decline.58eaef39": {
+    "en": "Decline",
+    "t": "거절"
+  },
+  "ui.raw.decline.f4612a79": {
+    "en": "DECLINE",
+    "t": "거절"
+  },
+  "ui.raw.defeat.e0a14de": {
+    "en": "DEFEAT",
+    "t": "패배"
+  },
+  "ui.raw.defense.9f223573": {
+    "en": "DEFENSE",
+    "t": "방어"
+  },
+  "ui.raw.deflect.43fee360": {
+    "en": "DEFLECT",
+    "t": "쳐내기"
+  },
+  "ui.raw.delete_account.d2c7a861": {
+    "en": "DELETE ACCOUNT",
+    "t": "회원 탈퇴"
+  },
+  "ui.raw.deletion_requests_enter_a_grace_window_before_a_.e35d6651": {
+    "en": "Deletion requests enter a grace window before a trusted purge job or operator fulfills them.",
+    "t": "삭제 요청은 신뢰할 수 있는 제거 작업 또는 운영자가 처리하기 전에 유예 창에 들어갑니다."
+  },
+  "ui.raw.deploy.ece32e3e": {
+    "en": "DEPLOY",
+    "t": "출격"
+  },
+  "ui.raw.deploying_to.b3b095cb": {
+    "en": "DEPLOYING TO",
+    "t": "배포 대상"
+  },
+  "ui.raw.deployment_0s.b4a63a0d": {
+    "en": "DEPLOYMENT {0}s",
+    "t": "배치 {0} 초"
+  },
+  "ui.raw.dev.5a0f18dc": {
+    "en": "DEV",
+    "t": "DEV"
+  },
+  "ui.raw.direct_messages.5bf480e0": {
+    "en": "DIRECT MESSAGES",
+    "t": "다이렉트 메시지"
+  },
+  "ui.raw.direct_messages_not_available_yet.ff02766": {
+    "en": "Direct messages not available yet.",
+    "t": "다이렉트 메시지는 아직 사용할 수 없습니다."
+  },
+  "ui.raw.dis.6f19c747": {
+    "en": "DIS",
+    "t": "dis"
+  },
+  "ui.raw.disband.5d890688": {
+    "en": "DISBAND",
+    "t": "해산"
+  },
+  "ui.raw.disband_party.f43ca8f9": {
+    "en": "DISBAND PARTY?",
+    "t": "파티를 해산할까요?"
+  },
+  "ui.raw.discord.c839636f": {
+    "en": "Discord",
+    "t": "디스코드"
+  },
+  "ui.raw.discord_sign-in_cancelled.cc495fd7": {
+    "en": "Discord sign-in cancelled.",
+    "t": "Discord 로그인이 취소되었습니다."
+  },
+  "ui.raw.discord_sign-in_failed_try_again.435b734a": {
+    "en": "Discord sign-in failed. Try again.",
+    "t": "Discord 로그인에 실패했습니다. 다시 시도하세요."
+  },
+  "ui.raw.discord_sign-in_is_not_configured_in_this_build.35b4586c": {
+    "en": "Discord sign-in is not configured in this build.",
+    "t": "이 빌드에서는 Discord 로그인이 구성되지 않았습니다."
+  },
+  "ui.raw.discover.af0e77ce": {
+    "en": "DISCOVER",
+    "t": "찾아보기"
+  },
+  "ui.raw.discover_clans.9c56e08f": {
+    "en": "Discover Clans",
+    "t": "가족을 만나보세요"
+  },
+  "ui.raw.display.f84f1635": {
+    "en": "DISPLAY",
+    "t": "표시"
+  },
+  "ui.raw.dive.3387f3d7": {
+    "en": "DIVE",
+    "t": "급강하"
+  },
+  "ui.raw.dmg.7b22d487": {
+    "en": "DMG",
+    "t": "피해"
+  },
+  "ui.raw.dojo.2618dfaf": {
+    "en": "DOJO",
+    "t": "도장"
+  },
+  "ui.raw.done.100e2fb1": {
+    "en": "DONE",
+    "t": "완료"
+  },
+  "ui.raw.double-tap_a_movement_key.23cef173": {
+    "en": "Double-tap a movement key",
+    "t": "이동 키를 두 번 연속 누르세요."
+  },
+  "ui.raw.double_it_watch_ad.7be8ea03": {
+    "en": "DOUBLE IT — WATCH AD",
+    "t": "두 배 — 광고 보기"
+  },
+  "ui.raw.double_kill.b1426b1b": {
+    "en": "DOUBLE KILL!",
+    "t": "더블 킬!"
+  },
+  "ui.raw.double_ryo_reward_failed.802cfb8c": {
+    "en": "Double Ryo reward failed.",
+    "t": "Ryo 두 배 보상에 실패했습니다."
+  },
+  "ui.raw.double_your_ryo_-_watch_ad.dff23dee": {
+    "en": "DOUBLE YOUR RYO - WATCH AD",
+    "t": "RYO 두 배 - 광고 보기"
+  },
+  "ui.raw.doubled.d85f301f": {
+    "en": "DOUBLED!",
+    "t": "두 배 완료!"
+  },
+  "ui.raw.down.26d5fb55": {
+    "en": "DOWN",
+    "t": "다운"
+  },
+  "ui.raw.drag_the_right_side_to_aim.33e0bf9b": {
+    "en": "Drag the right side to aim",
+    "t": "조준하려면 오른쪽을 드래그하세요."
+  },
+  "ui.raw.drag_to_rotate_360_preview.2fa79837": {
+    "en": "DRAG TO ROTATE · 360° PREVIEW",
+    "t": "드래그해 회전 · 360° 미리보기"
+  },
+  "ui.raw.drag_to_rotate_360_preview.32fbfcc1": {
+    "en": "DRAG TO ROTATE · 360 PREVIEW",
+    "t": "드래그하여 회전 · 360 미리보기"
+  },
+  "ui.raw.dragon.76bd901e": {
+    "en": "DRAGON",
+    "t": "드래곤"
+  },
+  "ui.raw.dragon_exits_in_0s.614d2a9": {
+    "en": "DRAGON EXITS IN {0}s",
+    "t": "{0} 초 후 드래곤 탈출"
+  },
+  "ui.raw.draw.51a7d193": {
+    "en": "DRAW",
+    "t": "무승부"
+  },
+  "ui.raw.draw_bonus.8d9a49a8": {
+    "en": "Draw bonus",
+    "t": "무승부 보너스"
+  },
+  "ui.raw.draw_your_melee_weapon_your_attack_button_now_sw.54f63f7f": {
+    "en": "Draw your melee weapon. Your attack button now swings the blade.",
+    "t": "근접 무기를 꺼내세요. 이제 공격 버튼으로 칼을 휘두릅니다."
+  },
+  "ui.raw.drop_in_loot_up_last_ninja_standing_the_ring_kee.90326f20": {
+    "en": "Drop in, loot up, last ninja standing. The ring keeps closing.",
+    "t": "낙하해 장비를 모으고 최후의 닌자가 되세요. 자기장은 계속 좁혀집니다."
+  },
+  "ui.raw.drop_now.67016bdc": {
+    "en": "DROP NOW",
+    "t": "지금 강하"
+  },
+  "ui.raw.dummy_down.b58a2d31": {
+    "en": "DUMMY DOWN",
+    "t": "더미 다운"
+  },
+  "ui.raw.duo.72e830c7": {
+    "en": "DUO",
+    "t": "듀오"
+  },
+  "ui.raw.duos.778478fc": {
+    "en": "DUOS",
+    "t": "듀오"
+  },
+  "ui.raw.earn_0_lifetime_eliminations_to_claim_this_tier.6a51bd47": {
+    "en": "Earn {0} lifetime eliminations to claim this tier.",
+    "t": "이 등급을 차지하려면 통산 {0}회 처치를 달성하세요."
+  },
+  "ui.raw.earn_1_lifetime_elimination_to_claim_this_tier.b662e423": {
+    "en": "Earn 1 lifetime elimination to claim this tier.",
+    "t": "이 등급을 받으려면 평생 1회 제거를 받으세요."
+  },
+  "ui.raw.earn_this_by_ranking_up_your_battle_pass.5a9b00cb": {
+    "en": "Earn this by ranking up your battle pass.",
+    "t": "전투 패스의 등급을 상승시켜 이 아이템을 획득하세요."
+  },
+  "ui.raw.earned.ea9dea66": {
+    "en": "EARNED",
+    "t": "획득"
+  },
+  "ui.raw.earth_o-kuni-nushi.28d381eb": {
+    "en": "EARTH / O-KUNI-NUSHI",
+    "t": "EARTH/O-KUNI-NUSHI"
+  },
+  "ui.raw.earth_offensive.6103f8ed": {
+    "en": "EARTH / OFFENSIVE",
+    "t": "어스/오펜시브"
+  },
+  "ui.raw.edit_cosmetics.ae3f8295": {
+    "en": "EDIT COSMETICS",
+    "t": "코스메틱 편집"
+  },
+  "ui.raw.edit_crest.79ce2cee": {
+    "en": "Edit Crest",
+    "t": "문장 편집"
+  },
+  "ui.raw.edit_loadout.a0288e15": {
+    "en": "EDIT LOADOUT",
+    "t": "로드아웃 편집"
+  },
+  "ui.raw.element.1f9e3b17": {
+    "en": "ELEMENT",
+    "t": "요소"
+  },
+  "ui.raw.element_set_bonus_on.6d9f0fe1": {
+    "en": "ELEMENT SET BONUS ON",
+    "t": "속성 세트 보너스 활성"
+  },
+  "ui.raw.element_synergy.c89b0ca6": {
+    "en": "ELEMENT SYNERGY",
+    "t": "요소 시너지"
+  },
+  "ui.raw.elemental_kit.55b4baf2": {
+    "en": "ELEMENTAL KIT",
+    "t": "기본 키트"
+  },
+  "ui.raw.elim.75db812e": {
+    "en": "ELIM",
+    "t": "탈락"
+  },
+  "ui.raw.eliminate_rivals.6dc388a4": {
+    "en": "ELIMINATE RIVALS",
+    "t": "라이벌 제거"
+  },
+  "ui.raw.eliminate_the_enemy_team_to_score.872b22b6": {
+    "en": "Eliminate the enemy team to score.",
+    "t": "득점하려면 적 팀을 제거하세요."
+  },
+  "ui.raw.eliminated.578311fd": {
+    "en": "ELIMINATED",
+    "t": "탈락"
+  },
+  "ui.raw.elimination_target.f5cdc05f": {
+    "en": "ELIMINATION TARGET",
+    "t": "제거 대상"
+  },
+  "ui.raw.eliminations.575caeeb": {
+    "en": "ELIMINATIONS",
+    "t": "제거"
+  },
+  "ui.raw.eliminations.77a931cb": {
+    "en": "Eliminations",
+    "t": "처치"
+  },
+  "ui.raw.eliminations_-_0.414bd6c4": {
+    "en": "Eliminations - 0",
+    "t": "제거 - 0"
+  },
+  "ui.raw.elims.58cd7c7": {
+    "en": "ELIMS",
+    "t": "처치"
+  },
+  "ui.raw.email.4086f1a7": {
+    "en": "EMAIL",
+    "t": "이메일"
+  },
+  "ui.raw.email.43352167": {
+    "en": "Email",
+    "t": "이메일"
+  },
+  "ui.raw.email.8a8753c7": {
+    "en": "email",
+    "t": "이메일"
+  },
+  "ui.raw.email_linked_your_progress_is_now_secured.4fea84e1": {
+    "en": "Email linked — your progress is now secured.",
+    "t": "이메일 연동 완료 — 진행 상황이 안전하게 보호됩니다."
+  },
+  "ui.raw.emblem.24993a1b": {
+    "en": "EMBLEM",
+    "t": "엠블럼"
+  },
+  "ui.raw.emblem_color.285fdb24": {
+    "en": "EMBLEM COLOR",
+    "t": "엠블럼 색상"
+  },
+  "ui.raw.emote.516f8323": {
+    "en": "EMOTE",
+    "t": "감정표현"
+  },
+  "ui.raw.empty.d1571f8e": {
+    "en": "Empty",
+    "t": "비어 있음"
+  },
+  "ui.raw.empty.f47254e": {
+    "en": "EMPTY",
+    "t": "비어 있음"
+  },
+  "ui.raw.enable_voice_chat.6aa439c2": {
+    "en": "Enable Voice Chat",
+    "t": "음성 채팅 활성화"
+  },
+  "ui.raw.ends_in_0d_1h.f0a076e1": {
+    "en": "ENDS IN {0}d {1}h",
+    "t": "{0}일 {1}시간 후 종료"
+  },
+  "ui.raw.ends_in_0h_1m.e7bef47e": {
+    "en": "ENDS IN {0}h {1}m",
+    "t": "{0}시간 {1}분 후 종료"
+  },
+  "ui.raw.ends_in_0m_1s.eda7252d": {
+    "en": "ENDS IN {0}m {1}s",
+    "t": "{0}분 {1}초 후 종료"
+  },
+  "ui.raw.enemy_flag.8ae7970b": {
+    "en": "ENEMY FLAG",
+    "t": "적 깃발"
+  },
+  "ui.raw.enemy_team_took_the_lead.c90e3866": {
+    "en": "ENEMY TEAM TOOK THE LEAD",
+    "t": "적 팀이 주도권을 잡았습니다."
+  },
+  "ui.raw.enter_a_party_code_to_join.af5fdf4a": {
+    "en": "Enter a party code to join.",
+    "t": "가입하려면 파티 코드를 입력하세요."
+  },
+  "ui.raw.enter_both_an_email_and_a_password.a64e90d0": {
+    "en": "Enter both an email and a password.",
+    "t": "이메일과 비밀번호를 모두 입력하세요."
+  },
+  "ui.raw.enter_chat.aeb7aba9": {
+    "en": "ENTER CHAT",
+    "t": "채팅 열기"
+  },
+  "ui.raw.enter_the_code_your_friend_shared.50cb77a3": {
+    "en": "Enter the code your friend shared.",
+    "t": "친구가 공유한 코드를 입력하세요."
+  },
+  "ui.raw.enter_your_account_email_above_then_tap_forgot_p.a5c4caae": {
+    "en": "Enter your account email above, then tap Forgot password.",
+    "t": "위에 계정 이메일을 입력한 다음 비밀번호 찾기를 누르세요."
+  },
+  "ui.raw.entering_dojo.c00442eb": {
+    "en": "ENTERING DOJO",
+    "t": "DOJO 입장"
+  },
+  "ui.raw.entering_the_dojo.5588d154": {
+    "en": "ENTERING THE DOJO…",
+    "t": "도장에 입장하다…"
+  },
+  "ui.raw.entering_the_training_dojo.e655d45e": {
+    "en": "Entering the training dojo...",
+    "t": "수련 도장에 들어가다.."
+  },
+  "ui.raw.equip.cf3e8d33": {
+    "en": "EQUIP",
+    "t": "장착"
+  },
+  "ui.raw.equip.e5847a33": {
+    "en": "Equip",
+    "t": "장비하기"
+  },
+  "ui.raw.equipped.a28ad870": {
+    "en": "EQUIPPED",
+    "t": "장착됨"
+  },
+  "ui.raw.esc.caa03a5e": {
+    "en": "Esc",
+    "t": "Esc"
+  },
+  "ui.raw.esc_menu.e8b6f8b2": {
+    "en": "Esc / Menu",
+    "t": "Esc / 메뉴"
+  },
+  "ui.raw.escape.b7bb7226": {
+    "en": "Escape",
+    "t": "탈출"
+  },
+  "ui.raw.establishing_uplink.f31cc7ad": {
+    "en": "ESTABLISHING UPLINK",
+    "t": "업링크 설정"
+  },
+  "ui.raw.event.d02b533f": {
+    "en": "Event",
+    "t": "이벤트"
+  },
+  "ui.raw.event.e1cebff": {
+    "en": "EVENT",
+    "t": "도시 보너스"
+  },
+  "ui.raw.events.e386ffc4": {
+    "en": "EVENTS",
+    "t": "이벤트"
+  },
+  "ui.raw.events_unavailable_check_your_connection.77f3918b": {
+    "en": "Events unavailable — check your connection.",
+    "t": "이벤트를 사용할 수 없습니다 — 연결을 확인하세요."
+  },
+  "ui.raw.every_clan_needs_a_name_shinobi.364c86cb": {
+    "en": "Every clan needs a name, shinobi.",
+    "t": "모든 클랜에는 이름이 필요합니다, shinobi."
+  },
+  "ui.raw.every_ninja_for_themselves_top_score_wins.4e41b9b3": {
+    "en": "Every ninja for themselves. Top score wins.",
+    "t": "모든 닌자는 자신을 위한 것입니다. 최고 점수가 승리합니다."
+  },
+  "ui.raw.every_quest_pushes_your_reward_track_forward.89754a70": {
+    "en": "Every quest pushes your reward track forward.",
+    "t": "모든 퀘스트가 보상 트랙을 전진시킵니다."
+  },
+  "ui.raw.every_shard_pack_also_removes_ads.19b00c1e": {
+    "en": "✓ Every Shard pack also removes ads",
+    "t": "✓ 모든 칩 팩은 광고도 제거합니다"
+  },
+  "ui.raw.every_shard_pack_also_removes_ads.22584d3b": {
+    "en": "Every Shard pack also removes ads",
+    "t": "모든 칩 팩은 광고도 제거합니다"
+  },
+  "ui.raw.every_tier_is_1000_season_xp_reach_tier_50_to_un.b217b099": {
+    "en": "Every tier is 1,000 season XP. Reach tier 50 to unlock the legendary set.",
+    "t": "모든 등급은 1,000 시즌 XP입니다. 티어 50에 도달하면 전설 세트를 잠금 해제할 수 있습니다."
+  },
+  "ui.raw.everyone.25219998": {
+    "en": "Everyone",
+    "t": "모두"
+  },
+  "ui.raw.everything_you_unlock_as_you_rank_up.863f799b": {
+    "en": "EVERYTHING YOU UNLOCK AS YOU RANK UP",
+    "t": "등급 향상에 따라 잠금 해제할 수 있는 모든 것"
+  },
+  "ui.raw.exchange_shards_for_ryo.360258dc": {
+    "en": "Exchange Shards for Ryo",
+    "t": "칩을 료로 교환하세요"
+  },
+  "ui.raw.exchanging_shards_for_ryo_will_be_available_in_a.4d885b2f": {
+    "en": "Exchanging Shards for Ryo will be available in a future update. Stay tuned!",
+    "t": "료로 교환하는 칩은 향후 업데이트에서 사용할 수 있습니다. 계속 지켜봐 주세요!"
+  },
+  "ui.raw.f_c.7963b1bd": {
+    "en": "F · C",
+    "t": "F · C"
+  },
+  "ui.raw.failed.5579c3d4": {
+    "en": "Failed",
+    "t": "실패함"
+  },
+  "ui.raw.fantasy_in-game.a7dbfa44": {
+    "en": "FANTASY · IN-GAME",
+    "t": "판타지 · 게임 내"
+  },
+  "ui.raw.fast_dive.d0aa99f": {
+    "en": "FAST DIVE",
+    "t": "패스트 다이빙"
+  },
+  "ui.raw.featured.771241b": {
+    "en": "FEATURED",
+    "t": "추천"
+  },
+  "ui.raw.featured_limited.556feeec": {
+    "en": "FEATURED · LIMITED",
+    "t": "추천 · 한정"
+  },
+  "ui.raw.feedback.94c11c42": {
+    "en": "FEEDBACK",
+    "t": "의견"
+  },
+  "ui.raw.feedback_is_temporarily_unavailable.eca2fdee": {
+    "en": "Feedback is temporarily unavailable.",
+    "t": "피드백을 일시적으로 사용할 수 없습니다."
+  },
+  "ui.raw.feedback_sent_support_code_code.eb25c7af": {
+    "en": "Feedback sent. Support code: {code}",
+    "t": "피드백을 보냈습니다. 지원 코드: {code}"
+  },
+  "ui.raw.female.86b2e3d9": {
+    "en": "FEMALE",
+    "t": "여성"
+  },
+  "ui.raw.ffa_first_to_0.adfb5d4e": {
+    "en": "FFA / FIRST TO {0}",
+    "t": "FFA/FIRST TO {0}"
+  },
+  "ui.raw.ffa_wins.af4f6143": {
+    "en": "FFA wins",
+    "t": "FFA 승리"
+  },
+  "ui.raw.ffa_wins.c3ba4903": {
+    "en": "FFA WINS",
+    "t": "FFA 승리"
+  },
+  "ui.raw.field.11c70907": {
+    "en": "FIELD",
+    "t": "필드"
+  },
+  "ui.raw.field_of_view.1d3e8699": {
+    "en": "Field of View",
+    "t": "시야"
+  },
+  "ui.raw.fight.9cc55558": {
+    "en": "FIGHT!",
+    "t": "전투!"
+  },
+  "ui.raw.fill_heat_-_press_0.91db69b8": {
+    "en": "Fill HEAT - press {0}",
+    "t": "HEAT 채우기 - {0} 누르기"
+  },
+  "ui.raw.fill_heat_then_tap_ultimate.e9c9ab8b": {
+    "en": "Fill HEAT, then tap ULTIMATE",
+    "t": "HEAT을 채우고 ULTIMATE을 탭하세요."
+  },
+  "ui.raw.fill_heat_then_weave_the_ultimate_seal_recipe.29dbb4ea": {
+    "en": "Fill HEAT, then weave the ULTIMATE seal recipe",
+    "t": "열을 채운 다음 궁극의 씰 레시피를 짜십시오"
+  },
+  "ui.raw.fills_as_you_play_crack_it_with_shards_to_claim_.7a48d1d4": {
+    "en": "Fills as you play — crack it with Shards to claim your Ryo.",
+    "t": "플레이하면서 채웁니다. 칩으로 갈라서 료 를 받으세요."
+  },
+  "ui.raw.filter.11554e77": {
+    "en": "FILTER",
+    "t": "필터"
+  },
+  "ui.raw.final_5.4fd61e0": {
+    "en": "FINAL 5",
+    "t": "파이널 5"
+  },
+  "ui.raw.final_circle.5a9acbf9": {
+    "en": "FINAL CIRCLE",
+    "t": "최종 서클"
+  },
+  "ui.raw.final_kill.64fddd69": {
+    "en": "FINAL KILL",
+    "t": "파이널 킬"
+  },
+  "ui.raw.finding_match.cb7a93af": {
+    "en": "Finding match…",
+    "t": "일치하는 항목을 찾는 중…"
+  },
+  "ui.raw.finding_match.ec4aa33": {
+    "en": "FINDING MATCH",
+    "t": "매치 찾는 중"
+  },
+  "ui.raw.finding_ninja.daa616b0": {
+    "en": "Finding ninja…",
+    "t": "닌자 찾는 중…"
+  },
+  "ui.raw.fire_rate.d83c0f41": {
+    "en": "FIRE RATE",
+    "t": "발사 속도"
+  },
+  "ui.raw.first_blood.35572704": {
+    "en": "FIRST BLOOD!",
+    "t": "퍼스트 블러드!"
+  },
+  "ui.raw.first_charter_free_later_charters_cost_2500_ryo.69dfc387": {
+    "en": "First charter — Free  ·  later charters cost 2,500 Ryo",
+    "t": "첫 번째 전세 — 무료 · 이후 전세 요금 2,500 료"
+  },
+  "ui.raw.first_session.abef535d": {
+    "en": "FIRST SESSION",
+    "t": "첫 번째 세션"
+  },
+  "ui.raw.first_team_to_target.d906cfc": {
+    "en": "FIRST TEAM TO TARGET",
+    "t": "첫 번째 목표 팀"
+  },
+  "ui.raw.first_win_of_the_day.5b17858d": {
+    "en": "FIRST WIN OF THE DAY",
+    "t": "오늘의 첫 승리"
+  },
+  "ui.raw.flag.fbdc4197": {
+    "en": "FLAG",
+    "t": "깃발"
+  },
+  "ui.raw.flag_captures.43c4cc26": {
+    "en": "FLAG CAPTURES",
+    "t": "깃발 점령"
+  },
+  "ui.raw.flag_returns.b08d5254": {
+    "en": "FLAG RETURNS",
+    "t": "깃발 반환"
+  },
+  "ui.raw.flag_returns.eb1f3594": {
+    "en": "Flag returns",
+    "t": "깃발 반환"
+  },
+  "ui.raw.flick_the_left_stick_twice.208e5d10": {
+    "en": "Flick the left stick twice",
+    "t": "왼쪽 스틱을 두 번 튕기세요."
+  },
+  "ui.raw.focus.be667db3": {
+    "en": "FOCUS",
+    "t": "포커스"
+  },
+  "ui.raw.follow.a7f86f30": {
+    "en": "FOLLOW",
+    "t": "구독"
+  },
+  "ui.raw.follow_the_active_1_seals_in_the_recipe_hud.3c56a10d": {
+    "en": "Follow the ACTIVE 1 seals in the recipe HUD",
+    "t": "레시피 HUD의 활성 1 씰을 따르십시오"
+  },
+  "ui.raw.forging_your_clan.2e063a8": {
+    "en": "Forging your clan…",
+    "t": "일족을 구성하는 중..."
+  },
+  "ui.raw.forgot_password.e2619568": {
+    "en": "Forgot password?",
+    "t": "비밀번호를 잊으셨나요?"
+  },
+  "ui.raw.found_a_clan.df6ccab8": {
+    "en": "Found a Clan",
+    "t": "가족을 찾았습니다"
+  },
+  "ui.raw.found_clan.d2551725": {
+    "en": "Found Clan",
+    "t": "가족을 찾았습니다"
+  },
+  "ui.raw.founder.3b411d94": {
+    "en": "FOUNDER",
+    "t": "창시자 "
+  },
+  "ui.raw.founder_reward.76f70c4b": {
+    "en": "FOUNDER REWARD",
+    "t": "창업자 보상"
+  },
+  "ui.raw.founder_reward_unlocked.8f1cff08": {
+    "en": "FOUNDER REWARD UNLOCKED",
+    "t": "창립자 보상 잠금 해제됨"
+  },
+  "ui.raw.founding_charter.53008ff6": {
+    "en": "FOUNDING CHARTER",
+    "t": "창립 헌장"
+  },
+  "ui.raw.four_ways_to_play_-_team_deathmatch_-_two_squads.48098cf8": {
+    "en": "Four ways to play:\n- TEAM DEATHMATCH - two squads, most kills wins.\n- FREE-FOR-ALL - every ninja for themselves.\n- CAPTURE THE FLAG - steal the enemy flag, defend yours.\n- BATTLE ROYALE - Sky Dragon drop, loot, contracts, buy shrines, last squad standing.\n\nBuild your kit - weapon, jutsu & blessing - in CREATE-A-CLASS. Battle Royale calls it in through Loadout Drops.",
+    "t": "네 가지 플레이 방식:\n- TEAM DEATHMATCH - 두 분대가 맞붙어 킬이 많은 쪽이 승리.\n- FREE-FOR-ALL - 모든 닌자가 각자 생존.\n- CAPTURE THE FLAG - 적의 깃발을 훔치고 아군 깃발을 지키세요.\n- BATTLE ROYALE - 스카이 드래곤 강하, 전리품, 계약, 구매 사당, 마지막 분대가 승리.\n\nCREATE-A-CLASS에서 무기·술법·축복으로 키트를 구성하세요. 배틀 로얄에서는 로드아웃 보급으로 호출합니다."
+  },
+  "ui.raw.four_ways_to_play_-_team_deathmatch_-_two_squads.9c2ea0bf": {
+    "en": "Four ways to play:\n- TEAM DEATHMATCH - two squads, most kills wins.\n- FREE-FOR-ALL - every ninja for themselves.\n- CAPTURE THE FLAG - steal the enemy flag, defend yours.\n- BATTLE ROYALE - drop in, shrinking storm, last ninja standing.\n\nBuild your kit - weapon, jutsu & blessing - in CREATE-A-CLASS (the LOADOUT menu).",
+    "t": "네 가지 플레이 방법:\n- TEAM DEATHMATCH - 2개 분대, 가장 많은 사살이 승리합니다.\n- FREE-FOR-ALL - 모든 닌자는 스스로를 위한 것입니다.\n- CAPTURE THE FLAG - 적의 깃발을 훔치고 당신의 깃발을 방어하세요.\n- BATTLE ROYALE - 강하해서 줄어드는 폭풍 속에서 끝까지 살아남으세요.\nCREATE-A-CLASS(LOADOUT 메뉴)에서 무기, 술, 축복 등의 키트를 만드세요."
+  },
+  "ui.raw.frame_rate.3de7f40": {
+    "en": "FRAME RATE",
+    "t": "프레임 레이트"
+  },
+  "ui.raw.frame_rate_cap.5e855e28": {
+    "en": "Frame Rate Cap",
+    "t": "프레임 속도 제한"
+  },
+  "ui.raw.free-cam.3ee2e2c1": {
+    "en": "FREE-CAM",
+    "t": "프리캠"
+  },
+  "ui.raw.free-for-all.30dbb6f": {
+    "en": "FREE-FOR-ALL",
+    "t": "개인전"
+  },
+  "ui.raw.free.97a522db": {
+    "en": "FREE",
+    "t": "무료"
+  },
+  "ui.raw.free_for_all.2c9cf277": {
+    "en": "Free For All",
+    "t": "개인전"
+  },
+  "ui.raw.free_for_all.4d028d17": {
+    "en": "FREE FOR ALL",
+    "t": "개인전"
+  },
+  "ui.raw.free_rotation.d2c4f683": {
+    "en": "FREE ROTATION",
+    "t": "무료 회전"
+  },
+  "ui.raw.free_this_week.354475c8": {
+    "en": "✓  FREE THIS WEEK",
+    "t": "이번 주 ✓  무료"
+  },
+  "ui.raw.free_this_week.992aeac7": {
+    "en": "FREE THIS WEEK",
+    "t": "이번 주 무료"
+  },
+  "ui.raw.free_track.c7e0c838": {
+    "en": "FREE TRACK",
+    "t": "무료 트랙"
+  },
+  "ui.raw.friend_removed.e7682519": {
+    "en": "Friend removed.",
+    "t": "친구가 삭제되었습니다."
+  },
+  "ui.raw.friend_request_canceled.44699257": {
+    "en": "Friend request canceled.",
+    "t": "친구 요청이 취소되었습니다."
+  },
+  "ui.raw.friend_request_sent.4c4c1a18": {
+    "en": "Friend request sent.",
+    "t": "친구 요청이 전송되었습니다."
+  },
+  "ui.raw.friend_request_sent_to_0.747eec15": {
+    "en": "Friend request sent to {0}.",
+    "t": "{0}님에게 친구 요청을 보냈습니다."
+  },
+  "ui.raw.friend_request_sent_to_name.7fe3c55d": {
+    "en": "Friend request sent to {name} ✓",
+    "t": "{name}에게 친구 요청 전송 ✓"
+  },
+  "ui.raw.friend_requests.3c04b941": {
+    "en": "Friend Requests",
+    "t": "친구 요청"
+  },
+  "ui.raw.friend_requests_not_available_yet.ccab87f9": {
+    "en": "Friend requests not available yet.",
+    "t": "친구 요청은 아직 사용할 수 없습니다."
+  },
+  "ui.raw.friends.63cc7b7a": {
+    "en": "Friends",
+    "t": "친구"
+  },
+  "ui.raw.friends_unavailable_check_your_connection.e08a9edd": {
+    "en": "Friends unavailable — check your connection.",
+    "t": "친구를 사용할 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.full.fccb837c": {
+    "en": "FULL",
+    "t": "가득 참"
+  },
+  "ui.raw.full_breakdown_next.94f892e0": {
+    "en": "FULL BREAKDOWN NEXT",
+    "t": "다음 전체 내역"
+  },
+  "ui.raw.full_breakdown_next.c7c6c701": {
+    "en": "· FULL BREAKDOWN NEXT",
+    "t": "· 전체 분석 다음"
+  },
+  "ui.raw.full_profiles_are_coming_soon.c9b21ed4": {
+    "en": "Full profiles are coming soon.",
+    "t": "전체 프로필이 곧 공개됩니다."
+  },
+  "ui.raw.fullscreen.3d2aca78": {
+    "en": "Fullscreen",
+    "t": "전체 화면"
+  },
+  "ui.raw.g_d-pad_down.3a40a4c1": {
+    "en": "G / D-pad Down",
+    "t": "G / D 패드 아래로"
+  },
+  "ui.raw.game_mode.73b20af2": {
+    "en": "GAME MODE",
+    "t": "게임 모드"
+  },
+  "ui.raw.game_modes.c246bb73": {
+    "en": "GAME MODES",
+    "t": "게임 모드"
+  },
+  "ui.raw.gameplay.a7446715": {
+    "en": "Gameplay",
+    "t": "게임플레이"
+  },
+  "ui.raw.garden.19bded74": {
+    "en": "GARDEN",
+    "t": "정원"
+  },
+  "ui.raw.get_close_and_land_a_sword_hit.400a0682": {
+    "en": "Get close and land a sword hit.",
+    "t": "가까이 다가가 검격을 명중시키세요."
+  },
+  "ui.raw.get_close_and_swing_your_melee_weapon.715c2d6d": {
+    "en": "Get close and swing your melee weapon.",
+    "t": "가까이 다가가서 근접 무기를 휘두르세요."
+  },
+  "ui.raw.get_now.b55ac407": {
+    "en": "GET NOW",
+    "t": "지금 받기"
+  },
+  "ui.raw.get_ready.efb8bd24": {
+    "en": "GET READY",
+    "t": "준비하기"
+  },
+  "ui.raw.get_shards.e5733c18": {
+    "en": "Get Shards",
+    "t": "칩 받기"
+  },
+  "ui.raw.get_some_air.7568c719": {
+    "en": "Get some air.",
+    "t": "바람 좀 쐬세요."
+  },
+  "ui.raw.get_to_safety.2f5ff75a": {
+    "en": "GET TO SAFETY",
+    "t": "안전지대로 이동"
+  },
+  "ui.raw.get_to_safety.f1296a1": {
+    "en": "GET TO SAFETY!",
+    "t": "안전지대로 이동!"
+  },
+  "ui.raw.glass-cannon_striker_highest_burst_thin_on_defen.8aab1c0f": {
+    "en": "Glass-cannon striker. Highest burst, thin on defense.",
+    "t": "유리대포 공격수. 버스트가 가장 높고 방어력이 약합니다."
+  },
+  "ui.raw.glide.19a25f52": {
+    "en": "GLIDE",
+    "t": "활공"
+  },
+  "ui.raw.glider.5a9b8d00": {
+    "en": "GLIDER",
+    "t": "글라이더"
+  },
+  "ui.raw.global.1dff06ae": {
+    "en": "global",
+    "t": "글로벌"
+  },
+  "ui.raw.global.833a0aae": {
+    "en": "GLOBAL",
+    "t": "글로벌"
+  },
+  "ui.raw.global_chat.40deae14": {
+    "en": "Global Chat",
+    "t": "전체 채팅"
+  },
+  "ui.raw.global_chat.7d632854": {
+    "en": "GLOBAL CHAT",
+    "t": "전체 채팅"
+  },
+  "ui.raw.global_leaderboard.f0dadd1d": {
+    "en": "GLOBAL LEADERBOARD",
+    "t": "글로벌 리더보드"
+  },
+  "ui.raw.global_lobby_chat_ready.fbbd88cb": {
+    "en": "Global lobby chat ready.",
+    "t": "전체 로비 채팅 준비 완료."
+  },
+  "ui.raw.goal.53c19d76": {
+    "en": "GOAL",
+    "t": "목표"
+  },
+  "ui.raw.goal.969bb496": {
+    "en": "Goal",
+    "t": "목표"
+  },
+  "ui.raw.goals.fc1dc47f": {
+    "en": "Goals",
+    "t": "목표"
+  },
+  "ui.raw.google_sign-in_is_not_configured_in_this_build.80305cd7": {
+    "en": "Google sign-in is not configured in this build.",
+    "t": "이 빌드에서는 Google 로그인이 구성되지 않았습니다."
+  },
+  "ui.raw.got_it.46aa776a": {
+    "en": "GOT IT",
+    "t": "확인"
+  },
+  "ui.raw.got_it.4c891c6a": {
+    "en": "Got it",
+    "t": "확인"
+  },
+  "ui.raw.granted.260b5314": {
+    "en": "GRANTED",
+    "t": "지급됨"
+  },
+  "ui.raw.granted.454f454": {
+    "en": "Granted",
+    "t": "허락된"
+  },
+  "ui.raw.guard.d39d320e": {
+    "en": "GUARD",
+    "t": "가드"
+  },
+  "ui.raw.guest_account_use_login_to_save_from_the_main_me.aad358e": {
+    "en": "Guest account. Use Login to Save from the main menu to open the login overlay.",
+    "t": "게스트 계정. 메인 메뉴에서 저장하려면 로그인을 사용하여 로그인 오버레이를 엽니다."
+  },
+  "ui.raw.hair.d209d9f9": {
+    "en": "HAIR",
+    "t": "머리카락"
+  },
+  "ui.raw.hand_signs.72fdc186": {
+    "en": "Hand signs",
+    "t": "손 표지판"
+  },
+  "ui.raw.headshot.3f9d4026": {
+    "en": "HEADSHOT!",
+    "t": "헤드샷!"
+  },
+  "ui.raw.headshots.ad9ded50": {
+    "en": "HEADSHOTS",
+    "t": "얼굴 사진"
+  },
+  "ui.raw.headshots.edd774d0": {
+    "en": "Headshots",
+    "t": "헤드샷"
+  },
+  "ui.raw.headshots_-_0.a9328c0f": {
+    "en": "Headshots - 0",
+    "t": "헤드샷 - 0"
+  },
+  "ui.raw.heal.385a8c5b": {
+    "en": "HEAL",
+    "t": "힐"
+  },
+  "ui.raw.hide_offensive_language.c8bb88ec": {
+    "en": "Hide Offensive Language",
+    "t": "불쾌한 언어 숨기기"
+  },
+  "ui.raw.high_tempo.a68c938a": {
+    "en": "HIGH TEMPO",
+    "t": "높은 템포"
+  },
+  "ui.raw.hits.480acddb": {
+    "en": "HITS",
+    "t": "히트"
+  },
+  "ui.raw.hold.ebb64f78": {
+    "en": "HOLD",
+    "t": "길게 누르기"
+  },
+  "ui.raw.hold_0.475fa572": {
+    "en": "Hold {0}",
+    "t": "{0} 길게 누르기"
+  },
+  "ui.raw.hold_0_near_a_wall_-_1_to_dash.1bd8d826": {
+    "en": "Hold {0} near a wall - {1} to dash",
+    "t": "{0}을 벽 근처에서 길게 누르세요 - {1}로 대시하세요."
+  },
+  "ui.raw.hold_0_then_release.51c1ad00": {
+    "en": "Hold {0}, then release",
+    "t": "{0}을 누른 다음 놓습니다."
+  },
+  "ui.raw.hold_attack_-_charge_ability.6a360093": {
+    "en": "HOLD ATTACK - charge ability",
+    "t": "HOLD ATTACK - 충전 능력"
+  },
+  "ui.raw.hold_attack_-_melee_special.98f58618": {
+    "en": "HOLD ATTACK - melee special",
+    "t": "공격 보류 - 근접 특수"
+  },
+  "ui.raw.hold_block.977008f9": {
+    "en": "Hold BLOCK",
+    "t": "블록을 길게 누르세요."
+  },
+  "ui.raw.hold_block_or_tap_fire.9cb75379": {
+    "en": "Hold BLOCK or tap FIRE",
+    "t": "블록을 길게 누르거나 FIRE을 탭하세요."
+  },
+  "ui.raw.hold_fire_then_release.18ae9286": {
+    "en": "Hold FIRE, then release",
+    "t": "FIRE을 길게 누른 후 놓으세요."
+  },
+  "ui.raw.hold_fire_to_charge.9b50657": {
+    "en": "Hold FIRE to charge",
+    "t": "FIRE을 길게 눌러 차지하세요."
+  },
+  "ui.raw.hold_lt_or_throw_with_rt.5ae4b747": {
+    "en": "Hold LT or throw with RT",
+    "t": "LT를 길게 누르거나 RT로 던지세요."
+  },
+  "ui.raw.hold_rmb_or_throw_with_lmb.de64577d": {
+    "en": "Hold RMB or throw with LMB",
+    "t": "RMB를 길게 누르거나 LMB로 던지세요."
+  },
+  "ui.raw.hold_tab_view.784b8a83": {
+    "en": "Hold Tab / View",
+    "t": "탭 유지/보기"
+  },
+  "ui.raw.hold_to_charge_a_powered_throw_then_release.15c9225c": {
+    "en": "Hold to charge a powered throw, then release.",
+    "t": "파워 스로우를 충전하려면 누르고 있다가 놓습니다."
+  },
+  "ui.raw.home.10b8c84e": {
+    "en": "HOME",
+    "t": "홈"
+  },
+  "ui.raw.hover_a_node_to_see_its_full_bonus_prerequisites.bdf54b77": {
+    "en": "Hover a node to see its full bonus, prerequisites and unlock state.",
+    "t": "노드 위에 마우스를 올리면 전체 보너스, 선행 조건 및 해금 상태를 확인합니다."
+  },
+  "ui.raw.how_to_play.4b6096d8": {
+    "en": "HOW TO PLAY",
+    "t": "플레이 방법"
+  },
+  "ui.raw.hud_display.5c9de85a": {
+    "en": "HUD & DISPLAY",
+    "t": "HUD & 표시"
+  },
+  "ui.raw.humans_0_1_2_bots_fill_to_3.fdcd2aaa": {
+    "en": "Humans  {0} / {1}  ·  {2}  ·  Bots fill to {3}",
+    "t": "플레이어  {0} / {1}  ·  {2}  ·  봇으로 {3}까지"
+  },
+  "ui.raw.humans_0_1_2_waiting_for_3.cff71f78": {
+    "en": "Humans  {0} / {1}  ·  {2}  ·  Waiting for {3}",
+    "t": "플레이어  {0} / {1}  ·  {2}  ·  {3} 대기 중"
+  },
+  "ui.raw.humans_0_1_2_waiting_for_squads.cf42bb30": {
+    "en": "Humans  {0} / {1}  ·  {2}  ·  Waiting for squads",
+    "t": "플레이어  {0} / {1}  ·  {2}  ·  분대 대기 중"
+  },
+  "ui.raw.humans_0_1_bots_fill_to_2.746c520c": {
+    "en": "Humans  {0}  ·  {1}  ·  Bots fill to {2}",
+    "t": "플레이어  {0}  ·  {1}  ·  봇으로 {2}까지"
+  },
+  "ui.raw.humans_0_1_waiting_for_2.6e0d18fc": {
+    "en": "Humans  {0}  ·  {1}  ·  Waiting for {2}",
+    "t": "인간 {0} · {1} · {2} 을 (를) 기다리는 중"
+  },
+  "ui.raw.humans_0_1_waiting_for_squads.44b7b443": {
+    "en": "Humans  {0}  ·  {1}  ·  Waiting for squads",
+    "t": "플레이어  {0}  ·  {1}  ·  분대 대기 중"
+  },
+  "ui.raw.identity.19f3b29b": {
+    "en": "IDENTITY",
+    "t": "신원 정보"
+  },
+  "ui.raw.if_this_account_has_a_pending_deletion_request_t.e8ee8497": {
+    "en": "If this account has a pending deletion request, this asks the server to cancel it before fulfillment.",
+    "t": "이 계정에 보류 중인 삭제 요청이 있는 경우, 처리 전에 서버에 취소를 요청합니다."
+  },
+  "ui.raw.ignore.1bea8403": {
+    "en": "IGNORE",
+    "t": "무시"
+  },
+  "ui.raw.in_match.db0d26eb": {
+    "en": "In match",
+    "t": "경기 중"
+  },
+  "ui.raw.in_play.206cce4": {
+    "en": "IN PLAY",
+    "t": "플레이 중"
+  },
+  "ui.raw.in_progress.b84b8685": {
+    "en": "IN PROGRESS",
+    "t": "진행 중"
+  },
+  "ui.raw.incoming.a3badec9": {
+    "en": "Incoming",
+    "t": "받은 요청"
+  },
+  "ui.raw.incoming_0.638affb3": {
+    "en": "Incoming — {0}",
+    "t": "수신 중 — {0}"
+  },
+  "ui.raw.incoming_0.e03c2ca5": {
+    "en": "Incoming — 0",
+    "t": "수신 중 — 0"
+  },
+  "ui.raw.inf.e6c3ab88": {
+    "en": "INF",
+    "t": "아래측, 아랫면의"
+  },
+  "ui.raw.inv.d6c39258": {
+    "en": "INV",
+    "t": "INV"
+  },
+  "ui.raw.invert_y-axis.5225208": {
+    "en": "Invert Y-Axis",
+    "t": "Y축 반전"
+  },
+  "ui.raw.invite.59997b30": {
+    "en": "Invite",
+    "t": "초대"
+  },
+  "ui.raw.invite.b64700d0": {
+    "en": "INVITE",
+    "t": "초대"
+  },
+  "ui.raw.invite_link_copied.b511318e": {
+    "en": "Invite link copied.",
+    "t": "초대 링크가 복사되었습니다."
+  },
+  "ui.raw.invite_link_copied_send_it_to_a_friend.51890da1": {
+    "en": "Invite link copied — send it to a friend.",
+    "t": "초대 링크를 복사했습니다 — 친구에게 보내세요."
+  },
+  "ui.raw.invite_player.52ee8728": {
+    "en": "+ INVITE PLAYER",
+    "t": "+ INVITE 플레이어"
+  },
+  "ui.raw.invite_player.56e5c225": {
+    "en": "INVITE PLAYER",
+    "t": "플레이어 초대"
+  },
+  "ui.raw.invite_to.509556d9": {
+    "en": "Invite to",
+    "t": "초대"
+  },
+  "ui.raw.invite_to_party.7ca955dd": {
+    "en": "Invite to party",
+    "t": "파티에 초대"
+  },
+  "ui.raw.invite_to_party.f03a993d": {
+    "en": "Invite to Party",
+    "t": "파티에 초대"
+  },
+  "ui.raw.inviting.6dd6234b": {
+    "en": "Inviting",
+    "t": "초대중"
+  },
+  "ui.raw.island.5beee76c": {
+    "en": "ISLAND",
+    "t": "섬"
+  },
+  "ui.raw.item_store.145452b3": {
+    "en": "ITEM STORE",
+    "t": "아이템 상점"
+  },
+  "ui.raw.join.74b902f9": {
+    "en": "JOIN",
+    "t": "참가"
+  },
+  "ui.raw.join_a_clan_freely_founding_one_opens_at_level_5.a23e7a05": {
+    "en": "Join a clan freely. Founding one opens at Level 5: first charter free, later charters cost 2500 Ryo.",
+    "t": "자유롭게 클랜에 가입하세요. 창립은 5층에서 열립니다: 첫 번째 전세 무료, 이후 전세는 2500 료입니다."
+  },
+  "ui.raw.join_by_code.49a8211f": {
+    "en": "JOIN BY CODE",
+    "t": "코드로 참가"
+  },
+  "ui.raw.join_clan.2b84e37b": {
+    "en": "JOIN CLAN",
+    "t": "클랜 가입"
+  },
+  "ui.raw.join_or_create_a_clan_to_start_weekly_duties.31d3ff75": {
+    "en": "Join or create a clan to start weekly duties.",
+    "t": "클랜에 가입하거나 클랜을 만들어 주간 임무를 시작하세요."
+  },
+  "ui.raw.join_or_select_a_clan_to_open_clan_chat.1675da2c": {
+    "en": "Join or select a clan to open clan chat.",
+    "t": "클랜 채팅을 열려면 클랜에 가입하거나 선택하세요."
+  },
+  "ui.raw.join_party.58ee9c1d": {
+    "en": "Join party",
+    "t": "파티에 참가"
+  },
+  "ui.raw.join_this_clan_to_open_clan_chat.42a010e2": {
+    "en": "Join this clan to open clan chat.",
+    "t": "이 클랜에 가입하여 클랜 채팅을 여세요."
+  },
+  "ui.raw.joined_clan.f59ede36": {
+    "en": "Joined clan.",
+    "t": "클랜에 가입했습니다."
+  },
+  "ui.raw.joined_party.59e32a4e": {
+    "en": "Joined party.",
+    "t": "파티에 합류했습니다."
+  },
+  "ui.raw.joining_0.e0f161fd": {
+    "en": "Joining {0}...",
+    "t": "{0} 참가 중..."
+  },
+  "ui.raw.joining_a_clan_is_free_found_your_own_at_level_5.a341e6ac": {
+    "en": "Joining a clan is free. Found your own at Level 5 — first charter free, later charters cost 2,500 Ryo.",
+    "t": "클랜에 가입하는 것은 무료입니다. 레벨 5에서 자신의 것을 찾았습니다 — 첫 번째 전세 무료, 이후 전세는 2,500 료입니다."
+  },
+  "ui.raw.joining_clan.9dfc071": {
+    "en": "Joining clan...",
+    "t": "클랜 가입 중..."
+  },
+  "ui.raw.jump.505b398d": {
+    "en": "JUMP",
+    "t": "점프"
+  },
+  "ui.raw.jump.e1ef32d": {
+    "en": "Jump",
+    "t": "점프"
+  },
+  "ui.raw.jump_into_a_real_match_whenever_youre_ready.8a626349": {
+    "en": "Jump into a real match whenever you're ready.",
+    "t": "준비가 되면 실전 매치에 뛰어드세요."
+  },
+  "ui.raw.jump_then_double-tap_a_movement_key.d78bc4a6": {
+    "en": "Jump, then double-tap a movement key",
+    "t": "점프한 뒤 이동 키를 두 번 연속 누르세요."
+  },
+  "ui.raw.jump_then_flick_the_left_stick_twice.cd962fe7": {
+    "en": "Jump, then flick the left stick twice",
+    "t": "점프한 뒤 왼쪽 스틱을 두 번 튕기세요."
+  },
+  "ui.raw.jump_then_tap_quick_dash.da1c7150": {
+    "en": "Jump, then tap QUICK DASH",
+    "t": "점프한 뒤 QUICK DASH를 탭하세요."
+  },
+  "ui.raw.jutsu_cast.1ee3e0cf": {
+    "en": "JUTSU CAST",
+    "t": "JUTSU 출연자"
+  },
+  "ui.raw.jutsu_loadouts_vary_some_shield_dash_heal_burst_.89335b1d": {
+    "en": "Jutsu loadouts vary: some shield, dash, heal, burst, create clones, or summon allies. Use CREATE-A-CLASS to pick the style you want.",
+    "t": "술법 구성은 다양합니다. 방패, 돌진, 치유, 폭발, 분신 생성, 동료 소환 등. CREATE-A-CLASS에서 원하는 스타일을 선택하세요."
+  },
+  "ui.raw.jutsu_types.487c7981": {
+    "en": "JUTSU TYPES",
+    "t": "술법 종류"
+  },
+  "ui.raw.jutsus.7d285269": {
+    "en": "JUTSUS",
+    "t": "술법"
+  },
+  "ui.raw.k_d_ratio.c3a48104": {
+    "en": "K / D RATIO",
+    "t": "K / D 비율"
+  },
+  "ui.raw.katana.ddd95bc7": {
+    "en": "Katana",
+    "t": "카타나"
+  },
+  "ui.raw.katon.1ab1f31a": {
+    "en": "KATON",
+    "t": "화둔"
+  },
+  "ui.raw.kawarimi.b6ea7f52": {
+    "en": "Kawarimi",
+    "t": "카와리미"
+  },
+  "ui.raw.kd.563ba21": {
+    "en": "K/D",
+    "t": "K/D"
+  },
+  "ui.raw.keep_attacking_until_it_falls.fc073b43": {
+    "en": "Keep attacking until it falls",
+    "t": "쓰러질 때까지 계속 공격하라"
+  },
+  "ui.raw.keep_practising.83bb75c2": {
+    "en": "KEEP PRACTISING",
+    "t": "계속 연습하세요"
+  },
+  "ui.raw.keep_searching.1a2382d4": {
+    "en": "KEEP SEARCHING",
+    "t": "계속 검색"
+  },
+  "ui.raw.key_bindings.4cf356a": {
+    "en": "KEY BINDINGS",
+    "t": "키 설정"
+  },
+  "ui.raw.kill_streak.57d2bd4c": {
+    "en": "KILL STREAK!",
+    "t": "연속 처치!"
+  },
+  "ui.raw.killed_by.7793a8fd": {
+    "en": "KILLED BY",
+    "t": "처치한 상대"
+  },
+  "ui.raw.kills.f0f6c5fe": {
+    "en": "KILLS",
+    "t": "킬"
+  },
+  "ui.raw.kills.f30591fe": {
+    "en": "Kills",
+    "t": "킬"
+  },
+  "ui.raw.kunai.702059b3": {
+    "en": "Kunai",
+    "t": "쿠나이"
+  },
+  "ui.raw.kunoichi.9715c5d1": {
+    "en": "♀ KUNOICHI",
+    "t": "♀ 쿠노이치"
+  },
+  "ui.raw.l.c90bfeab": {
+    "en": "L",
+    "t": "엘"
+  },
+  "ui.raw.label_belongs_to_another_ninja_account_switching.5ecbe8b8": {
+    "en": "{label} belongs to another Ninja account. Switching signs out of this profile and opens that account. Current guest progress is not moved by a switch.",
+    "t": "{label} 이 (가) 다른 Ninja 계정에 속해 있습니다. 이 프로필에서 로그아웃하고 해당 계정을 엽니다. 현재 게스트의 진행 상황은 스위치에 의해 이동되지 않습니다."
+  },
+  "ui.raw.label_is_already_attached_to_another_ninja_accou.f1473517": {
+    "en": "{label} is already attached to another Ninja account. Merge only if you own both accounts. BrainCloud chooses the surviving profile, then this client adopts it.",
+    "t": "{label} 이 (가) 이미 다른 Ninja 계정에 연결되어 있습니다. 두 계정을 모두 소유한 경우에만 통합하세요. BrainCloud는 살아남은 프로필을 선택한 다음 이 클라이언트가 이를 채택합니다."
+  },
+  "ui.raw.land_0_headshots_across_all_modes.d88e425": {
+    "en": "Land {0} headshots across all modes.",
+    "t": "모든 모드에서 헤드샷 {0}회를 기록하세요."
+  },
+  "ui.raw.land_15_shuriken_headshots.312a08ca": {
+    "en": "Land 15 shuriken headshots",
+    "t": "수리검 헤드샷 15회 달성"
+  },
+  "ui.raw.land_1_headshot_across_all_modes.db2ffb": {
+    "en": "Land 1 headshot across all modes.",
+    "t": "모든 모드에서 1 헤드샷을 랜딩합니다."
+  },
+  "ui.raw.land_and_loot.252383b9": {
+    "en": "LAND AND LOOT",
+    "t": "땅과 전리품"
+  },
+  "ui.raw.language.9a73db9b": {
+    "en": "Language",
+    "t": "언어"
+  },
+  "ui.raw.last_squad_standing.5514e7ad": {
+    "en": "LAST SQUAD STANDING",
+    "t": "마지막 분대 순위"
+  },
+  "ui.raw.later.faa45b09": {
+    "en": "LATER",
+    "t": "나중에"
+  },
+  "ui.raw.launch_enemies_upward_chase_them_and_keep_attack.16a3febd": {
+    "en": "Launch enemies upward, chase them, and keep attacking before they land.",
+    "t": "적을 공중으로 띄우고 쫓아가 착지하기 전에 계속 공격하세요."
+  },
+  "ui.raw.launch_jump_then_attack.3884a54b": {
+    "en": "Launch, jump, then attack",
+    "t": "띄우고 점프한 뒤 공격하세요."
+  },
+  "ui.raw.launch_jump_then_lmb.270b9f26": {
+    "en": "Launch, jump, then LMB",
+    "t": "띄우고 점프한 뒤 LMB를 누르세요."
+  },
+  "ui.raw.launch_jump_then_rt.a02c5405": {
+    "en": "Launch, jump, then RT",
+    "t": "띄우고 점프한 뒤 RT를 누르세요."
+  },
+  "ui.raw.lead_blue_team_has_the_lead.codex22": {
+    "en": "BLUE TEAM HAS THE LEAD",
+    "t": "파란 팀이 앞서감"
+  },
+  "ui.raw.lead_enemy_has_the_lead.codex25": {
+    "en": "ENEMY HAS THE LEAD",
+    "t": "적이 앞서감"
+  },
+  "ui.raw.lead_enemy_team_has_the_lead.codex21": {
+    "en": "ENEMY TEAM HAS THE LEAD",
+    "t": "적 팀이 앞서감"
+  },
+  "ui.raw.lead_red_team_has_the_lead.codex23": {
+    "en": "RED TEAM HAS THE LEAD",
+    "t": "빨간 팀이 앞서감"
+  },
+  "ui.raw.lead_tied_up.codex19": {
+    "en": "TIED UP",
+    "t": "동점"
+  },
+  "ui.raw.lead_you_have_the_lead.codex24": {
+    "en": "YOU HAVE THE LEAD",
+    "t": "당신이 앞서감"
+  },
+  "ui.raw.leader.65987924": {
+    "en": "LEADER",
+    "t": "리더"
+  },
+  "ui.raw.leaderboard.5df1ec0c": {
+    "en": "LEADERBOARD",
+    "t": "순위표"
+  },
+  "ui.raw.leaderboard_unavailable_check_your_connection.c5da2a33": {
+    "en": "Leaderboard unavailable — check your connection.",
+    "t": "리더보드를 사용할 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.leaderboards.42d7198d": {
+    "en": "LEADERBOARDS",
+    "t": "순위표"
+  },
+  "ui.raw.leaders.66073655": {
+    "en": "LEADERS",
+    "t": "리더"
+  },
+  "ui.raw.learn_the_controls_jutsu_and_game_modes_in_a_qui.7fbfdec1": {
+    "en": "Learn the controls, jutsu and game modes in a quick training run - and earn a starter reward. Takes about a minute.",
+    "t": "빠른 훈련을 통해 컨트롤, jutsu 및 게임 모드를 배우고 스타터 보상을 받으세요. 약 1분 정도 소요됩니다."
+  },
+  "ui.raw.leave.354c36e0": {
+    "en": "LEAVE",
+    "t": "나가기"
+  },
+  "ui.raw.leave_0_youll_lose_access_to_its_clan_chat_and_w.834c014e": {
+    "en": "Leave {0}? You'll lose access to its clan chat and weekly goals. You can join another clan afterwards.",
+    "t": "{0}에서 탈퇴할까요? 클랜 채팅과 주간 목표를 이용할 수 없게 됩니다. 이후 다른 클랜에 가입할 수 있습니다."
+  },
+  "ui.raw.leave_clan.2ba06dec": {
+    "en": "LEAVE CLAN",
+    "t": "클랜 떠나기"
+  },
+  "ui.raw.leave_match.9ff36efa": {
+    "en": "LEAVE MATCH?",
+    "t": "매치에서 나갈까요?"
+  },
+  "ui.raw.leave_party.8edaf541": {
+    "en": "LEAVE PARTY?",
+    "t": "파티에서 나갈까요?"
+  },
+  "ui.raw.leave_your_current_party_before_joining_another.48a2c12c": {
+    "en": "Leave your current party before joining another.",
+    "t": "다른 파티에 합류하기 전에 현재 파티에서 나가세요."
+  },
+  "ui.raw.leaving_clan.fe5e413d": {
+    "en": "Leaving clan...",
+    "t": "클랜 떠나는 중..."
+  },
+  "ui.raw.leaving_the_clan.409076fe": {
+    "en": "Leaving the clan…",
+    "t": "클랜 탈퇴…"
+  },
+  "ui.raw.left-hand_layout.d3fd2b64": {
+    "en": "Left-Hand Layout",
+    "t": "왼손잡이용 레이아웃"
+  },
+  "ui.raw.left_clan.8f859ad6": {
+    "en": "Left clan.",
+    "t": "클랜을 떠났습니다."
+  },
+  "ui.raw.lethal.ea7fb19b": {
+    "en": "Lethal",
+    "t": "치명적"
+  },
+  "ui.raw.level.7eecc6fd": {
+    "en": "LEVEL",
+    "t": "레벨"
+  },
+  "ui.raw.level_0.836f183": {
+    "en": "LEVEL {0}",
+    "t": "레벨 {0}"
+  },
+  "ui.raw.level_0.db362c03": {
+    "en": "Level {0}",
+    "t": "레벨 {0}"
+  },
+  "ui.raw.level_0_1.eae11c2d": {
+    "en": "LEVEL {0} / {1}",
+    "t": "레벨 {0} / {1}"
+  },
+  "ui.raw.level_0_50.1f53f40d": {
+    "en": "LEVEL 0 / 50",
+    "t": "레벨 0 / 50"
+  },
+  "ui.raw.level_0_reward_claimed.df7fa7fa": {
+    "en": "Level {0} reward claimed!",
+    "t": "레벨 {0} 보상 획득!"
+  },
+  "ui.raw.level_0_reward_claimed_1_ryo_2_total.f1c74ffc": {
+    "en": "Level {0} reward claimed — +{1} RYO  ({2} total)",
+    "t": "레벨 {0} 보상 수령 — +{1} RYO  (총 {2})"
+  },
+  "ui.raw.level_0_reward_claimed_1_shards_2_total.cf4ddcc3": {
+    "en": "Level {0} reward claimed — +{1} SHARDS  ({2} total)",
+    "t": "레벨 {0} 보상 수령 — +{1} 조각  (총 {2})"
+  },
+  "ui.raw.level_0_reward_claimed_cosmetic_unlocked.e2aee086": {
+    "en": "Level {0} reward claimed — cosmetic unlocked!",
+    "t": "레벨 {0} 보상 획득 — 화장품 잠금 해제됨!"
+  },
+  "ui.raw.level_0_rewards.9890d8cf": {
+    "en": "LEVEL {0} REWARDS",
+    "t": "레벨 {0} 보상"
+  },
+  "ui.raw.level_rewards.ad1d1b89": {
+    "en": "LEVEL REWARDS",
+    "t": "레벨 보상"
+  },
+  "ui.raw.level_up.4075bd92": {
+    "en": "LEVEL UP",
+    "t": "레벨 업"
+  },
+  "ui.raw.lifetime.8628c1ae": {
+    "en": "LIFETIME",
+    "t": "평생 "
+  },
+  "ui.raw.lifetime_eliminations_milestone.f7812884": {
+    "en": "Lifetime eliminations milestone.",
+    "t": "통산 처치 마일스톤."
+  },
+  "ui.raw.lifetime_mastery_earn_ryo_xp_cosmetics.9972ab9c": {
+    "en": "LIFETIME MASTERY · EARN RYO, XP & COSMETICS",
+    "t": "평생 숙달 · Ryo, XP 및 화장품을 획득하세요"
+  },
+  "ui.raw.lifetime_wins_milestone.adc633bb": {
+    "en": "Lifetime wins milestone.",
+    "t": "통산 승리 마일스톤."
+  },
+  "ui.raw.limited-time_offer.ec5a7397": {
+    "en": "LIMITED-TIME OFFER",
+    "t": "한정 할인 행사"
+  },
+  "ui.raw.limited_time_mode.3626ac71": {
+    "en": "LIMITED TIME MODE",
+    "t": "한정 판매"
+  },
+  "ui.raw.limited_time_mode.bb537e31": {
+    "en": "Limited Time Mode",
+    "t": "기간 한정 모드"
+  },
+  "ui.raw.link.b2e69a9": {
+    "en": "LINK",
+    "t": "연결"
+  },
+  "ui.raw.link_a_login_to_protect_this_guest_progress.9ce0ad6": {
+    "en": "Link a login to protect this guest progress.",
+    "t": "게스트 진행 상황을 보호하려면 로그인을 연결하세요."
+  },
+  "ui.raw.link_a_login_to_save_your_progress_before_spendi.2a384b8b": {
+    "en": "Link a login to save your progress before spending Shards.",
+    "t": "칩을 사용하기 전에 진행 상황을 저장하려면 로그인을 연결하세요."
+  },
+  "ui.raw.link_a_login_to_save_your_progress_before_you_ca.8bdd5f16": {
+    "en": "Link a login to save your progress before you can spend Shards.",
+    "t": "칩을 사용하기 전에 로그인을 연결하여 진행 상황을 저장하세요."
+  },
+  "ui.raw.link_an_email.99c32938": {
+    "en": "LINK AN EMAIL",
+    "t": "이메일 연결"
+  },
+  "ui.raw.link_another_email_login.36245633": {
+    "en": "Link another email login",
+    "t": "다른 이메일 로그인 연결"
+  },
+  "ui.raw.link_apple.1644439": {
+    "en": "LINK APPLE",
+    "t": "APPLE 연결"
+  },
+  "ui.raw.link_apple_to_this_progress.8482c5d9": {
+    "en": "Link Apple to this progress",
+    "t": "이 진행 상황에 Apple 연결"
+  },
+  "ui.raw.link_current_portal_account.f314ade1": {
+    "en": "Link current portal account",
+    "t": "현재 포털 계정 연결"
+  },
+  "ui.raw.link_discord.b18f64b9": {
+    "en": "LINK DISCORD",
+    "t": "디스코드 연결"
+  },
+  "ui.raw.link_discord_to_this_progress.1ddfe099": {
+    "en": "Link Discord to this progress",
+    "t": "이 진행 상태에 Discord 연결"
+  },
+  "ui.raw.link_email.4ade2289": {
+    "en": "LINK EMAIL",
+    "t": "이메일 연동"
+  },
+  "ui.raw.link_google.a923bf3c": {
+    "en": "LINK GOOGLE",
+    "t": "GOOGLE 링크"
+  },
+  "ui.raw.link_google_to_this_progress.a77f5fc6": {
+    "en": "Link Google to this progress",
+    "t": "이 진행 상태에 Google 연결"
+  },
+  "ui.raw.link_later_to_save_progress_across_devices.66bee2ea": {
+    "en": "Link later to save progress across devices",
+    "t": "나중에 연결하여 여러 기기에서 진행 상황을 저장하세요."
+  },
+  "ui.raw.link_portal.95519799": {
+    "en": "LINK PORTAL",
+    "t": "포털 연결"
+  },
+  "ui.raw.linked_identities.d4cc58b8": {
+    "en": "Linked identities:",
+    "t": "연결된 신원:"
+  },
+  "ui.raw.linked_identities_checking.f257dcde": {
+    "en": "Linked identities: checking...",
+    "t": "연결된 신원: 확인 중..."
+  },
+  "ui.raw.linked_identities_none.c0873cea": {
+    "en": "Linked identities: none",
+    "t": "연결된 ID: 없음"
+  },
+  "ui.raw.linking.3b084663": {
+    "en": "Linking…",
+    "t": "연동 중…"
+  },
+  "ui.raw.linking_email.ea24d4d3": {
+    "en": "Linking email...",
+    "t": "이메일 연결 중..."
+  },
+  "ui.raw.live.881c63cf": {
+    "en": "Live",
+    "t": "라이브"
+  },
+  "ui.raw.live.ee00ecc0": {
+    "en": "● LIVE",
+    "t": "라이브"
+  },
+  "ui.raw.live_deterministic_casting.e5442b48": {
+    "en": "LIVE DETERMINISTIC CASTING",
+    "t": "실시간 결정론적 캐스팅"
+  },
+  "ui.raw.live_preview.3d650ef": {
+    "en": "LIVE PREVIEW",
+    "t": "실시간 미리보기"
+  },
+  "ui.raw.loading.17b11033": {
+    "en": "Loading...",
+    "t": "로딩 중..."
+  },
+  "ui.raw.loading.2e7e4ae3": {
+    "en": "Loading…",
+    "t": "로딩 중..."
+  },
+  "ui.raw.loading_clan.1b7a7a91": {
+    "en": "Loading clan…",
+    "t": "클랜 로드 중..."
+  },
+  "ui.raw.loading_clan_goals.60fdde75": {
+    "en": "Loading clan goals...",
+    "t": "클랜 목표 로드 중..."
+  },
+  "ui.raw.loading_clans.dc8b98a8": {
+    "en": "Loading clans...",
+    "t": "클랜 로드 중..."
+  },
+  "ui.raw.loading_match.76640d00": {
+    "en": "Loading match…",
+    "t": "매치 로딩 중..."
+  },
+  "ui.raw.loading_profile.6e59579c": {
+    "en": "Loading profile...",
+    "t": "프로필 로딩 중..."
+  },
+  "ui.raw.loading_your_classes.732661c0": {
+    "en": "Loading your classes…",
+    "t": "수업 로드 중…"
+  },
+  "ui.raw.loading_your_classes.87ea6c84": {
+    "en": "Loading your classes...",
+    "t": "수업 로드 중..."
+  },
+  "ui.raw.loadout.35472c83": {
+    "en": "LOADOUT",
+    "t": "로드아웃"
+  },
+  "ui.raw.loadout.e078d003": {
+    "en": "Loadout",
+    "t": "장비 세트"
+  },
+  "ui.raw.loadout_called.48b55784": {
+    "en": "LOADOUT CALLED",
+    "t": "장비 호출됨"
+  },
+  "ui.raw.loadout_name.1556b872": {
+    "en": "LOADOUT NAME",
+    "t": "로드아웃 이름"
+  },
+  "ui.raw.loadout_name_1-16_characters.5eb04094": {
+    "en": "Loadout name (1-16 characters)",
+    "t": "로드아웃 이름 (1-16자)"
+  },
+  "ui.raw.loadout_ready.939674a0": {
+    "en": "LOADOUT READY",
+    "t": "로드아웃 준비 완료"
+  },
+  "ui.raw.loadouts.af0b8b70": {
+    "en": "LOADOUTS",
+    "t": "장비 구성"
+  },
+  "ui.raw.lobby.fd3284f3": {
+    "en": "LOBBY",
+    "t": "로비"
+  },
+  "ui.raw.lobby_chat_ready.17e8681e": {
+    "en": "Lobby chat ready.",
+    "t": "로비 채팅이 준비되었습니다."
+  },
+  "ui.raw.localization.f3096a40": {
+    "en": "LOCALIZATION",
+    "t": "현지화"
+  },
+  "ui.raw.locked.84b43613": {
+    "en": "LOCKED",
+    "t": "잠김"
+  },
+  "ui.raw.locked.ce164093": {
+    "en": "locked",
+    "t": "잠긴"
+  },
+  "ui.raw.locked_level_0.3d1548ee": {
+    "en": "LOCKED · LEVEL {0}",
+    "t": "잠김 · 레벨 {0}"
+  },
+  "ui.raw.locked_needs_prereq.887afe0e": {
+    "en": "LOCKED · NEEDS PREREQ",
+    "t": "잠김 · 선행 조건 필요"
+  },
+  "ui.raw.locker.9ab458b5": {
+    "en": "LOCKER",
+    "t": "보관함"
+  },
+  "ui.raw.login_is_unavailable_right_now.7442bce8": {
+    "en": "Login is unavailable right now.",
+    "t": "지금은 로그인을 사용할 수 없습니다."
+  },
+  "ui.raw.login_to_save.5b6c4064": {
+    "en": "LOGIN TO SAVE",
+    "t": "로그인 "
+  },
+  "ui.raw.look.69960bb6": {
+    "en": "Look",
+    "t": "시점"
+  },
+  "ui.raw.look.e4e08a96": {
+    "en": "LOOK",
+    "t": "바라보다"
+  },
+  "ui.raw.look_around_the_arena.3df26f9f": {
+    "en": "Look around the arena.",
+    "t": "아레나 주위를 둘러보세요."
+  },
+  "ui.raw.loot_outrun_the_storm_stay_alive.3f9b74da": {
+    "en": "Loot, outrun the storm, stay alive.",
+    "t": "약탈하고, 폭풍을 피하고, 살아남으세요."
+  },
+  "ui.raw.losses.f435883a": {
+    "en": "LOSSES",
+    "t": "손실"
+  },
+  "ui.raw.lv.5ae235e7": {
+    "en": "Lv",
+    "t": "레벨"
+  },
+  "ui.raw.lv.7ae26847": {
+    "en": "LV",
+    "t": "레벨"
+  },
+  "ui.raw.lv_0.68547e39": {
+    "en": "LV {0}",
+    "t": "레벨 {0}"
+  },
+  "ui.raw.lv_0.f4eb759": {
+    "en": "Lv {0}",
+    "t": "레벨 {0}"
+  },
+  "ui.raw.lvl_1.22455e96": {
+    "en": "LVL 1",
+    "t": "LVL 1"
+  },
+  "ui.raw.male.cd32b810": {
+    "en": "MALE",
+    "t": "남성"
+  },
+  "ui.raw.map_0.f5dccfef": {
+    "en": "MAP: {0}",
+    "t": "맵: {0}"
+  },
+  "ui.raw.master.a116b053": {
+    "en": "Master",
+    "t": "마스터"
+  },
+  "ui.raw.master_volume.29fe6b63": {
+    "en": "Master Volume",
+    "t": "마스터 볼륨"
+  },
+  "ui.raw.mastered.1abcfbb2": {
+    "en": "MASTERED",
+    "t": "마스터"
+  },
+  "ui.raw.mastery.91bf999e": {
+    "en": "MASTERY",
+    "t": "다스림 "
+  },
+  "ui.raw.mastery.c0b7521e": {
+    "en": "Mastery",
+    "t": "숙련도"
+  },
+  "ui.raw.mastery_challenges_lifetime_rewards.78ac3a60": {
+    "en": "MASTERY CHALLENGES · LIFETIME REWARDS",
+    "t": "마스터리 챌린지 · 평생 보상"
+  },
+  "ui.raw.match.3bb15d76": {
+    "en": "MATCH",
+    "t": "성냥"
+  },
+  "ui.raw.match_begins_in.e065fb8b": {
+    "en": "MATCH BEGINS IN",
+    "t": "경기 시작까지"
+  },
+  "ui.raw.match_complete.313f7d09": {
+    "en": "Match complete",
+    "t": "경기 완료"
+  },
+  "ui.raw.match_deployment.53507939": {
+    "en": "MATCH DEPLOYMENT",
+    "t": "배치 일치"
+  },
+  "ui.raw.match_found.a72aa32e": {
+    "en": "MATCH FOUND",
+    "t": "매치 발견"
+  },
+  "ui.raw.match_history.96c9c722": {
+    "en": "MATCH HISTORY",
+    "t": "경기 기록"
+  },
+  "ui.raw.match_history_will_appear_here_after_you_finish_.2cb13c75": {
+    "en": "Match history will appear here after you\nfinish a match.",
+    "t": "경기 기록이 여기에 표시됩니다.\n경기를 마칩니다."
+  },
+  "ui.raw.match_in_progress.d120ca88": {
+    "en": "Match in progress",
+    "t": "경기 진행 중"
+  },
+  "ui.raw.match_mvp.252ea4f3": {
+    "en": "Match MVP",
+    "t": "매치 MVP"
+  },
+  "ui.raw.match_mvp.2c6bab3": {
+    "en": "MATCH MVP",
+    "t": "경기 MVP"
+  },
+  "ui.raw.match_region.ca5740be": {
+    "en": "Match Region",
+    "t": "지역 일치"
+  },
+  "ui.raw.match_reward_is_not_ready_yet.2633350b": {
+    "en": "Match reward is not ready yet.",
+    "t": "매치 보상이 아직 준비되지 않았습니다."
+  },
+  "ui.raw.match_spectate.63298a29": {
+    "en": "MATCH SPECTATE",
+    "t": "매치 관전"
+  },
+  "ui.raw.match_text_chat.7235f015": {
+    "en": "Match Text Chat",
+    "t": "문자 채팅 일치"
+  },
+  "ui.raw.match_type.c9391cf2": {
+    "en": "MATCH TYPE",
+    "t": "일치 유형"
+  },
+  "ui.raw.match_xp.101a0e3a": {
+    "en": "MATCH XP",
+    "t": "매치 XP"
+  },
+  "ui.raw.match_xp.c728ce5a": {
+    "en": "match XP",
+    "t": "매치 XP"
+  },
+  "ui.raw.matches.1f8f3dee": {
+    "en": "MATCHES",
+    "t": "성냥"
+  },
+  "ui.raw.matches_played_milestone.8e992e03": {
+    "en": "Matches played milestone.",
+    "t": "플레이한 매치 마일스톤."
+  },
+  "ui.raw.matchmaking.17c41f0f": {
+    "en": "MATCHMAKING",
+    "t": "매치메이킹"
+  },
+  "ui.raw.matchmaking_cancelled.162044e": {
+    "en": "Matchmaking cancelled.",
+    "t": "매치메이킹이 취소되었습니다."
+  },
+  "ui.raw.max_tier_reached.5c1452b5": {
+    "en": "MAX TIER REACHED",
+    "t": "최대 등급에 도달했습니다"
+  },
+  "ui.raw.melee.49b61a1b": {
+    "en": "MELEE",
+    "t": "근접"
+  },
+  "ui.raw.melee.4bc4e61b": {
+    "en": "Melee",
+    "t": "근접"
+  },
+  "ui.raw.melee_block.3c44e1fb": {
+    "en": "Melee / Block",
+    "t": "근접 / 블록"
+  },
+  "ui.raw.melee_charge.4cf08fcd": {
+    "en": "MELEE CHARGE",
+    "t": "근접 차지"
+  },
+  "ui.raw.melee_strike.392e32cb": {
+    "en": "MELEE STRIKE",
+    "t": "근접 타격"
+  },
+  "ui.raw.member.66bfd5c3": {
+    "en": "MEMBER",
+    "t": "멤버"
+  },
+  "ui.raw.member_invites_are_coming_soon.bd687b55": {
+    "en": "Member invites are coming soon.",
+    "t": "회원 초대가 곧 시작됩니다."
+  },
+  "ui.raw.members.4ffd31b0": {
+    "en": "MEMBERS",
+    "t": "회원"
+  },
+  "ui.raw.members.ed3c96b0": {
+    "en": "Members",
+    "t": "회원 디렉토리"
+  },
+  "ui.raw.members_0.284f600a": {
+    "en": "Members {0}",
+    "t": "멤버 {0}"
+  },
+  "ui.raw.members_01.4046210e": {
+    "en": "Members {0}/{1}",
+    "t": "멤버 {0}/{1}"
+  },
+  "ui.raw.merge.c9626187": {
+    "en": "MERGE",
+    "t": "통 합"
+  },
+  "ui.raw.merge_accounts.8b8c78c6": {
+    "en": "MERGE ACCOUNTS?",
+    "t": "계정을 통합하시겠어요?"
+  },
+  "ui.raw.merging_label.aa8d0022": {
+    "en": "Merging {label}...",
+    "t": "{label} 병합 중..."
+  },
+  "ui.raw.message.ae0ed984": {
+    "en": "Message",
+    "t": "메시지"
+  },
+  "ui.raw.message_0.92056346": {
+    "en": "Message {0}",
+    "t": "메시지 {0}"
+  },
+  "ui.raw.message_could_not_be_sent.c82717ad": {
+    "en": "Message could not be sent.",
+    "t": "메시지를 보낼 수 없습니다."
+  },
+  "ui.raw.message_is_empty.b0eb91e9": {
+    "en": "Message is empty.",
+    "t": "메시지가 비어 있습니다"
+  },
+  "ui.raw.message_sent_to_0.c8e3ff91": {
+    "en": "Message sent to {0}.",
+    "t": "{0} 님에게 메시지가 전송되었습니다."
+  },
+  "ui.raw.minimum_level.4206700d": {
+    "en": "MINIMUM LEVEL",
+    "t": "최소 레벨"
+  },
+  "ui.raw.missing_player_id.292ffdc9": {
+    "en": "Missing player id.",
+    "t": "플레이어 ID가 누락되었습니다."
+  },
+  "ui.raw.missions_achievements.4f513dc1": {
+    "en": "MISSIONS · ACHIEVEMENTS",
+    "t": "미션 · 업적"
+  },
+  "ui.raw.mobile_flanker_fast_slippery_hit-and-run.b78052c7": {
+    "en": "Mobile flanker. Fast, slippery, hit-and-run.",
+    "t": "모바일 측근. 빠르고, 미끄러우며, 뺑소니를 당합니다."
+  },
+  "ui.raw.mobility.b689c14": {
+    "en": "MOBILITY",
+    "t": "기동성"
+  },
+  "ui.raw.mode.534e7732": {
+    "en": "Mode",
+    "t": "모드"
+  },
+  "ui.raw.mode.d628f312": {
+    "en": "MODE",
+    "t": "방법"
+  },
+  "ui.raw.month.a8761ba5": {
+    "en": "Month",
+    "t": "월"
+  },
+  "ui.raw.most_kills.685bbeab": {
+    "en": "Most Kills",
+    "t": "최다 처치"
+  },
+  "ui.raw.most_kills.f37a6dcb": {
+    "en": "MOST KILLS",
+    "t": "최다 킬"
+  },
+  "ui.raw.mouse_right_stick.fa391baf": {
+    "en": "Mouse / Right Stick",
+    "t": "마우스 / 오른쪽 스틱"
+  },
+  "ui.raw.mouse_sensitivity.4e2acc8f": {
+    "en": "Mouse Sensitivity",
+    "t": "마우스 감도"
+  },
+  "ui.raw.move.7f2c2a34": {
+    "en": "Move",
+    "t": "이동"
+  },
+  "ui.raw.move.c2064154": {
+    "en": "MOVE",
+    "t": "이동하다"
+  },
+  "ui.raw.multi_kill.2aba91a1": {
+    "en": "MULTI KILL!",
+    "t": "멀티 킬!"
+  },
+  "ui.raw.music.584a1d74": {
+    "en": "Music",
+    "t": "음악"
+  },
+  "ui.raw.my_clan.27e08601": {
+    "en": "MY CLAN",
+    "t": "내 클랜"
+  },
+  "ui.raw.my_clan.e1523041": {
+    "en": "My Clan",
+    "t": "나의 가족"
+  },
+  "ui.raw.n.cb0c01d1": {
+    "en": "N",
+    "t": "N"
+  },
+  "ui.raw.name_not_allowed.77db45af": {
+    "en": "Name not allowed.",
+    "t": "허용되지 않는 이름"
+  },
+  "ui.raw.name_saved.6c898a5d": {
+    "en": "Name saved.",
+    "t": "이름 저장됨."
+  },
+  "ui.raw.name_your_class.68c29045": {
+    "en": "Name your class.",
+    "t": "클래스 이름을 지어보세요."
+  },
+  "ui.raw.names_need_3-16_characters.4cf31a16": {
+    "en": "Names need 3-16 characters.",
+    "t": "이름은 3-16자여야 합니다."
+  },
+  "ui.raw.near_me.88fc528f": {
+    "en": "NEAR ME",
+    "t": "내 순위 근처"
+  },
+  "ui.raw.need_0.fda65093": {
+    "en": "NEED {0}",
+    "t": "{0} 필요!"
+  },
+  "ui.raw.need_0_battle_ryo.cc50e25d": {
+    "en": "NEED {0} BATTLE RYO",
+    "t": "배틀 료 {0} 개 필요"
+  },
+  "ui.raw.need_0_ryo_for_1.519b77d5": {
+    "en": "NEED {0} RYO FOR {1}",
+    "t": "{1} 을 (를) 위해 {0} 료가 필요합니다"
+  },
+  "ui.raw.needs_prereq.363907fd": {
+    "en": "NEEDS PREREQ",
+    "t": "선행 조건 필요"
+  },
+  "ui.raw.new.aad4ae31": {
+    "en": "NEW",
+    "t": "새로운"
+  },
+  "ui.raw.new_here.2d74c7e6": {
+    "en": "NEW HERE?",
+    "t": "새로운 소식이 있나요?"
+  },
+  "ui.raw.new_item.b59cbbe4": {
+    "en": "New item",
+    "t": "새로운 물품"
+  },
+  "ui.raw.new_message_0.d376edca": {
+    "en": "New message: {0}",
+    "t": "새 메시지: {0}"
+  },
+  "ui.raw.new_name_3-16_characters.16f1775c": {
+    "en": "New name (3-16 characters)",
+    "t": "새 이름 (3-16자)"
+  },
+  "ui.raw.new_rotation_in_4d_9h.282703ad": {
+    "en": "New rotation in 4d 9h",
+    "t": "새 로테이션까지 4일 9시간"
+  },
+  "ui.raw.new_season.42142956": {
+    "en": "NEW SEASON",
+    "t": "새 시즌"
+  },
+  "ui.raw.next.5fbd55e8": {
+    "en": "NEXT",
+    "t": "다음"
+  },
+  "ui.raw.next_0_xp.3d5afb24": {
+    "en": "NEXT: {0} XP",
+    "t": "다음: {0} XP"
+  },
+  "ui.raw.nice.d49a347c": {
+    "en": "NICE",
+    "t": "좋아요"
+  },
+  "ui.raw.nice_work_running_it_back.6705bacd": {
+    "en": "Nice work running it back!",
+    "t": "다시 실행하는 작업이 잘 진행되었습니다!"
+  },
+  "ui.raw.ninja_name_test.6e132a6": {
+    "en": "NINJA Name Test",
+    "t": "닌자 이름 테스트"
+  },
+  "ui.raw.ninja_path_season_1.1abfeb8f": {
+    "en": "Ninja Path · Season 1",
+    "t": "닌자의 길 · 시즌 1"
+  },
+  "ui.raw.ninjapvp_is_open_in_another_tab_window_or_device.6d4d8419": {
+    "en": "NinjaPvP is open in another tab, window, or device. Only one can be signed in at a time — refresh this page to play here instead.",
+    "t": "NinjaPvP는 다른 탭, 창 또는 장치에서 열립니다. 한 번에 하나만 로그인할 수 있습니다. 대신 여기에서 플레이하려면 이 페이지를 새로 고치세요."
+  },
+  "ui.raw.ninjapvp_is_temporarily_offline_please_check_bac.404296b5": {
+    "en": "NinjaPvP is temporarily offline. Please check back soon — refresh to try again.",
+    "t": "NinjaPvP가 일시적으로 오프라인 상태입니다. 잠시 후 다시 확인하세요. 새로 고침하여 다시 시도하세요."
+  },
+  "ui.raw.no_active_events_right_now_check_back_soon.60181e94": {
+    "en": "No active events right now — check back soon!",
+    "t": "현재 진행 중인 이벤트가 없습니다 — 곧 다시 확인하세요!"
+  },
+  "ui.raw.no_active_season_right_now_check_back_soon.c5997328": {
+    "en": "No active season right now — check back soon!",
+    "t": "지금은 활성화된 시즌이 없습니다. 곧 다시 확인하세요!"
+  },
+  "ui.raw.no_challenges_right_now_play_matches_to_make_pro.21d6754e": {
+    "en": "No challenges right now — play matches to make progress!",
+    "t": "지금은 챌린지가 없습니다. 매치를 플레이하여 발전하세요!"
+  },
+  "ui.raw.no_champions_yet_this_week_win_an_online_match_t.6c9a086b": {
+    "en": "No champions yet this week — win an online match to claim rank #1!",
+    "t": "이번 주에는 아직 챔피언이 없습니다. 온라인 매치에서 승리하여 랭킹 1위를 차지하세요!"
+  },
+  "ui.raw.no_clan_chosen.1385e600": {
+    "en": "NO CLAN CHOSEN",
+    "t": "선택된 클랜 없음"
+  },
+  "ui.raw.no_clan_selected.d68dcea7": {
+    "en": "NO CLAN SELECTED",
+    "t": "클랜이 선택되지 않음"
+  },
+  "ui.raw.no_clan_yet.7062a016": {
+    "en": "No clan yet.",
+    "t": "아직 클랜이 없습니다."
+  },
+  "ui.raw.no_clans_found.69f66bff": {
+    "en": "No clans found.",
+    "t": "클랜을 찾지 못했습니다."
+  },
+  "ui.raw.no_cooldowns.8dfbe5fc": {
+    "en": "No cooldowns",
+    "t": "쿨타임 없음"
+  },
+  "ui.raw.no_cosmetic_catalog_available.5958eb89": {
+    "en": "No cosmetic catalog available.",
+    "t": "화장품 카탈로그가 없습니다."
+  },
+  "ui.raw.no_cosmetic_catalog_wired.4cd03f41": {
+    "en": "No cosmetic catalog wired.",
+    "t": "화장품 카탈로그가 유선으로 연결되지 않습니다."
+  },
+  "ui.raw.no_daily_quests_right_now_play_a_match_to_start_.29883580": {
+    "en": "No daily quests right now — play a match to start your dailies!",
+    "t": "지금은 일일 퀘스트가 없습니다. 매치를 플레이하여 일일 퀘스트를 시작하세요!"
+  },
+  "ui.raw.no_friends_yet_add_one_above.d4c1415f": {
+    "en": "No friends yet — add one above.",
+    "t": "아직 친구가 없습니다. 위에 친구를 추가하세요."
+  },
+  "ui.raw.no_friends_yet_search_to_add_one.1635bad3": {
+    "en": "No friends yet — search to add one.",
+    "t": "아직 친구가 없습니다 — 검색해서 추가하세요."
+  },
+  "ui.raw.no_jutsus_found_in_the_catalog.c0a593ad": {
+    "en": "No jutsus found in the catalog.",
+    "t": "카탈로그에 jutsus가 없습니다."
+  },
+  "ui.raw.no_matching_ninjas.6eb25510": {
+    "en": "No matching ninjas.",
+    "t": "일치하는 닌자가 없습니다."
+  },
+  "ui.raw.no_messages_yet_say_hi.9bf78016": {
+    "en": "No messages yet. Say hi.",
+    "t": "아직 메시지가 없습니다. 인사해 보세요."
+  },
+  "ui.raw.no_ninja_found_try_a_different_name.45d81a24": {
+    "en": "No ninja found. Try a different name.",
+    "t": "닌자를 찾을 수 없습니다. 다른 이름을 사용하세요."
+  },
+  "ui.raw.no_other_players_in_this_match_to_report.f2cc15c7": {
+    "en": "No other players in this match to report.",
+    "t": "이 경기에는 보고할 다른 플레이어가 없습니다."
+  },
+  "ui.raw.no_pending_requests.d1d6a0a9": {
+    "en": "No pending requests.",
+    "t": "대기 중인 요청이 없습니다."
+  },
+  "ui.raw.no_prestige_yet.d0b376c9": {
+    "en": "NO PRESTIGE YET",
+    "t": "아직 명성이 없습니다"
+  },
+  "ui.raw.no_profile_loaded.c887a506": {
+    "en": "No profile loaded.",
+    "t": "로드된 프로필이 없습니다."
+  },
+  "ui.raw.no_purchases_yet.9f5050ee": {
+    "en": "No purchases yet.",
+    "t": "아직 구매 내역이 없습니다."
+  },
+  "ui.raw.no_ryo_to_double.8b37e40": {
+    "en": "No Ryo to double.",
+    "t": "두 배로 만들 Ryo가 없습니다."
+  },
+  "ui.raw.no_scores_yet_play_a_match.37ffb200": {
+    "en": "No scores yet — play a match!",
+    "t": "아직 점수가 없습니다. 경기를 플레이해 보세요!"
+  },
+  "ui.raw.no_scores_yet_play_a_match_to_set_the_first_reco.89537383": {
+    "en": "No scores yet — play a match to set the first record!",
+    "t": "아직 점수가 없습니다. 경기를 플레이하여 첫 기록을 세우세요!"
+  },
+  "ui.raw.no_squadmate_to_buy.1db7e176": {
+    "en": "NO SQUADMATE TO BUY",
+    "t": "재배치할 팀원이 없습니다"
+  },
+  "ui.raw.no_teams_no_mercy_every_ninja_you_drop_climbs_yo.cba027b6": {
+    "en": "No teams, no mercy. Every ninja you drop climbs your kill count.",
+    "t": "팀도 자비도 없습니다. 쓰러뜨린 닌자마다 처치 수가 올라갑니다."
+  },
+  "ui.raw.nobody_blocked_keep_it_that_way.7eabba12": {
+    "en": "Nobody blocked. Keep it that way.",
+    "t": "차단한 사람이 없습니다. 계속 이렇게 유지하세요."
+  },
+  "ui.raw.node_details.e92737df": {
+    "en": "NODE DETAILS",
+    "t": "노드 상세"
+  },
+  "ui.raw.node_locked_unlock_it_through_progression_first.500ef6e6": {
+    "en": "Node locked. Unlock it through progression first.",
+    "t": "노드가 잠겼습니다. 먼저 진행을 통해 잠금을 해제하세요."
+  },
+  "ui.raw.none.732a0f1b": {
+    "en": "NONE",
+    "t": "없음"
+  },
+  "ui.raw.not_connected_try_again_later.f3d7b124": {
+    "en": "Not connected — try again later.",
+    "t": "연결되지 않음 — 나중에 다시 시도하세요."
+  },
+  "ui.raw.not_enough_ryo.a3990566": {
+    "en": "Not enough Ryo.",
+    "t": "Ryo가 부족합니다."
+  },
+  "ui.raw.not_enough_ryo.e5943cec": {
+    "en": "NOT ENOUGH RYO",
+    "t": "RYO가 부족합니다"
+  },
+  "ui.raw.not_enough_ryo_for_the_premium_pass.3b77c610": {
+    "en": "Not enough Ryo for the premium pass.",
+    "t": "프리미엄 패스에 대한 Ryo가 충분하지 않습니다."
+  },
+  "ui.raw.not_enough_shards.5b85468f": {
+    "en": "NOT ENOUGH SHARDS",
+    "t": "칩 부족"
+  },
+  "ui.raw.not_enough_shards.7195933": {
+    "en": "Not enough shards.",
+    "t": "샤드가 부족합니다."
+  },
+  "ui.raw.not_now.49bafc6e": {
+    "en": "NOT NOW",
+    "t": "지금은 아니다"
+  },
+  "ui.raw.not_yet.a3ab279c": {
+    "en": "NOT YET",
+    "t": "아직"
+  },
+  "ui.raw.not_yet.e3033adc": {
+    "en": "Not Yet",
+    "t": "아직 등록된 댓글이 없습니다."
+  },
+  "ui.raw.nothing_new_unlocks_at_this_level.68230c2a": {
+    "en": "Nothing new unlocks at this level.",
+    "t": "이 레벨에서는 새로운 잠금을 해제할 수 없습니다."
+  },
+  "ui.raw.numbered_seal_input.d34cf85a": {
+    "en": "NUMBERED SEAL INPUT",
+    "t": "번호가 매겨진 씰 입력"
+  },
+  "ui.raw.o-kuni-nushi.68dbb0cc": {
+    "en": "O-KUNI-NUSHI",
+    "t": "O-KUNI-NUSHI"
+  },
+  "ui.raw.objective.ab889b18": {
+    "en": "OBJECTIVE",
+    "t": "목적"
+  },
+  "ui.raw.off.2e1505ea": {
+    "en": "OFF",
+    "t": "꺼짐"
+  },
+  "ui.raw.off.f2a3bff7": {
+    "en": "● OFF",
+    "t": "꺼짐"
+  },
+  "ui.raw.off_chat_disabled.ec3533d4": {
+    "en": "OFF — chat disabled",
+    "t": "OFF — 채팅 비활성화"
+  },
+  "ui.raw.officer.dcf6b319": {
+    "en": "OFFICER",
+    "t": "장교"
+  },
+  "ui.raw.offline.e0819448": {
+    "en": "OFFLINE",
+    "t": "오프라인"
+  },
+  "ui.raw.offline_0.45634206": {
+    "en": "Offline — {0}",
+    "t": "오프라인 — {0}"
+  },
+  "ui.raw.offline_0.4dc9fad4": {
+    "en": "Offline — 0",
+    "t": "오프라인 — 0"
+  },
+  "ui.raw.ok.85e4b82f": {
+    "en": "OK",
+    "t": "생존"
+  },
+  "ui.raw.one_blessing_is_always_free_rotation_changes_wee.7c3cb86f": {
+    "en": "One blessing is always free — rotation changes weekly.",
+    "t": "축복 하나는 항상 무료 — 로테이션은 매주 바뀝니다."
+  },
+  "ui.raw.one_click_best_match.f9bc6291": {
+    "en": "One Click · Best Match",
+    "t": "원클릭 · 최적 매치"
+  },
+  "ui.raw.one_perk_per_stat_slot_each_boosts_a_different_a.c106a9f1": {
+    "en": "One perk per stat slot — each boosts a different attribute.",
+    "t": "스탯 슬롯당 퍽 하나 — 각각 다른 능력치를 강화합니다."
+  },
+  "ui.raw.online_0.a879b28c": {
+    "en": "Online — {0}",
+    "t": "접속 중 — {0}"
+  },
+  "ui.raw.online_0.ce260b9e": {
+    "en": "Online — 0",
+    "t": "온라인 — 0"
+  },
+  "ui.raw.online_unavailable_playing_offline_vs_bots.9988c7e0": {
+    "en": "Online unavailable — playing offline vs bots.",
+    "t": "온라인을 사용할 수 없습니다. 오프라인에서 봇과 플레이합니다."
+  },
+  "ui.raw.open.11505d89": {
+    "en": "OPEN",
+    "t": "열기"
+  },
+  "ui.raw.open.538b10e9": {
+    "en": "Open",
+    "t": "열기"
+  },
+  "ui.raw.open_all_levels.4c4295a2": {
+    "en": "OPEN   ·   ALL LEVELS",
+    "t": "열기 · 모든 레벨"
+  },
+  "ui.raw.open_clans.7f9ea0a8": {
+    "en": "OPEN CLANS",
+    "t": "공개 클랜"
+  },
+  "ui.raw.open_clans_0.ace20f66": {
+    "en": "Open clans — {0}",
+    "t": "공개 클랜: {0}"
+  },
+  "ui.raw.open_slot.45233477": {
+    "en": "Open slot",
+    "t": "오픈 슬롯"
+  },
+  "ui.raw.open_store.d3e92304": {
+    "en": "OPEN STORE",
+    "t": "상점 열기"
+  },
+  "ui.raw.opening_0n0_shards.6c16a060": {
+    "en": "Opening {0:N0} Shards…",
+    "t": "{0:N0} 파편 여는 중…"
+  },
+  "ui.raw.opening_ad_for_0.139200d": {
+    "en": "Opening ad for {0}…",
+    "t": "{0} 광고를 여는 중..."
+  },
+  "ui.raw.opening_ad_for_0.18c1f6bd": {
+    "en": "Opening ad for {0}...",
+    "t": "{0} 광고 여는 중..."
+  },
+  "ui.raw.opening_braincloud_account_deletion_page.7faa5ba0": {
+    "en": "Opening BrainCloud account deletion page.",
+    "t": "BrainCloud 계정 삭제 페이지 열기."
+  },
+  "ui.raw.opening_google_sign-in.462f402d": {
+    "en": "Opening Google sign-in...",
+    "t": "Google 로그인 여는 중..."
+  },
+  "ui.raw.opening_optional_ryo_ad.68612312": {
+    "en": "Opening optional Ryo ad...",
+    "t": "선택형 Ryo 광고를 여는 중..."
+  },
+  "ui.raw.opening_optional_xp_ad.7403d582": {
+    "en": "Opening optional XP ad...",
+    "t": "선택형 XP 광고를 여는 중..."
+  },
+  "ui.raw.opening_secure_checkout.724601ce": {
+    "en": "Opening secure checkout…",
+    "t": "보안 체크아웃 여는 중..."
+  },
+  "ui.raw.opening_the_clan.8a3149e2": {
+    "en": "Opening the clan…",
+    "t": "클랜을 여는 중..."
+  },
+  "ui.raw.opening_your_email_app_for_a_data_access_request.fb492f60": {
+    "en": "Opening your email app for a data access request.",
+    "t": "데이터 액세스 요청을 위해 이메일 앱을 엽니다."
+  },
+  "ui.raw.or.7ce4aa04": {
+    "en": "OR",
+    "t": "또는"
+  },
+  "ui.raw.or_share_an_invite_link.5ef74a95": {
+    "en": "Or share an invite link:",
+    "t": "또는 초대 링크 공유하기:"
+  },
+  "ui.raw.overview.6a494fba": {
+    "en": "Overview",
+    "t": "개요"
+  },
+  "ui.raw.overview.f6e408da": {
+    "en": "OVERVIEW",
+    "t": "개요"
+  },
+  "ui.raw.owned.5eed5a2b": {
+    "en": "✓  OWNED",
+    "t": "✓  보유"
+  },
+  "ui.raw.owned.79d8b62f": {
+    "en": "✓ OWNED",
+    "t": "✓ 보유"
+  },
+  "ui.raw.owned.8b316e1e": {
+    "en": "OWNED",
+    "t": "보유"
+  },
+  "ui.raw.owned.e367307e": {
+    "en": "owned",
+    "t": "소유"
+  },
+  "ui.raw.p.d50c118f": {
+    "en": "P",
+    "t": "피"
+  },
+  "ui.raw.p0_wins.7c48799a": {
+    "en": "P{0} WINS",
+    "t": "P{0} 승리"
+  },
+  "ui.raw.parkour.f34687a5": {
+    "en": "PARKOUR",
+    "t": "파쿠르"
+  },
+  "ui.raw.party.32b29937": {
+    "en": "Party",
+    "t": "파티"
+  },
+  "ui.raw.party.f51b2bb7": {
+    "en": "PARTY",
+    "t": "파티"
+  },
+  "ui.raw.party_0.40be0b5b": {
+    "en": "Party — 0",
+    "t": "파티"
+  },
+  "ui.raw.party_0.f697617d": {
+    "en": "Party — {0}",
+    "t": "파티 — {0}"
+  },
+  "ui.raw.party_battlemaster_queues_the_rematch.8854f18": {
+    "en": "Party battlemaster queues the rematch.",
+    "t": "파티 배틀마스터가 재대전을 대기열에 넣습니다."
+  },
+  "ui.raw.party_battlemaster_queues_the_squad.455d280": {
+    "en": "Party battlemaster queues the squad.",
+    "t": "파티 배틀마스터가 분대를 대기열에 넣습니다."
+  },
+  "ui.raw.party_chat_ready.ddcf2c72": {
+    "en": "Party chat ready.",
+    "t": "파티 채팅 준비 완료."
+  },
+  "ui.raw.party_invite.a87292c0": {
+    "en": "PARTY INVITE",
+    "t": "파티 초대"
+  },
+  "ui.raw.party_invite_from_0.1635906c": {
+    "en": "Party invite from {0}.",
+    "t": "{0}님의 파티 초대."
+  },
+  "ui.raw.party_invite_sent_to_name.a9b5d836": {
+    "en": "Party invite sent to {name}.",
+    "t": "{name}에게 파티 초대 전송."
+  },
+  "ui.raw.party_invites_not_available_yet.3cbe3221": {
+    "en": "Party invites not available yet.",
+    "t": "파티 초대는 아직 사용할 수 없습니다."
+  },
+  "ui.raw.party_leader_starts_matchmaking.173efc5d": {
+    "en": "Party leader starts matchmaking.",
+    "t": "파티장이 매치메이킹을 시작합니다."
+  },
+  "ui.raw.party_leader_starts_the_rematch.4ff5852a": {
+    "en": "Party leader starts the rematch.",
+    "t": "파티 리더가 재대결을 시작합니다."
+  },
+  "ui.raw.party_not_active.34f82cf2": {
+    "en": "Party not active.",
+    "t": "파티가 활성화되지 않았습니다."
+  },
+  "ui.raw.party_service_unavailable.3461c600": {
+    "en": "Party service unavailable.",
+    "t": "파티 서비스를 이용할 수 없습니다."
+  },
+  "ui.raw.party_service_unavailable_sign_in_connect_first.a824376f": {
+    "en": "Party service unavailable — sign in / connect first.",
+    "t": "파티 서비스를 사용할 수 없습니다. 먼저 로그인/연결하세요."
+  },
+  "ui.raw.pass.24965098": {
+    "en": "PASS",
+    "t": "패스"
+  },
+  "ui.raw.pass_holders.dd242d7f": {
+    "en": "Pass holders",
+    "t": "패스 소지자"
+  },
+  "ui.raw.passive.f41c993e": {
+    "en": "PASSIVE",
+    "t": "패시브"
+  },
+  "ui.raw.passive_0.ffdbe849": {
+    "en": "PASSIVE · {0}",
+    "t": "패시브 · {0}"
+  },
+  "ui.raw.password.21102718": {
+    "en": "PASSWORD",
+    "t": "비밀번호"
+  },
+  "ui.raw.password.2cc30838": {
+    "en": "Password",
+    "t": "비밀번호"
+  },
+  "ui.raw.password_reset_emails_are_not_yet_available.7fc67fc8": {
+    "en": "Password reset emails are not yet available.",
+    "t": "비밀번호 재설정 이메일은 아직 사용할 수 없습니다."
+  },
+  "ui.raw.patch_notes_and_updates.5db69443": {
+    "en": "Patch notes and updates",
+    "t": "패치 노트 및 업데이트"
+  },
+  "ui.raw.patch_notes_are_unavailable_right_now_see_ninjap.b7d8d7f2": {
+    "en": "Patch notes are unavailable right now — see ninjapvp.com",
+    "t": "패치 노트를 지금 사용할 수 없습니다. ninjapvp.com을 확인하세요"
+  },
+  "ui.raw.pattern.4a381e09": {
+    "en": "PATTERN",
+    "t": "패턴"
+  },
+  "ui.raw.pause.44f9bf2d": {
+    "en": "Pause",
+    "t": "일시 정지"
+  },
+  "ui.raw.pause.4762b66d": {
+    "en": "PAUSE",
+    "t": "일시 중지"
+  },
+  "ui.raw.paused.8964c28b": {
+    "en": "PAUSED",
+    "t": "일시 정지"
+  },
+  "ui.raw.pending.119c511c": {
+    "en": "PENDING",
+    "t": "대기"
+  },
+  "ui.raw.pending.3352afdc": {
+    "en": "Pending",
+    "t": "대기"
+  },
+  "ui.raw.per_mode.567c7d4f": {
+    "en": "PER MODE",
+    "t": "모드별"
+  },
+  "ui.raw.perks.797d6bca": {
+    "en": "PERKS",
+    "t": "퍽"
+  },
+  "ui.raw.pick_a_clan_to_share_shinobi.8a302cff": {
+    "en": "Pick a clan to share, shinobi.",
+    "t": "공유할 씨족을 선택하세요, 시노비."
+  },
+  "ui.raw.pick_a_trinket_slot_to_choose_a_perk.5021baa7": {
+    "en": "Pick a trinket slot to choose a perk.",
+    "t": "장신구 슬롯을 선택해 퍽을 고르세요."
+  },
+  "ui.raw.pick_the_shuriken_you_take_into_battle_each_thro.ef7e909e": {
+    "en": "Pick the shuriken you take into battle — each throws differently.",
+    "t": "전투에 가져갈 수리검을 선택하세요. 각각 다르게 던집니다."
+  },
+  "ui.raw.pick_your_shinobi_you_can_change_cosmetics_later.2cfaf31a": {
+    "en": "Pick your shinobi — you can change cosmetics later in the Locker.",
+    "t": "시노비를 선택하세요. 나중에 사물함에서 화장품을 변경할 수 있습니다."
+  },
+  "ui.raw.ping_drop.d9e466b2": {
+    "en": "PING DROP",
+    "t": "낙하 지점 표시"
+  },
+  "ui.raw.ping_landing.926350aa": {
+    "en": "PING LANDING",
+    "t": "착륙 지점 표시"
+  },
+  "ui.raw.placed.51e0efc8": {
+    "en": "PLACED",
+    "t": "순위"
+  },
+  "ui.raw.placement.8eb25d20": {
+    "en": "Placement",
+    "t": "순위"
+  },
+  "ui.raw.placement.9b8a4ee0": {
+    "en": "PLACEMENT",
+    "t": "순위"
+  },
+  "ui.raw.placement_bonus.1d6b9797": {
+    "en": "PLACEMENT BONUS",
+    "t": "순위 보너스"
+  },
+  "ui.raw.plates.ad614890": {
+    "en": "PLATES",
+    "t": "접시"
+  },
+  "ui.raw.platform_sign-in_failed_try_again.ea027a1": {
+    "en": "Platform sign-in failed. Try again.",
+    "t": "플랫폼 로그인에 실패했습니다. 다시 시도하세요."
+  },
+  "ui.raw.play.ac85eb63": {
+    "en": "PLAY",
+    "t": "플레이"
+  },
+  "ui.raw.play_again.74c5642b": {
+    "en": "PLAY AGAIN",
+    "t": "다시 플레이"
+  },
+  "ui.raw.play_as_guest.b2a93d5d": {
+    "en": "PLAY AS GUEST",
+    "t": "게스트로 플레이"
+  },
+  "ui.raw.play_matches_to_earn_xp_and_level_up_rewards_unl.92b4d8dc": {
+    "en": "Play matches to earn XP and level up — rewards unlock at each level!",
+    "t": "매치를 플레이하여 XP를 획득하고 레벨을 올리세요. 각 레벨에서 보상이 잠금 해제됩니다!"
+  },
+  "ui.raw.play_private.4065c500": {
+    "en": "PLAY PRIVATE",
+    "t": "비공개로 플레이"
+  },
+  "ui.raw.player.bd490d80": {
+    "en": "PLAYER",
+    "t": "플레이어"
+  },
+  "ui.raw.player_blocked.d15b092": {
+    "en": "Player blocked.",
+    "t": "플레이어를 차단했습니다."
+  },
+  "ui.raw.player_unblocked.433a38c9": {
+    "en": "Player unblocked.",
+    "t": "플레이어 차단을 해제했습니다."
+  },
+  "ui.raw.playername_blocked.2ce2a56f": {
+    "en": "{playerName} blocked.",
+    "t": "{playerName} 차단됨."
+  },
+  "ui.raw.players.cd00c329": {
+    "en": "PLAYERS",
+    "t": "플레이어"
+  },
+  "ui.raw.players_0_1_preparing_match.3017b37d": {
+    "en": "Players  {0} / {1}  ·  Preparing match",
+    "t": "플레이어  {0} / {1}  ·  매치 준비 중"
+  },
+  "ui.raw.playing_elsewhere.7e9d5c45": {
+    "en": "PLAYING ELSEWHERE",
+    "t": "다른 곳에서 플레이 중"
+  },
+  "ui.raw.pledging_to_the_clan.7b56099d": {
+    "en": "Pledging to the clan…",
+    "t": "클랜에 서약하는 중..."
+  },
+  "ui.raw.poki.f3b40e68": {
+    "en": "Poki",
+    "t": "포키"
+  },
+  "ui.raw.power.8cca7226": {
+    "en": "POWER",
+    "t": "전투력"
+  },
+  "ui.raw.practice.615b40b0": {
+    "en": "PRACTICE",
+    "t": "관행"
+  },
+  "ui.raw.practice_movement_jutsu.5f4b8e47": {
+    "en": "PRACTICE MOVEMENT + JUTSU",
+    "t": "동작 연습 + JUTSU"
+  },
+  "ui.raw.practice_range.3564e2e5": {
+    "en": "PRACTICE RANGE",
+    "t": "연습장"
+  },
+  "ui.raw.practice_shurikens_and_jutsu_with_no_timer.3c59b6de": {
+    "en": "Practice shurikens and jutsu with no timer.",
+    "t": "타이머 없이 수리검과 술술을 연습하세요."
+  },
+  "ui.raw.premium.bcff419e": {
+    "en": "PREMIUM",
+    "t": "프리미엄"
+  },
+  "ui.raw.premium_active.45f8f3ec": {
+    "en": "PREMIUM ACTIVE",
+    "t": "프리미엄 활성화됨"
+  },
+  "ui.raw.premium_pass_required.6824232c": {
+    "en": "PREMIUM PASS REQUIRED",
+    "t": "프리미엄 패스 필요"
+  },
+  "ui.raw.premium_real_money.d617d4ad": {
+    "en": "PREMIUM · REAL MONEY",
+    "t": "프리미엄 · 실제 현금"
+  },
+  "ui.raw.premium_track.78f2ee89": {
+    "en": "PREMIUM TRACK",
+    "t": "프리미엄 트랙"
+  },
+  "ui.raw.preparing.edd72faf": {
+    "en": "PREPARING",
+    "t": "상품 준비 중"
+  },
+  "ui.raw.preparing_match.327fd7be": {
+    "en": "Preparing match",
+    "t": "매치 준비 중"
+  },
+  "ui.raw.press_0.656744f6": {
+    "en": "Press {0}",
+    "t": "{0}을 누르세요."
+  },
+  "ui.raw.press_done_to_save_-_settings_are_stored_on_this.d5c3370c": {
+    "en": "Press DONE to save - settings are stored on this device.",
+    "t": "완료를 눌러 저장 - 설정은 이 기기에 저장됩니다."
+  },
+  "ui.raw.prestige.43867b18": {
+    "en": "PRESTIGE",
+    "t": "프레스티지"
+  },
+  "ui.raw.prestige.73b3de65": {
+    "en": "PRESTIGE?",
+    "t": "프레스티지?"
+  },
+  "ui.raw.prestige_rewards.6e49a264": {
+    "en": "PRESTIGE REWARDS",
+    "t": "프레스티지 보상"
+  },
+  "ui.raw.prestige_unavailable_check_your_connection.e357c437": {
+    "en": "Prestige unavailable — check your connection.",
+    "t": "Prestige를 이용할 수 없습니다. 연결 상태를 확인하세요."
+  },
+  "ui.raw.prestiged_to_rank_0_level_reset_to_1.78f5aeff": {
+    "en": "Prestiged to rank {0}! Level reset to {1}.",
+    "t": "프레스티지 등급 {0} 달성! 레벨이 {1}(으)로 초기화되었습니다."
+  },
+  "ui.raw.prestiging.99032c6f": {
+    "en": "Prestiging…",
+    "t": "명망 높은…"
+  },
+  "ui.raw.prev.78ea38f0": {
+    "en": "PREV",
+    "t": "이전"
+  },
+  "ui.raw.primary_throwable.68d2d9dd": {
+    "en": "PRIMARY THROWABLE",
+    "t": "기본 THROWABLE"
+  },
+  "ui.raw.privacy.a0bbe527": {
+    "en": "PRIVACY",
+    "t": "개인정보보호"
+  },
+  "ui.raw.privacy_policy.2526541f": {
+    "en": "Privacy Policy",
+    "t": "개인 정보 보호 정책"
+  },
+  "ui.raw.privacy_policy.979caf7f": {
+    "en": "PRIVACY POLICY",
+    "t": "개인정보 처리방침"
+  },
+  "ui.raw.private.c4e0eeac": {
+    "en": "PRIVATE",
+    "t": "비공개"
+  },
+  "ui.raw.private_invite_only_no_random_fill.402c794a": {
+    "en": "Private — invite only. No random fill.",
+    "t": "비공개 — 초대 전용. 무작위로 채울 수 없습니다."
+  },
+  "ui.raw.private_match.7aac087d": {
+    "en": "PRIVATE MATCH",
+    "t": "비공개 매치"
+  },
+  "ui.raw.private_party_no_longer_available_finding_a_new_.e32ef7f0": {
+    "en": "Private party no longer available. Finding a new match...",
+    "t": "더 이상 프라이빗 파티를 이용하실 수 없습니다. 새로운 매칭을 찾는 중..."
+  },
+  "ui.raw.private_squad_ready_invite_or_share_the_code.bceb1bfe": {
+    "en": "Private squad ready — invite or share the code.",
+    "t": "전용 스쿼드 준비 — 코드를 초대하거나 공유하세요."
+  },
+  "ui.raw.processing.34c199e6": {
+    "en": "Processing",
+    "t": "만료됨"
+  },
+  "ui.raw.profile_id_0_full_profile_viewer_coming_in_a_fut.a6b9b966": {
+    "en": "Profile ID: {0}\nFull profile viewer coming in a future update.",
+    "t": "프로필 ID: {0}\n전체 프로필 보기는 향후 업데이트에서 제공됩니다."
+  },
+  "ui.raw.profile_rank_and_combat_record.97225d12": {
+    "en": "Profile, rank, and combat record.",
+    "t": "프로필, 순위, 전투 기록입니다."
+  },
+  "ui.raw.profile_unavailable_check_your_connection.beab8ca9": {
+    "en": "Profile unavailable — check your connection.",
+    "t": "프로필을 불러올 수 없습니다. 연결을 확인하세요."
+  },
+  "ui.raw.progress_saves_only_on_this_device.2ef06335": {
+    "en": "Progress saves only on this device",
+    "t": "진행 상황은 이 기기에만 저장됩니다"
+  },
+  "ui.raw.progression.d5f39488": {
+    "en": "PROGRESSION",
+    "t": "진행도"
+  },
+  "ui.raw.public.34a99880": {
+    "en": "PUBLIC",
+    "t": "공개"
+  },
+  "ui.raw.public_open_slots_fill_from_matchmaking.502e15b0": {
+    "en": "Public — open slots fill from matchmaking.",
+    "t": "공개 — 공개 슬롯은 매치메이킹에서 채웁니다."
+  },
+  "ui.raw.purchase.7d279ba2": {
+    "en": "PURCHASE",
+    "t": "구매"
+  },
+  "ui.raw.purchase_complete.72ca653d": {
+    "en": "Purchase Complete",
+    "t": "구매완료"
+  },
+  "ui.raw.purchase_complete_adding_0n01_to_your_balance.11d728a9": {
+    "en": "Purchase complete — adding {0:N0}{1} to your balance…",
+    "t": "구매 완료 — 잔액에 {0: N0} {1} 추가..."
+  },
+  "ui.raw.purchase_failed.6c51e1e7": {
+    "en": "PURCHASE FAILED",
+    "t": "구매 실패"
+  },
+  "ui.raw.purchase_history.5b5441ee": {
+    "en": "PURCHASE HISTORY",
+    "t": "구매 내역"
+  },
+  "ui.raw.purchase_history.ab35904e": {
+    "en": "Purchase History",
+    "t": "구매내역"
+  },
+  "ui.raw.purchase_ryo_coming_soon.cd204d44": {
+    "en": "Purchase Ryo — coming soon.",
+    "t": "Ryo를 구매하세요. 곧 출시될 예정입니다."
+  },
+  "ui.raw.purchase_started.f30ab3a7": {
+    "en": "Purchase Started",
+    "t": "구매 시작"
+  },
+  "ui.raw.purchase_unavailable.7e1d5f18": {
+    "en": "Purchase Unavailable",
+    "t": "구매 불가"
+  },
+  "ui.raw.put_it_all_together_-_take_down_a_training_dummy.31b97273": {
+    "en": "Put it all together - take down a training dummy.",
+    "t": "모든 것을 하나로 모아 훈련용 더미를 무너뜨리세요."
+  },
+  "ui.raw.q_e.2cb1459a": {
+    "en": "Q · E",
+    "t": "Q · E"
+  },
+  "ui.raw.quads_16-64_competitors.1896da31": {
+    "en": "Quads · 16-64 competitors",
+    "t": "4인 분대 · 16-64명"
+  },
+  "ui.raw.quality.6644bac6": {
+    "en": "QUALITY",
+    "t": "품질"
+  },
+  "ui.raw.quality_preset.57cefc29": {
+    "en": "Quality Preset",
+    "t": "품질 사전 설정"
+  },
+  "ui.raw.quest.af8c40dd": {
+    "en": "Quest",
+    "t": "임무"
+  },
+  "ui.raw.quest_xp_feeds_the_pass.e03bac9a": {
+    "en": "QUEST XP FEEDS THE PASS",
+    "t": "퀘스트 XP가 패스를 채웁니다"
+  },
+  "ui.raw.quests.2476f2ca": {
+    "en": "QUESTS",
+    "t": "퀘스트"
+  },
+  "ui.raw.quests_advanced.f098fedc": {
+    "en": "QUESTS ADVANCED",
+    "t": "퀘스트 진행"
+  },
+  "ui.raw.queue_closes_in_0.e4d79b8": {
+    "en": "Queue closes in {0}…",
+    "t": "대기열이 {0} 후에 마감됩니다…"
+  },
+  "ui.raw.quick-dash.a3955eff": {
+    "en": "QUICK-DASH",
+    "t": "퀵 대시"
+  },
+  "ui.raw.quick-dash_while_airborne_to_chase_or_escape_in_.35c038f9": {
+    "en": "Quick-dash while airborne to chase or escape in the air.",
+    "t": "공중에서 퀵 대시로 추격하거나 도망치세요."
+  },
+  "ui.raw.quick_match.5af6220d": {
+    "en": "QUICK MATCH",
+    "t": "빠른 매치"
+  },
+  "ui.raw.quick_match.5af65acd": {
+    "en": "Quick Match",
+    "t": "빠른 매치"
+  },
+  "ui.raw.quick_match_the_arena.4478158c": {
+    "en": "Quick Match · The Arena",
+    "t": "퀵 매치 · 아레나"
+  },
+  "ui.raw.quick_play.5969d6fe": {
+    "en": "Quick Play",
+    "t": "빠른 플레이"
+  },
+  "ui.raw.quick_rounds_sharp_movement_no_wasted_chrome.2c8e3877": {
+    "en": "Quick rounds. Sharp movement. No wasted chrome.",
+    "t": "빠른 라운드. 날카로운 움직임. 낭비되는 크롬이 없습니다."
+  },
+  "ui.raw.quick_settings.bc06e739": {
+    "en": "QUICK SETTINGS",
+    "t": "빠른 설정"
+  },
+  "ui.raw.quit_to_lobby.fc243d83": {
+    "en": "Quit to Lobby",
+    "t": "로비로 나가기"
+  },
+  "ui.raw.quit_to_menu.21c7c7ca": {
+    "en": "QUIT TO MENU",
+    "t": "메뉴로 나가기"
+  },
+  "ui.raw.r.d70c14b5": {
+    "en": "R",
+    "t": "아르 자형"
+  },
+  "ui.raw.rage.7c047f4c": {
+    "en": "RAGE",
+    "t": "분노"
+  },
+  "ui.raw.raise_your_sword_guard_to_reduce_frontal_hits.df5bcb1d": {
+    "en": "Raise your sword guard to reduce frontal hits.",
+    "t": "검으로 가드를 올려 정면 공격을 줄이세요."
+  },
+  "ui.raw.rampage.d6ab0e9b": {
+    "en": "RAMPAGE!",
+    "t": "광란!"
+  },
+  "ui.raw.random_color.11768a69": {
+    "en": "RANDOM COLOR",
+    "t": "랜덤 색"
+  },
+  "ui.raw.randomize.caea225c": {
+    "en": "RANDOMIZE",
+    "t": "무작위"
+  },
+  "ui.raw.rank_0.b4c0a54": {
+    "en": "RANK #{0}",
+    "t": "랭크 #{0}"
+  },
+  "ui.raw.rank_reached.6c3a5f59": {
+    "en": "RANK REACHED",
+    "t": "최대 랭크 도달"
+  },
+  "ui.raw.rank_sync.f5901d5a": {
+    "en": "RANK SYNC",
+    "t": "랭크 동기화"
+  },
+  "ui.raw.rank_up.7e173313": {
+    "en": "RANK UP!",
+    "t": "순위를 높이세요!"
+  },
+  "ui.raw.ranks.b73ee4dc": {
+    "en": "RANKS",
+    "t": "랭크"
+  },
+  "ui.raw.rarity.b1596d4a": {
+    "en": "RARITY",
+    "t": "희귀도"
+  },
+  "ui.raw.rate.abd56ca7": {
+    "en": "RATE",
+    "t": "속도"
+  },
+  "ui.raw.rating.95487d10": {
+    "en": "RATING",
+    "t": "평가"
+  },
+  "ui.raw.reach_level_0.d6a94e2c": {
+    "en": "REACH LEVEL {0}",
+    "t": "레벨 {0} 달성"
+  },
+  "ui.raw.reach_level_0_to_prestige_youre_at_1.58bea6cc": {
+    "en": "Reach level {0} to prestige (you're at {1}).",
+    "t": "프레스티지하려면 레벨 {0}에 도달하세요 (현재 {1})."
+  },
+  "ui.raw.reach_the_prestige_rank_to_unlock_the_reward.600d36b1": {
+    "en": "Reach the prestige rank to unlock the reward.",
+    "t": "프레스티지 랭크에 도달하여 보상을 잠금 해제하세요."
+  },
+  "ui.raw.ready.3022c9c5": {
+    "en": "✓ READY",
+    "t": "✓ 준비 완료"
+  },
+  "ui.raw.ready.cdda2cd4": {
+    "en": "READY",
+    "t": "준비 완료"
+  },
+  "ui.raw.ready_to_claim.e13c4f21": {
+    "en": "READY TO CLAIM",
+    "t": "수령 준비 완료"
+  },
+  "ui.raw.ready_up.d6010061": {
+    "en": "READY UP",
+    "t": "준비 완료 UP"
+  },
+  "ui.raw.recent.e87f4c5e": {
+    "en": "RECENT",
+    "t": "최근의"
+  },
+  "ui.raw.recommended.543a0e8c": {
+    "en": "RECOMMENDED",
+    "t": "추천"
+  },
+  "ui.raw.recon.b4955c94": {
+    "en": "RECON",
+    "t": "정찰"
+  },
+  "ui.raw.reconnect_your_controller_to_continue.32ee50f1": {
+    "en": "Reconnect your controller to continue",
+    "t": "계속하려면 컨트롤러를 다시 연결하세요."
+  },
+  "ui.raw.reconnecting.23145faa": {
+    "en": "RECONNECTING",
+    "t": "재연결 중"
+  },
+  "ui.raw.record_0_assists_across_all_modes.c970c5e2": {
+    "en": "Record {0} assists across all modes.",
+    "t": "모든 모드에서 어시스트 {0}회를 기록하세요."
+  },
+  "ui.raw.record_1_assist_across_all_modes.521bfe6": {
+    "en": "Record 1 assist across all modes.",
+    "t": "모든 모드에서 1 어시스트를 기록합니다."
+  },
+  "ui.raw.recruiting.2018e51f": {
+    "en": "Recruiting",
+    "t": "모집 중"
+  },
+  "ui.raw.recruiting.2bfe14bf": {
+    "en": "RECRUITING",
+    "t": "모집 중"
+  },
+  "ui.raw.red.83ce97fc": {
+    "en": "RED",
+    "t": "레드"
+  },
+  "ui.raw.red.a37f187c": {
+    "en": "Red",
+    "t": "빨간색"
+  },
+  "ui.raw.red_caps.6bf56bd5": {
+    "en": "Red caps",
+    "t": "빨간 모자"
+  },
+  "ui.raw.redeem.df786e35": {
+    "en": "REDEEM",
+    "t": "사용"
+  },
+  "ui.raw.redeem_a_code.ea4393a3": {
+    "en": "Redeem a code",
+    "t": "코드 등록하기"
+  },
+  "ui.raw.refill.6c198db1": {
+    "en": "Refill",
+    "t": "리필"
+  },
+  "ui.raw.refresh.29cc0994": {
+    "en": "REFRESH",
+    "t": "전쟁터를 떠난 후 다시 입장할 수 없으며 전쟁터 포인트도 더 이상 획득할 수 없습니다. 확실히 떠나시겠습니까?"
+  },
+  "ui.raw.refresh.815aad4": {
+    "en": "Refresh",
+    "t": "새로 고침"
+  },
+  "ui.raw.refresh_now.5b9875e4": {
+    "en": "REFRESH NOW",
+    "t": "지금 새로고침"
+  },
+  "ui.raw.refunded.4360ca3e": {
+    "en": "Refunded",
+    "t": "환불 완료"
+  },
+  "ui.raw.region.492e789d": {
+    "en": "Region",
+    "t": "지역"
+  },
+  "ui.raw.region_chat_be_respectful.8bdccd5b": {
+    "en": "Region chat — be respectful.",
+    "t": "지역 채팅 — 서로 존중하세요."
+  },
+  "ui.raw.regular_matches_pick_this_loadout_at_spawn_battl.a8abfbda": {
+    "en": "Regular matches: pick this loadout at spawn.   ·   Battle Royale: call it in via a Loadout Drop.",
+    "t": "일반 매치: 스폰 시 이 로드아웃을 선택.   ·   배틀 로얄: 로드아웃 보급으로 호출."
+  },
+  "ui.raw.rejoining_the_match.f973845c": {
+    "en": "Rejoining the match…",
+    "t": "매치에 다시 참가 중…"
+  },
+  "ui.raw.remove.b9dbb73d": {
+    "en": "REMOVE",
+    "t": "삭제"
+  },
+  "ui.raw.remove_0.219d0a14": {
+    "en": "Remove {0}?",
+    "t": "{0}님을 삭제할까요?"
+  },
+  "ui.raw.remove_friend.1b6055cb": {
+    "en": "Remove friend",
+    "t": "친구 삭제"
+  },
+  "ui.raw.remove_node.49d4f767": {
+    "en": "REMOVE NODE",
+    "t": "노드 제거"
+  },
+  "ui.raw.removing_friend.92911a0c": {
+    "en": "Removing friend...",
+    "t": "친구 삭제 중..."
+  },
+  "ui.raw.rename.203bf453": {
+    "en": "RENAME",
+    "t": "이름 변경"
+  },
+  "ui.raw.rename_loadout.9c70b45f": {
+    "en": "RENAME LOADOUT",
+    "t": "LOADOUT 이름 바꾸기"
+  },
+  "ui.raw.replay_the_guided_tutorial.200a489b": {
+    "en": "Replay the guided tutorial",
+    "t": "가이드 튜토리얼 다시 보기"
+  },
+  "ui.raw.report.4681fa0b": {
+    "en": "Report",
+    "t": "신고"
+  },
+  "ui.raw.report_0.ba6a295": {
+    "en": "Report {0}",
+    "t": "{0}님 신고"
+  },
+  "ui.raw.report_0_for.df2210a0": {
+    "en": "Report {0} for:",
+    "t": "{0}님을 신고하는 사유:"
+  },
+  "ui.raw.report_a_bug.410cdb3a": {
+    "en": "Report a Bug",
+    "t": "버그 보고"
+  },
+  "ui.raw.report_a_player.986ad7a5": {
+    "en": "Report a Player",
+    "t": "플레이어 신고"
+  },
+  "ui.raw.report_failed_please_try_again.f9ea12f5": {
+    "en": "Report failed. Please try again.",
+    "t": "보고에 실패했습니다. 다시 시도하십시오."
+  },
+  "ui.raw.report_player.8398b21c": {
+    "en": "Report Player",
+    "t": "플레이어 신고"
+  },
+  "ui.raw.report_playername.70d361fb": {
+    "en": "Report {playerName}",
+    "t": "{playerName} 신고"
+  },
+  "ui.raw.report_submitted.7c567658": {
+    "en": "Report submitted.",
+    "t": "신고가 제출되었습니다."
+  },
+  "ui.raw.reports_are_reviewed_within_24h_thank_you_for_ke.ea3a5970": {
+    "en": "Reports are reviewed within 24h. Thank you for keeping matches fair.",
+    "t": "신고는 24시간 내 검토됩니다. 공정한 경기를 지켜 주셔서 감사합니다."
+  },
+  "ui.raw.reports_go_to_moderation_review_false_reporting_.4ea3a1a8": {
+    "en": "Reports go to moderation review. False reporting is itself against the rules.",
+    "t": "보고서는 중재 검토를 거치게 됩니다. 허위신고 자체가 규정 위반입니다."
+  },
+  "ui.raw.request_a_copy_of_my_data.491ff8b5": {
+    "en": "Request a copy of my data",
+    "t": "개인정보 사본 요청하기"
+  },
+  "ui.raw.request_account_deletion.b46c4955": {
+    "en": "REQUEST ACCOUNT DELETION",
+    "t": "계정 삭제 요청"
+  },
+  "ui.raw.request_account_deletion.e2b2ccf5": {
+    "en": "Request account deletion",
+    "t": "계정 삭제 요청"
+  },
+  "ui.raw.request_data.bcafdb96": {
+    "en": "REQUEST DATA",
+    "t": "데이터 요청"
+  },
+  "ui.raw.request_deletion.aed72550": {
+    "en": "REQUEST DELETION",
+    "t": "삭제 요청"
+  },
+  "ui.raw.request_sent.f874275c": {
+    "en": "request sent",
+    "t": "요청 전송됨"
+  },
+  "ui.raw.requests.340586f3": {
+    "en": "Requests",
+    "t": "요청"
+  },
+  "ui.raw.requires.68e4d675": {
+    "en": "Requires",
+    "t": "필요"
+  },
+  "ui.raw.requires.6f3d5e5d": {
+    "en": "Requires:",
+    "t": "필요:"
+  },
+  "ui.raw.reroll.a4d01f6b": {
+    "en": "REROLL",
+    "t": "다시 시작"
+  },
+  "ui.raw.reset.d76d520": {
+    "en": "RESET",
+    "t": "다시 놓기"
+  },
+  "ui.raw.reset_color.171d2e77": {
+    "en": "RESET COLOR",
+    "t": "색상 초기화"
+  },
+  "ui.raw.reset_settings.117a0856": {
+    "en": "RESET SETTINGS?",
+    "t": "설정을 초기화할까요?"
+  },
+  "ui.raw.reset_targets.bbf1160e": {
+    "en": "Reset targets",
+    "t": "목표 재설정"
+  },
+  "ui.raw.resets_every_day.576a5398": {
+    "en": "RESETS EVERY DAY",
+    "t": "매일 초기화"
+  },
+  "ui.raw.resets_every_day_earn_ryo_xp.2da2efe7": {
+    "en": "RESETS EVERY DAY · EARN RYO & XP",
+    "t": "매일 재설정됩니다. Ryo와 XP를 획득하세요"
+  },
+  "ui.raw.resets_in_7_days.de5a9280": {
+    "en": "RESETS IN 7 DAYS",
+    "t": "7일 후 초기화"
+  },
+  "ui.raw.resource.915138f5": {
+    "en": "RESOURCE",
+    "t": "자원"
+  },
+  "ui.raw.resource_0.a4da7842": {
+    "en": "RESOURCE · {0}",
+    "t": "리소스 · {0}"
+  },
+  "ui.raw.respawning.e1849d59": {
+    "en": "Respawning",
+    "t": "부활"
+  },
+  "ui.raw.restore_default_bindings.c2672722": {
+    "en": "Restore default bindings",
+    "t": "기본 바인딩 복원"
+  },
+  "ui.raw.restore_defaults.a4f11b45": {
+    "en": "RESTORE DEFAULTS",
+    "t": "기본값으로 복원"
+  },
+  "ui.raw.restore_gameplay_controls_video_audio_social_and.8f07cb59": {
+    "en": "Restore gameplay, controls, video, audio, social, and matchmaking preferences to defaults. Press DONE after reset to save them.",
+    "t": "게임플레이, 조작, 비디오, 오디오, 소셜, 매치메이킹 설정을 기본값으로 되돌립니다. 초기화 후 완료를 눌러 저장하세요."
+  },
+  "ui.raw.restyle_your_emblem.cd589dc2": {
+    "en": "RESTYLE YOUR EMBLEM",
+    "t": "엠블럼의 스타일을 바꿔보세요"
+  },
+  "ui.raw.resume.454d1d8a": {
+    "en": "Resume",
+    "t": "재개"
+  },
+  "ui.raw.ret.73ce7ecc": {
+    "en": "RET",
+    "t": "반환"
+  },
+  "ui.raw.retry.82457b59": {
+    "en": "RETRY",
+    "t": "다시 해 보다"
+  },
+  "ui.raw.return_0_flags_to_base_in_ctf.77b0cf92": {
+    "en": "Return {0} flags to base in CTF.",
+    "t": "CTF에서 깃발 {0}개를 기지로 반환하세요."
+  },
+  "ui.raw.return_1_flag_to_base_in_ctf.2c1f5df6": {
+    "en": "Return 1 flag to base in CTF.",
+    "t": "CTF에서 기본 플래그 1개를 반환합니다."
+  },
+  "ui.raw.returning_to_menu.b3322f99": {
+    "en": "Returning to menu…",
+    "t": "메뉴로 돌아가기..."
+  },
+  "ui.raw.returning_to_party.da915f6c": {
+    "en": "Returning to party...",
+    "t": "파티로 돌아가는 중..."
+  },
+  "ui.raw.returning_to_private_party.f5a8cca9": {
+    "en": "Returning to private party...",
+    "t": "프라이빗 파티로 돌아가는 중..."
+  },
+  "ui.raw.returns.37d3da44": {
+    "en": "RETURNS",
+    "t": "반환"
+  },
+  "ui.raw.revive_buyback.bc1a5932": {
+    "en": "REVIVE / BUYBACK",
+    "t": "부활 / 재구매"
+  },
+  "ui.raw.revive_squadmate.a5ff302f": {
+    "en": "REVIVE SQUADMATE",
+    "t": "분대원 부활"
+  },
+  "ui.raw.revives_buybacks.92576694": {
+    "en": "REVIVES / BUYBACKS",
+    "t": "부활 / 재구매"
+  },
+  "ui.raw.reward.ff857d9a": {
+    "en": "REWARD",
+    "t": "보상"
+  },
+  "ui.raw.reward_claimed_0_ryo.709a0d8b": {
+    "en": "Reward claimed — {0} RYO",
+    "t": "보상 수령 — {0} RYO"
+  },
+  "ui.raw.reward_failed.ba2a80ef": {
+    "en": "REWARD FAILED",
+    "t": "보상 실패"
+  },
+  "ui.raw.reward_failed.f08746f": {
+    "en": "Reward Failed",
+    "t": "보상 실패"
+  },
+  "ui.raw.rewarded_ads_are_not_available_in_this_portal.b3d13c58": {
+    "en": "Rewarded ads are not available in this portal.",
+    "t": "이 포털에서는 보상형 광고를 사용할 수 없습니다."
+  },
+  "ui.raw.rewarded_ads_are_unavailable_for_restricted_acco.97955df5": {
+    "en": "Rewarded ads are unavailable for restricted accounts.",
+    "t": "제한 계정은 보상형 광고를 사용할 수 없습니다."
+  },
+  "ui.raw.rewards_unavailable_check_your_connection.1bd69ec6": {
+    "en": "Rewards unavailable — check your connection.",
+    "t": "보상을 사용할 수 없습니다. 연결 상태를 확인하세요."
+  },
+  "ui.raw.right-click.dc826870": {
+    "en": "Right-click",
+    "t": "마우스 오른쪽 버튼을 클릭하세요."
+  },
+  "ui.raw.role.4d516719": {
+    "en": "ROLE",
+    "t": "역할"
+  },
+  "ui.raw.roll_dodge.f158ade8": {
+    "en": "ROLL / DODGE",
+    "t": "구르기 / 회피"
+  },
+  "ui.raw.roll_through_danger_this_costs_chakra_and_gives_.90adea65": {
+    "en": "Roll through danger. This costs chakra and gives brief i-frames.",
+    "t": "위험을 굴러서 피하세요. 차크라를 소모하고 짧은 무적 시간을 줍니다."
+  },
+  "ui.raw.roster.ed4ee802": {
+    "en": "ROSTER",
+    "t": "로스터"
+  },
+  "ui.raw.roster_full_-_starting.58006642": {
+    "en": "Roster full - starting...",
+    "t": "명단 가득 참 - 시작 중..."
+  },
+  "ui.raw.rotate.443e398a": {
+    "en": "ROTATE",
+    "t": "회전"
+  },
+  "ui.raw.rotation.21ac415f": {
+    "en": "rotation",
+    "t": "회전"
+  },
+  "ui.raw.rotation_changes_weekly_check_the_store.1ac6efe7": {
+    "en": "Rotation changes weekly — check the store.",
+    "t": "로테이션은 매주 바뀝니다 — 상점을 확인하세요."
+  },
+  "ui.raw.rules.3f846580": {
+    "en": "RULES",
+    "t": "규칙"
+  },
+  "ui.raw.run_around_the_dojo.ada77dbc": {
+    "en": "Run around the dojo.",
+    "t": "도장 주변을 뛰어보세요."
+  },
+  "ui.raw.ryo_already_doubled_for_this_match.fafea3c0": {
+    "en": "Ryo already doubled for this match.",
+    "t": "이 매치의 Ryo는 이미 두 배로 지급되었습니다."
+  },
+  "ui.raw.ryo_doubled_your_bonus_will_arrive_shortly.1a7eb265": {
+    "en": "Ryo doubled! Your bonus will arrive shortly.",
+    "t": "Ryo 두 배 완료! 보너스가 곧 도착합니다."
+  },
+  "ui.raw.ryo_is_earned_by_playing_and_stored_as_in-game_c.4b5c49ab": {
+    "en": "Ryo is earned by playing and stored as in-game currency. Shards are the premium currency — skins, bundles and faster economy. Prices are placeholders.",
+    "t": "료는 플레이를 통해 획득하고 게임 내 통화로 저장됩니다. 조각은 프리미엄 통화입니다 — 스킨, 번들 및 더 빠른 경제. 가격은 자리 표시자입니다."
+  },
+  "ui.raw.s.d60c1322": {
+    "en": "S",
+    "t": "에스"
+  },
+  "ui.raw.sale_-0.2b3b8d84": {
+    "en": "SALE -{0}%",
+    "t": "할인 -{0}%"
+  },
+  "ui.raw.save.ca52e188": {
+    "en": "SAVE",
+    "t": "저장"
+  },
+  "ui.raw.save_crest.51e72dd3": {
+    "en": "SAVE CREST",
+    "t": "문장 저장"
+  },
+  "ui.raw.save_loadout.c53e1118": {
+    "en": "SAVE LOADOUT",
+    "t": "로드아웃 저장"
+  },
+  "ui.raw.save_your_progress.df9e0582": {
+    "en": "SAVE YOUR PROGRESS",
+    "t": "진도율"
+  },
+  "ui.raw.saved.2795124d": {
+    "en": "Saved ✓",
+    "t": "저장됨 ✓"
+  },
+  "ui.raw.saves.99699181": {
+    "en": "Saves",
+    "t": "저장 목록"
+  },
+  "ui.raw.saving.74119e7f": {
+    "en": "Saving…",
+    "t": "저장 중…"
+  },
+  "ui.raw.saving_crest.998b287e": {
+    "en": "Saving crest…",
+    "t": "문장 저장 중..."
+  },
+  "ui.raw.saving_selected_class.7f5d0846": {
+    "en": "Saving selected class...",
+    "t": "선택한 수업을 저장하는 중..."
+  },
+  "ui.raw.scavenge.663982cb": {
+    "en": "SCAVENGE",
+    "t": "청소 동물"
+  },
+  "ui.raw.scavenge_cache.a2455281": {
+    "en": "SCAVENGE CACHE",
+    "t": "스캐빈지 캐시"
+  },
+  "ui.raw.scavenge_loot_cache.43469f59": {
+    "en": "SCAVENGE LOOT CACHE",
+    "t": "스캐빈지 전리품 캐시"
+  },
+  "ui.raw.score.75839df5": {
+    "en": "SCORE",
+    "t": "점수"
+  },
+  "ui.raw.score_0_flag_captures_in_ctf.53ee4b0": {
+    "en": "Score {0} flag captures in CTF.",
+    "t": "CTF에서 깃발 {0}개를 탈취하세요."
+  },
+  "ui.raw.score_1_flag_capture_in_ctf.e1b4ac18": {
+    "en": "Score 1 flag capture in CTF.",
+    "t": "CTF에서 깃발 캡처 점수 1점."
+  },
+  "ui.raw.scoreboard.2d5caffb": {
+    "en": "SCOREBOARD",
+    "t": "점수판"
+  },
+  "ui.raw.scoreboard.47de571b": {
+    "en": "Scoreboard",
+    "t": "점수판"
+  },
+  "ui.raw.scouting_the_clans.1835551": {
+    "en": "Scouting the clans…",
+    "t": "클랜 정찰 중…"
+  },
+  "ui.raw.seal_5_d-pad_up.95a9d05b": {
+    "en": "Seal 5 / D-pad Up",
+    "t": "씰 5/D-패드 위로"
+  },
+  "ui.raw.seal_input_order.5d4f2f04": {
+    "en": "SEAL INPUT ORDER",
+    "t": "씰 입력 순서"
+  },
+  "ui.raw.seal_recipes_keys_1-5.9d4d00cb": {
+    "en": "SEAL RECIPES / KEYS 1-5",
+    "t": "씰 레시피/키 1-5"
+  },
+  "ui.raw.search.36d11e29": {
+    "en": "SEARCH",
+    "t": "검색"
+  },
+  "ui.raw.search.c646a2c9": {
+    "en": "Search",
+    "t": "검색"
+  },
+  "ui.raw.search_0.9cd18236": {
+    "en": "SEARCH · {0}",
+    "t": "검색 · {0}"
+  },
+  "ui.raw.search_failed_check_your_connection_and_try_agai.35eb137f": {
+    "en": "Search failed — check your connection and try again.",
+    "t": "검색에 실패했습니다. 연결을 확인하고 다시 시도하세요."
+  },
+  "ui.raw.search_open_clans_or_create_your_own.c7c22252": {
+    "en": "Search open clans or create your own.",
+    "t": "공개 클랜을 찾거나 직접 만드세요."
+  },
+  "ui.raw.search_results.889e0303": {
+    "en": "SEARCH RESULTS",
+    "t": "검색결과"
+  },
+  "ui.raw.search_results_0.9748a140": {
+    "en": "SEARCH RESULTS · {0}",
+    "t": "검색 결과 · {0}"
+  },
+  "ui.raw.search_unavailable_check_your_connection.cac87e30": {
+    "en": "Search unavailable — check your connection.",
+    "t": "검색할 수 없습니다. 연결 상태를 확인하세요."
+  },
+  "ui.raw.searching.2713de23": {
+    "en": "Searching…",
+    "t": "검색중..."
+  },
+  "ui.raw.searching.a889b573": {
+    "en": "Searching...",
+    "t": "검색 중..."
+  },
+  "ui.raw.searching_clans.c275d168": {
+    "en": "Searching clans...",
+    "t": "클랜 검색 중..."
+  },
+  "ui.raw.searching_for_0.a9364888": {
+    "en": "Searching for {0}...",
+    "t": "{0} 검색 중..."
+  },
+  "ui.raw.season_sync_unavailable.c4fe4b75": {
+    "en": "Season sync unavailable",
+    "t": "시즌 동기화 불가"
+  },
+  "ui.raw.season_xp.3842b2c0": {
+    "en": "season XP",
+    "t": "시즌 XP"
+  },
+  "ui.raw.secure_your_progress_with_an_email.d529cfd9": {
+    "en": "Secure your progress with an email",
+    "t": "이메일로 진행 상황을 보호하세요"
+  },
+  "ui.raw.select.b4293aad": {
+    "en": "SELECT",
+    "t": "선택"
+  },
+  "ui.raw.select_a_node_to_see_its_bonus_prerequisites_and.a4f08128": {
+    "en": "Select a node to see its bonus, prerequisites and unlock state.",
+    "t": "노드를 선택하여 보너스, 전제 조건 및 잠금 해제 상태를 확인하세요."
+  },
+  "ui.raw.select_a_trinket_slot_in_the_center_to_see_the_p.a6f2c4fb": {
+    "en": "Select a trinket slot in the center to see the perks available for it.",
+    "t": "가운데의 트링켓 슬롯을 선택하면 사용 가능한 혜택이 표시됩니다."
+  },
+  "ui.raw.select_an_item.872c05a3": {
+    "en": "SELECT AN ITEM",
+    "t": "아이템 선택"
+  },
+  "ui.raw.select_loadout.42e73321": {
+    "en": "SELECT LOADOUT",
+    "t": "LOADOUT 선택"
+  },
+  "ui.raw.select_mode.3858d710": {
+    "en": "SELECT MODE",
+    "t": "모드 선택"
+  },
+  "ui.raw.select_your_clan_first.20412268": {
+    "en": "Select your clan first.",
+    "t": "먼저 가족을 선택하세요."
+  },
+  "ui.raw.selected.b4cc2434": {
+    "en": "SELECTED",
+    "t": "선택됨"
+  },
+  "ui.raw.selected_0.30f4e740": {
+    "en": "Selected: {0}",
+    "t": "선택됨: {0}"
+  },
+  "ui.raw.self-filling_vault.4f2ad7d9": {
+    "en": "SELF-FILLING VAULT",
+    "t": "셀프 필링 금고"
+  },
+  "ui.raw.self_revive.7004b300": {
+    "en": "SELF REVIVE",
+    "t": "자가 부활"
+  },
+  "ui.raw.self_revive_ready.aab404b7": {
+    "en": "SELF REVIVE READY",
+    "t": "자가 부활 준비 완료"
+  },
+  "ui.raw.send.b051ce6f": {
+    "en": "SEND",
+    "t": "보내기"
+  },
+  "ui.raw.send_feedback_or_report_a_bug.cf069bb6": {
+    "en": "Send feedback or report a bug",
+    "t": "피드백 보내기 또는 버그 신고"
+  },
+  "ui.raw.send_friend_request.4aaeb700": {
+    "en": "SEND FRIEND REQUEST",
+    "t": "친구 요청 보내기"
+  },
+  "ui.raw.send_friend_request.719d5c00": {
+    "en": "Send friend request",
+    "t": "친구 요청 보내기"
+  },
+  "ui.raw.send_friend_request.7afc9500": {
+    "en": "Send Friend Request",
+    "t": "친구 요청 보내기"
+  },
+  "ui.raw.send_message.d97db31c": {
+    "en": "Send message",
+    "t": "메시지 전송"
+  },
+  "ui.raw.sending.967aa5dd": {
+    "en": "Sending…",
+    "t": "보내는 중…"
+  },
+  "ui.raw.sending_friend_request.bfbac488": {
+    "en": "Sending friend request...",
+    "t": "친구 요청 보내는 중..."
+  },
+  "ui.raw.sending_invite.c084bf54": {
+    "en": "Sending invite...",
+    "t": "초대장 보내는 중..."
+  },
+  "ui.raw.sending_message.2f3e7200": {
+    "en": "Sending message...",
+    "t": "메시지 전송 중..."
+  },
+  "ui.raw.sending_reset_email.42131cb4": {
+    "en": "Sending reset email…",
+    "t": "재설정 이메일 전송 중…"
+  },
+  "ui.raw.sensitivity.1cb79ac": {
+    "en": "Sensitivity",
+    "t": "감도"
+  },
+  "ui.raw.sent.e28dfb9f": {
+    "en": "Sent",
+    "t": "보냄"
+  },
+  "ui.raw.sent_you_a_request.560bbc72": {
+    "en": "sent you a request",
+    "t": "요청을 보냈습니다"
+  },
+  "ui.raw.servers_offline.fa81e104": {
+    "en": "SERVERS OFFLINE",
+    "t": "오프라인 서버"
+  },
+  "ui.raw.session.b4004d7": {
+    "en": "SESSION",
+    "t": "세션"
+  },
+  "ui.raw.settings.4b058728": {
+    "en": "Settings",
+    "t": "설정"
+  },
+  "ui.raw.settings.611eac08": {
+    "en": "SETTINGS",
+    "t": "설정"
+  },
+  "ui.raw.settlement_sync_pending.f26a3726": {
+    "en": "SETTLEMENT SYNC PENDING",
+    "t": "정산 동기화 보류 중"
+  },
+  "ui.raw.sfx.52f943dc": {
+    "en": "SFX",
+    "t": "특수효과"
+  },
+  "ui.raw.shadow_techniques.731c25c8": {
+    "en": "SHADOW TECHNIQUES",
+    "t": "섀도우 기술"
+  },
+  "ui.raw.shard_packs_will_be_purchasable_in_a_future_upda.30f9c2b0": {
+    "en": "Shard packs will be purchasable in a future update. Stay tuned!",
+    "t": "칩 팩은 향후 업데이트에서 구매할 수 있습니다. 기대해주세요!"
+  },
+  "ui.raw.shard_purchase_is_still_processing_wallet_will_u.ffa7176d": {
+    "en": "Shard purchase is still processing. Wallet will update after payment completes.",
+    "t": "샤드 구매가 아직 처리 중입니다. 결제가 완료되면 지갑이 업데이트됩니다."
+  },
+  "ui.raw.shard_purchase_started_0n01.1c20de2": {
+    "en": "Shard purchase started: {0:N0}{1}.",
+    "t": "파편 구매 시작: {0:N0}{1}."
+  },
+  "ui.raw.shard_purchase_started_0n01_your_balance_updates.134ef783": {
+    "en": "Shard purchase started: {0:N0}{1}. Your balance updates after payment completes.",
+    "t": "파편 구매 시작: {0:N0}{1}. 결제가 완료되면 잔액이 업데이트됩니다."
+  },
+  "ui.raw.shard_purchases_are_turned_off_for_age-restricte.147dc40f": {
+    "en": "Shard purchases are turned off for age-restricted accounts. This is an account setting, not a payment problem.",
+    "t": "나이 제한 계정의 경우 샤드 구매가 꺼져 있습니다. 결제 문제가 아닌 계정 설정입니다."
+  },
+  "ui.raw.shard_purchases_are_unavailable_for_restricted_a.5468b32f": {
+    "en": "Shard purchases are unavailable for restricted accounts.",
+    "t": "제한된 계정에서는 샤드를 구매할 수 없습니다."
+  },
+  "ui.raw.shards.36bb6868": {
+    "en": "SHARDS",
+    "t": "샤드"
+  },
+  "ui.raw.shards.da0de2c8": {
+    "en": "Shards",
+    "t": "조각"
+  },
+  "ui.raw.share_anonymous_analytics.2d72f0dd": {
+    "en": "Share Anonymous Analytics",
+    "t": "익명 분석 공유"
+  },
+  "ui.raw.shield.798a26d0": {
+    "en": "Shield",
+    "t": "방패"
+  },
+  "ui.raw.shield.d1208570": {
+    "en": "SHIELD",
+    "t": "방어막"
+  },
+  "ui.raw.shift_l3.78b1bcc3": {
+    "en": "Shift / L3",
+    "t": "시프트 / L3"
+  },
+  "ui.raw.shinobi-0000.a440636a": {
+    "en": "Shinobi-0000",
+    "t": "Shinobi-0000"
+  },
+  "ui.raw.shinobi.6f5aff69": {
+    "en": "♂ SHINOBI",
+    "t": "♂ 시노비"
+  },
+  "ui.raw.shinobi_clans.117e1286": {
+    "en": "SHINOBI CLANS",
+    "t": "시노비 일족"
+  },
+  "ui.raw.shinobi_clans.2d71cfc6": {
+    "en": "Shinobi Clans",
+    "t": "시노비 가문"
+  },
+  "ui.raw.show_damage_numbers.a1e52797": {
+    "en": "Show Damage Numbers",
+    "t": "데미지 숫자 표시"
+  },
+  "ui.raw.show_fps_counter.b1a4e267": {
+    "en": "Show FPS Counter",
+    "t": "FPS 카운터 표시"
+  },
+  "ui.raw.show_kill_feed.c71bc318": {
+    "en": "Show Kill Feed",
+    "t": "킬 피드 표시"
+  },
+  "ui.raw.show_ping.d4fb18c": {
+    "en": "Show Ping",
+    "t": "핑 표시"
+  },
+  "ui.raw.show_ping_meter.90b542cd": {
+    "en": "Show Ping Meter",
+    "t": "핑 미터 표시"
+  },
+  "ui.raw.shrine.676471ba": {
+    "en": "SHRINE",
+    "t": "신단"
+  },
+  "ui.raw.shuriken.3490aa66": {
+    "en": "SHURIKEN",
+    "t": "수리검"
+  },
+  "ui.raw.shuriken.b4e03706": {
+    "en": "Shuriken",
+    "t": "수리검"
+  },
+  "ui.raw.shuriken_thrown.b111e8e4": {
+    "en": "SHURIKEN THROWN",
+    "t": "수리검 투척"
+  },
+  "ui.raw.sign_in.cdb7f9c3": {
+    "en": "SIGN IN",
+    "t": "로그인"
+  },
+  "ui.raw.sign_in_to_invite_friends.118a3e16": {
+    "en": "Sign in to invite friends.",
+    "t": "친구를 초대하려면 로그인하세요."
+  },
+  "ui.raw.sign_in_to_play.c875767a": {
+    "en": "SIGN IN TO PLAY",
+    "t": "로그인 TO PLAY"
+  },
+  "ui.raw.sign_out.2ca65cdd": {
+    "en": "SIGN OUT?",
+    "t": "로그아웃?"
+  },
+  "ui.raw.sign_out.9110edf0": {
+    "en": "SIGN OUT",
+    "t": "로그아웃"
+  },
+  "ui.raw.sign_out_of_this_account.469e4660": {
+    "en": "Sign out of this account",
+    "t": "이 계정에서 로그아웃하세요"
+  },
+  "ui.raw.sign_up.c3e986d1": {
+    "en": "SIGN UP",
+    "t": "가입"
+  },
+  "ui.raw.signed_out.f7c918a1": {
+    "en": "SIGNED OUT",
+    "t": "로그 아웃"
+  },
+  "ui.raw.signing_in.1a982eaf": {
+    "en": "Signing in…",
+    "t": "로그인 중…"
+  },
+  "ui.raw.signing_in.a49e0c13": {
+    "en": "SIGNING IN",
+    "t": "로그인"
+  },
+  "ui.raw.signing_in_as_guest.3c85d171": {
+    "en": "Signing in as guest…",
+    "t": "게스트로 로그인 중…"
+  },
+  "ui.raw.signing_in_with_0.c5bda27f": {
+    "en": "Signing in with {0}…",
+    "t": "{0}(으)로 로그인 중…"
+  },
+  "ui.raw.signing_in_with_discord.a8415709": {
+    "en": "Signing in with Discord…",
+    "t": "Discord(으)로 로그인 중…"
+  },
+  "ui.raw.sil.610aa307": {
+    "en": "SIL",
+    "t": "SIL"
+  },
+  "ui.raw.six_perk_slots_tap_a_slot_to_choose_its_trinket_.fd6c06e7": {
+    "en": "Six perk slots — tap a slot to choose its trinket on the right.",
+    "t": "여섯 가지 혜택 슬롯 — 슬롯을 눌러 오른쪽 트링켓을 선택하세요."
+  },
+  "ui.raw.skin_tone.585a4108": {
+    "en": "SKIN TONE",
+    "t": "피부색"
+  },
+  "ui.raw.skip.7ebdb0c2": {
+    "en": "SKIP",
+    "t": "건너뛰다"
+  },
+  "ui.raw.skip.85ab35b4": {
+    "en": "SKIP ›",
+    "t": "넘기기"
+  },
+  "ui.raw.sky_dragon_drop_loot_contracts_buy_shrines.8d379bc5": {
+    "en": "Sky Dragon drop, loot, contracts, buy shrines.",
+    "t": "스카이 드래곤 강하, 전리품, 계약, 구매 사당."
+  },
+  "ui.raw.slot.ae854d31": {
+    "en": "SLOT",
+    "t": "슬롯"
+  },
+  "ui.raw.slot_0_1.7c075281": {
+    "en": "SLOT {0} · {1}",
+    "t": "슬롯 {0} · {1}"
+  },
+  "ui.raw.snow.81d67b32": {
+    "en": "SNOW",
+    "t": "설원"
+  },
+  "ui.raw.social.91367812": {
+    "en": "SOCIAL",
+    "t": "소셜"
+  },
+  "ui.raw.social.f90050f2": {
+    "en": "Social",
+    "t": "소셜"
+  },
+  "ui.raw.social_chat.3a9c7966": {
+    "en": "Social & Chat",
+    "t": "소셜 및 채팅"
+  },
+  "ui.raw.solo.e6b51b8a": {
+    "en": "SOLO",
+    "t": "솔로"
+  },
+  "ui.raw.solo_no_pressure.eecfd0cd": {
+    "en": "Solo · No Pressure",
+    "t": "솔로 · 부담 없이"
+  },
+  "ui.raw.solo_unlimited.d39d46cc": {
+    "en": "Solo · unlimited",
+    "t": "솔로 · 무제한"
+  },
+  "ui.raw.solos.81ad69b": {
+    "en": "SOLOS",
+    "t": "솔로"
+  },
+  "ui.raw.sort.17f2c11": {
+    "en": "SORT",
+    "t": "종류"
+  },
+  "ui.raw.sound_effects.f9a09ec2": {
+    "en": "Sound Effects",
+    "t": "음향 효과"
+  },
+  "ui.raw.space_a.fdd35f43": {
+    "en": "Space / A",
+    "t": "공간 / A"
+  },
+  "ui.raw.spectating.69da349d": {
+    "en": "SPECTATING",
+    "t": "관전 중"
+  },
+  "ui.raw.spend_5_jutsu_in_a_match.17258c3c": {
+    "en": "Spend 5 jutsu in a match",
+    "t": "한 경기에서 5개의 jutsu를 사용하세요."
+  },
+  "ui.raw.sprint.52665e55": {
+    "en": "SPRINT",
+    "t": "질주"
+  },
+  "ui.raw.sprint.e943dc75": {
+    "en": "Sprint",
+    "t": "달리기"
+  },
+  "ui.raw.sprint_into_a_wall_to_wall-run_or_dash_to_close_.a8b48bea": {
+    "en": "Sprint into a wall to WALL-RUN, or DASH to close distance.",
+    "t": "벽을 향해 달리면 WALL-RUN, DASH로 거리를 좁힐 수 있습니다."
+  },
+  "ui.raw.squad.bd8af791": {
+    "en": "SQUAD",
+    "t": "분대"
+  },
+  "ui.raw.squad.fb7afd51": {
+    "en": "Squad",
+    "t": "분대"
+  },
+  "ui.raw.squad_0.fed55acf": {
+    "en": "SQUAD {0}",
+    "t": "분대 {0}"
+  },
+  "ui.raw.squad_ranking.a0212d7": {
+    "en": "SQUAD RANKING",
+    "t": "스쿼드 랭킹"
+  },
+  "ui.raw.squad_saves.1cb4b8d7": {
+    "en": "Squad Saves",
+    "t": "분대 구출"
+  },
+  "ui.raw.squad_spectate.d06d3540": {
+    "en": "SQUAD SPECTATE",
+    "t": "분대 관전"
+  },
+  "ui.raw.squads.23c40666": {
+    "en": "SQUADS",
+    "t": "분대"
+  },
+  "ui.raw.squads_last_alive.ba8547d4": {
+    "en": "Squads · Last Alive",
+    "t": "분대 · 최후의 생존"
+  },
+  "ui.raw.standby_roster.db5d7c65": {
+    "en": "Standby roster",
+    "t": "대기 명단"
+  },
+  "ui.raw.standings.f1866e92": {
+    "en": "STANDINGS",
+    "t": "순위"
+  },
+  "ui.raw.start.ae8097f": {
+    "en": "Start",
+    "t": "시작"
+  },
+  "ui.raw.start.d94a63f": {
+    "en": "START",
+    "t": "시작"
+  },
+  "ui.raw.start_tutorial.5ecea227": {
+    "en": "START TUTORIAL",
+    "t": "튜토리얼 시작"
+  },
+  "ui.raw.starting.15c5788d": {
+    "en": "Starting…",
+    "t": "시작 중…"
+  },
+  "ui.raw.starting_in_0.7ef3ab4c": {
+    "en": "Starting in {0}…",
+    "t": "{0} 후 시작…"
+  },
+  "ui.raw.starting_match_get_ready.df539e8": {
+    "en": "Starting match… get ready!",
+    "t": "경기 시작… 준비하세요!"
+  },
+  "ui.raw.status.5ef20f": {
+    "en": "Status",
+    "t": "상태"
+  },
+  "ui.raw.stay.38d5320": {
+    "en": "STAY",
+    "t": "머물기"
+  },
+  "ui.raw.stay_mobile_-_a_moving_target_is_harder_to_hit.cb0edb49": {
+    "en": "Stay mobile - a moving target is harder to hit.",
+    "t": "이동성을 유지하세요 - 움직이는 표적을 맞추기가 더 어렵습니다."
+  },
+  "ui.raw.steal_the_enemy_banner_and_run_it_home_push_toge.82da9756": {
+    "en": "Steal the enemy banner and run it home — push together or get picked apart.",
+    "t": "적의 깃발을 빼앗아 본진으로 가져오세요 — 함께 밀어붙이지 않으면 각개격파당합니다."
+  },
+  "ui.raw.steal_the_flag_and_return_it_home.dfaa472e": {
+    "en": "Steal the flag and return it home.",
+    "t": "깃발을 훔쳐서 집으로 돌려보내세요."
+  },
+  "ui.raw.step.c4977d4f": {
+    "en": "STEP",
+    "t": "단계"
+  },
+  "ui.raw.step_1_of_1_charter_your_clan.5c0c06cd": {
+    "en": "STEP 1 OF 1 · CHARTER YOUR CLAN",
+    "t": "1/1단계 · 클랜 전세 내기"
+  },
+  "ui.raw.still_couldnt_reach_the_main_menu_tap_continue_t.3bdf6b0b": {
+    "en": "Still couldn't reach the main menu — tap CONTINUE to try again.",
+    "t": "여전히 메인 메뉴에 연결할 수 없습니다. 다시 시도하려면 '계속' 을 누르세요."
+  },
+  "ui.raw.stop_searching_for_a_match_and_return_to_the_lob.ae141889": {
+    "en": "Stop searching for a match and return to the lobby.",
+    "t": "매치 검색을 중단하고 로비로 돌아갑니다."
+  },
+  "ui.raw.stop_the_match_and_return_to_the_menu.c2c15935": {
+    "en": "Stop the match and return to the menu.",
+    "t": "매칭을 중지하고 메뉴로 돌아갑니다."
+  },
+  "ui.raw.stop_waiting_for_the_roster_to_fill_and_return_t.8a25fe15": {
+    "en": "Stop waiting for the roster to fill and return to the menu.",
+    "t": "명단이 채워지고 메뉴로 돌아갈 때까지 기다리지 마세요."
+  },
+  "ui.raw.store.70515d8e": {
+    "en": "STORE",
+    "t": "상점"
+  },
+  "ui.raw.store_coming_soon.6f49a63c": {
+    "en": "Store Coming Soon",
+    "t": "상점 곧 출시"
+  },
+  "ui.raw.stun.1abf1421": {
+    "en": "STUN",
+    "t": "스턴"
+  },
+  "ui.raw.sub.1f285035": {
+    "en": "SUB",
+    "t": "서브"
+  },
+  "ui.raw.submit_report.35fdc821": {
+    "en": "SUBMIT REPORT",
+    "t": "신고 제출"
+  },
+  "ui.raw.substitute.9a5e74d1": {
+    "en": "Substitute",
+    "t": "대체"
+  },
+  "ui.raw.success.6d8303b0": {
+    "en": "Success",
+    "t": "성공"
+  },
+  "ui.raw.success_your_0n0_shards1_are_being_added_to_your.31931ebd": {
+    "en": "Success! Your {0:N0} Shards{1} are being added to your balance now.",
+    "t": "성공! 현재 {0: N0} 칩 {1} 이 (가) 잔액에 추가되고 있습니다."
+  },
+  "ui.raw.sudden_death.cc497d0c": {
+    "en": "SUDDEN DEATH",
+    "t": "서든 데스"
+  },
+  "ui.raw.summoning.f7b04d06": {
+    "en": "Summoning",
+    "t": "소환"
+  },
+  "ui.raw.support.77253288": {
+    "en": "SUPPORT",
+    "t": "지원"
+  },
+  "ui.raw.support_code_0.719aa16b": {
+    "en": "Support code: {0}",
+    "t": "지원 코드: {0}"
+  },
+  "ui.raw.survival.b8852faf": {
+    "en": "SURVIVAL",
+    "t": "활착"
+  },
+  "ui.raw.swap.a2df200e": {
+    "en": "SWAP",
+    "t": "교체"
+  },
+  "ui.raw.swap_weapon.3a5d3e6a": {
+    "en": "Swap Weapon",
+    "t": "무기 교환"
+  },
+  "ui.raw.swap_weapon.6222cfea": {
+    "en": "SWAP WEAPON",
+    "t": "무기 교체"
+  },
+  "ui.raw.switch.36e504b1": {
+    "en": "SWITCH",
+    "t": "스위치"
+  },
+  "ui.raw.switch_account.71dac6db": {
+    "en": "SWITCH ACCOUNT?",
+    "t": "계정 변경"
+  },
+  "ui.raw.switching_to_label.525953be": {
+    "en": "Switching to {label}...",
+    "t": "{label}(으)로 전환 중..."
+  },
+  "ui.raw.sword_guard_can_deflect_throwables_your_own_thro.193adbee": {
+    "en": "Sword guard can deflect throwables. Your own throwables can also clash with incoming blades.",
+    "t": "검 가드로 투척 무기를 쳐낼 수 있습니다. 내 투척 무기도 날아오는 칼날과 상쇄될 수 있습니다."
+  },
+  "ui.raw.symmetric_combat_arena_clean_lanes_fast_rotation.4326d55c": {
+    "en": "Symmetric combat arena. Clean lanes, fast rotations, hard cover.",
+    "t": "대칭 전투 경기장. 깔끔한 차선, 빠른 회전, 하드 커버."
+  },
+  "ui.raw.tab.fb8358ec": {
+    "en": "Tab",
+    "t": "탭"
+  },
+  "ui.raw.tactical.51574b74": {
+    "en": "Tactical",
+    "t": "전술"
+  },
+  "ui.raw.tactical_arena_combat.9ccbbccd": {
+    "en": "TACTICAL ARENA COMBAT",
+    "t": "전술 경기장 전투"
+  },
+  "ui.raw.tactical_map.a27941c2": {
+    "en": "TACTICAL MAP",
+    "t": "전술 지도"
+  },
+  "ui.raw.tag.2a93930d": {
+    "en": "[TAG]",
+    "t": "태그"
+  },
+  "ui.raw.tag_2-5_letters_or_numbers.c412c555": {
+    "en": "Tag 2-5 letters or numbers.",
+    "t": "태그는 2-5자의 문자 또는 숫자입니다."
+  },
+  "ui.raw.tag_must_be_2-5_letters_or_numbers.879b73a7": {
+    "en": "Tag must be 2-5 letters or numbers.",
+    "t": "태그는 2-5개의 문자 또는 숫자여야 합니다."
+  },
+  "ui.raw.taijutsu.135805b8": {
+    "en": "TAIJUTSU",
+    "t": "체술"
+  },
+  "ui.raw.taijutsu_passive_tree.b633145e": {
+    "en": "TAIJUTSU  (passive tree)",
+    "t": "체술  (패시브 트리)"
+  },
+  "ui.raw.taking_longer_than_expected.4d030227": {
+    "en": "Taking longer than expected…",
+    "t": "예상보다 오래 걸림..."
+  },
+  "ui.raw.talk.d9adb08f": {
+    "en": "TALK",
+    "t": "대화"
+  },
+  "ui.raw.tanky_frontline_shields_and_sustain_over_speed.a82eeb6a": {
+    "en": "Tanky frontline. Shields and sustain over speed.",
+    "t": "탱커형 전위. 속도보다 방패와 유지력."
+  },
+  "ui.raw.tap_0.49d11238": {
+    "en": "Tap {0}",
+    "t": "{0}을 탭하세요."
+  },
+  "ui.raw.tap_dash.9b39c03e": {
+    "en": "Tap DASH",
+    "t": "DASH를 탭하세요."
+  },
+  "ui.raw.tap_fire.f9d2fa5a": {
+    "en": "Tap FIRE",
+    "t": "FIRE을 탭하세요."
+  },
+  "ui.raw.tap_fire_or_melee.6d90c43f": {
+    "en": "Tap FIRE or MELEE",
+    "t": "FIRE 또는 MELEE를 탭하세요."
+  },
+  "ui.raw.tap_jump.e05cf08e": {
+    "en": "Tap JUMP",
+    "t": "JUMP을 탭하세요."
+  },
+  "ui.raw.tap_jutsu.fe07fe5": {
+    "en": "Tap JUTSU",
+    "t": "JUTSU을 탭하세요."
+  },
+  "ui.raw.tap_lmb_or_right-click.73d33045": {
+    "en": "Tap LMB or right-click",
+    "t": "LMB를 탭하거나 우클릭하세요."
+  },
+  "ui.raw.tap_lt.560e7e5e": {
+    "en": "Tap LT",
+    "t": "LT를 탭하세요"
+  },
+  "ui.raw.tap_melee.56bd80be": {
+    "en": "Tap MELEE",
+    "t": "MELEE을 탭하세요."
+  },
+  "ui.raw.tap_quick_dash.c056c517": {
+    "en": "Tap QUICK DASH",
+    "t": "QUICK DASH를 탭하세요."
+  },
+  "ui.raw.tap_rt_or_lt.cc15a17": {
+    "en": "Tap RT or LT",
+    "t": "RT 또는 LT를 탭하세요."
+  },
+  "ui.raw.tap_swap.2d906ee1": {
+    "en": "Tap SWAP",
+    "t": "SWAP을 탭하세요."
+  },
+  "ui.raw.tap_to_continue.abf5f7c0": {
+    "en": "TAP TO CONTINUE",
+    "t": "눌러서 계속"
+  },
+  "ui.raw.target_frame_rate.24f31a5": {
+    "en": "Target Frame Rate",
+    "t": "목표 프레임 속도"
+  },
+  "ui.raw.tdm_first_to_0.3fc697fa": {
+    "en": "TDM / FIRST TO {0}",
+    "t": "TDM/FIRST TO {0}"
+  },
+  "ui.raw.tdm_wins.3e44b7cf": {
+    "en": "TDM WINS",
+    "t": "TDM 승리"
+  },
+  "ui.raw.tdm_wins.4326850f": {
+    "en": "TDM wins",
+    "t": "TDM 승리"
+  },
+  "ui.raw.team.6603e04c": {
+    "en": "TEAM",
+    "t": "팀"
+  },
+  "ui.raw.team_deathmatch.1c0fffef": {
+    "en": "TEAM DEATHMATCH",
+    "t": "팀 데스매치"
+  },
+  "ui.raw.team_deathmatch.fea9262f": {
+    "en": "Team Deathmatch",
+    "t": "팀 데스매치"
+  },
+  "ui.raw.team_deathmatch_first_team_to_target.708a1230": {
+    "en": "TEAM DEATHMATCH — FIRST TEAM TO TARGET",
+    "t": "팀 데스매치 — 첫 번째 대상 팀"
+  },
+  "ui.raw.team_deathmatch_the_arena.c983b382": {
+    "en": "TEAM DEATHMATCH · THE ARENA",
+    "t": "팀 데스매치 · 아레나"
+  },
+  "ui.raw.team_kills.f0cc2b05": {
+    "en": "TEAM KILLS",
+    "t": "팀 킬"
+  },
+  "ui.raw.team_spectate.c2d94603": {
+    "en": "TEAM SPECTATE",
+    "t": "팀 스펙테이트"
+  },
+  "ui.raw.teammate_down.ede66237": {
+    "en": "TEAMMATE DOWN",
+    "t": "팀원 감축"
+  },
+  "ui.raw.teammates.f79f817e": {
+    "en": "TEAMMATES",
+    "t": "팀원"
+  },
+  "ui.raw.techniques.52e08f8e": {
+    "en": "TECHNIQUES",
+    "t": "기법"
+  },
+  "ui.raw.terms_of_service.257ba092": {
+    "en": "TERMS OF SERVICE",
+    "t": "서비스 약관"
+  },
+  "ui.raw.terms_of_service.a96add92": {
+    "en": "Terms of Service",
+    "t": "서비스 약관"
+  },
+  "ui.raw.text_chat.d9d02e4": {
+    "en": "TEXT CHAT",
+    "t": "텍스트 채팅"
+  },
+  "ui.raw.text_chat_is_disabled_in_settings.45568dae": {
+    "en": "Text chat is disabled in Settings.",
+    "t": "설정에서 문자 채팅이 비활성화되어 있습니다."
+  },
+  "ui.raw.thank_you_your_0n0_shards1_are_on_the_way_and_wi.83d1322b": {
+    "en": "Thank you! Your {0:N0} Shards{1} are on the way and will land in your balance any moment now. Enjoy!",
+    "t": "감사합니다! {0: N0} 칩 {1} 이 (가) 이동 중이며 언제든지 잔액에 충전됩니다. 즐거운 시간 보내세요!"
+  },
+  "ui.raw.thanks_for_joining_early_the_exclusive_founders_.4b457f77": {
+    "en": "Thanks for joining early! The exclusive Founder's Insignia banner is yours — equip it from the Locker.",
+    "t": "일찍 가입해 주셔서 감사합니다! 독점 Founder's Insignia 배너를 받으실 수 있습니다. 보관함에서 장착하세요."
+  },
+  "ui.raw.thanks_support_code_0.bab7b676": {
+    "en": "Thanks. Support code: {0}",
+    "t": "감사합니다. 지원 코드: {0}"
+  },
+  "ui.raw.thanks_your_report_of_0_was_submitted_for_review.898dfebf": {
+    "en": "Thanks, your report of {0} was submitted for review.",
+    "t": "감사합니다. {0}님에 대한 신고가 검토를 위해 접수되었습니다."
+  },
+  "ui.raw.that_clan_could_not_be_found.19af8271": {
+    "en": "That clan could not be found.",
+    "t": "해당 일족을 찾을 수 없습니다."
+  },
+  "ui.raw.that_clan_has_vanished.a0acd010": {
+    "en": "That clan has vanished.",
+    "t": "그 일족은 사라졌습니다."
+  },
+  "ui.raw.that_invite_link_is_invalid_or_expired.7abdc280": {
+    "en": "That invite link is invalid or expired.",
+    "t": "초대 링크가 유효하지 않거나 만료되었습니다."
+  },
+  "ui.raw.that_technique_is_not_compatible_with_this_slot.7f28e9d1": {
+    "en": "That technique is not compatible with this slot.",
+    "t": "이 기술은 이 슬롯과 호환되지 않습니다."
+  },
+  "ui.raw.that_was_a_summon-style_jutsu_other_loadouts_can.5a7ce5ac": {
+    "en": "That was a summon-style jutsu. Other loadouts can shield, dash, heal, burst, clone, or summon different allies.",
+    "t": "방금 것은 소환형 술법입니다. 다른 구성은 방패, 돌진, 치유, 폭발, 분신, 다른 동료 소환이 가능합니다."
+  },
+  "ui.raw.the_clan_could_not_be_forged.77fca5c4": {
+    "en": "The clan could not be forged.",
+    "t": "클랜을 위조할 수 없다."
+  },
+  "ui.raw.the_storm_wins.69f96fb4": {
+    "en": "THE STORM WINS",
+    "t": "폭풍 승리"
+  },
+  "ui.raw.they_wont_be_able_to_message_you_invite_you_or_j.80101e3c": {
+    "en": "They won't be able to message you, invite you, or join your lobbies. You can unblock them from Social → Blocked.",
+    "t": "상대는 메시지, 초대, 로비 참가를 할 수 없습니다. Social → Blocked에서 차단 해제할 수 있습니다."
+  },
+  "ui.raw.they_wont_see_your_presence_and_cant_invite_you_.6d59a8f5": {
+    "en": "They won't see your presence and can't invite you to parties. Blocking also removes {0} from your friends.",
+    "t": "상대는 당신의 접속 상태를 볼 수 없고 파티에 초대할 수도 없습니다. 차단하면 {0}님도 친구 목록에서 삭제됩니다."
+  },
+  "ui.raw.this_adds_email_sign-in_to_your_current_account.459ed4d4": {
+    "en": "This adds email sign-in to your current account.",
+    "t": "이렇게 하면 현재 계정에 이메일 로그인이 추가됩니다."
+  },
+  "ui.raw.this_build_is_not_running_inside_a_portal_accoun.6dc2d13b": {
+    "en": "This build is not running inside a portal account shell.",
+    "t": "이 빌드는 포털 계정 셸 내에서 실행되지 않습니다."
+  },
+  "ui.raw.this_clan.8a100513": {
+    "en": "this clan",
+    "t": "이 클랜"
+  },
+  "ui.raw.this_closes_the_party_for_everyone_and_returns_y.596493e5": {
+    "en": "This closes the party for everyone and returns you to solo queue.",
+    "t": "모두의 파티가 종료되고 솔로 대기열로 돌아갑니다."
+  },
+  "ui.raw.this_ninja.9dbbb29": {
+    "en": "this ninja",
+    "t": "이 닌자"
+  },
+  "ui.raw.this_player.cdcbb9a2": {
+    "en": "this player",
+    "t": "이 플레이어"
+  },
+  "ui.raw.this_removes_label_sign-in_from_this_ninja_accou.2e1efdff": {
+    "en": "This removes {label} sign-in from this Ninja account. Keep at least one linked sign-in so you can recover this progress.",
+    "t": "이렇게 하면 이 닌자 계정에서 {label} 로그인이 제거됩니다. 이 진행 상황을 복구할 수 있도록 연결된 로그인을 하나 이상 유지하세요."
+  },
+  "ui.raw.this_week.d3569d53": {
+    "en": "THIS WEEK",
+    "t": "이번 주"
+  },
+  "ui.raw.this_will_stop_the_search_for_everyone_in_your_p.5f047da8": {
+    "en": "This will stop the search for everyone in your party and return the squad to the lobby.",
+    "t": "파티 전원의 검색이 중단되고 분대가 로비로 돌아갑니다."
+  },
+  "ui.raw.threat.c4f0b821": {
+    "en": "THREAT",
+    "t": "위협"
+  },
+  "ui.raw.throw.2033e7cf": {
+    "en": "Throw",
+    "t": "던지기"
+  },
+  "ui.raw.throw_a_blade_at_the_dummies_ahead.c6664941": {
+    "en": "Throw a blade at the dummies ahead.",
+    "t": "앞에 있는 인형에게 칼날을 던집니다."
+  },
+  "ui.raw.throw_trainer.d3177a6a": {
+    "en": "Throw trainer",
+    "t": "트레이너 던지기"
+  },
+  "ui.raw.throwable.4e2027b": {
+    "en": "THROWABLE",
+    "t": "투척 가능"
+  },
+  "ui.raw.tier.61d2e609": {
+    "en": "TIER",
+    "t": "층"
+  },
+  "ui.raw.tier.d4b7c28": {
+    "en": "Tier –",
+    "t": "등급 –"
+  },
+  "ui.raw.tier_0.32de22e7": {
+    "en": "TIER {0}",
+    "t": "티어 {0}"
+  },
+  "ui.raw.tier_0.ee043307": {
+    "en": "Tier {0}",
+    "t": "등급 {0}"
+  },
+  "ui.raw.tier_0_1.cfc6850d": {
+    "en": "Tier {0} ({1})",
+    "t": "등급 {0}({1})"
+  },
+  "ui.raw.tier_0_1_season_xp.dad4add2": {
+    "en": "TIER {0} · {1} SEASON XP",
+    "t": "등급 {0} · {1} 시즌 XP"
+  },
+  "ui.raw.tier_up.d95b4b1e": {
+    "en": "TIER UP",
+    "t": "티어 업"
+  },
+  "ui.raw.tiers.59009fae": {
+    "en": "TIERS",
+    "t": "티어"
+  },
+  "ui.raw.today.25b07d1e": {
+    "en": "TODAY",
+    "t": "오늘"
+  },
+  "ui.raw.top.294bf45c": {
+    "en": "TOP",
+    "t": "상위"
+  },
+  "ui.raw.top_100.37fa27f7": {
+    "en": "Top 100",
+    "t": "상위 100개"
+  },
+  "ui.raw.top_100.d8523077": {
+    "en": "TOP 100",
+    "t": "상위 100위"
+  },
+  "ui.raw.top_3.46a21805": {
+    "en": "TOP 3",
+    "t": "상위 3"
+  },
+  "ui.raw.top_kills_wins.a079fddc": {
+    "en": "TOP KILLS WINS",
+    "t": "최고의 킬 승리"
+  },
+  "ui.raw.top_ninja_all-time_kills.ac31f0ad": {
+    "en": "TOP NINJA · ALL-TIME KILLS",
+    "t": "TOP NINJA · 역대 킬수"
+  },
+  "ui.raw.total.aa59d0dd": {
+    "en": "TOTAL",
+    "t": "총"
+  },
+  "ui.raw.touch_controls.ae9f0cea": {
+    "en": "TOUCH CONTROLS",
+    "t": "터치 기능"
+  },
+  "ui.raw.training.7b9b7437": {
+    "en": "training",
+    "t": "훈련"
+  },
+  "ui.raw.training.885f2857": {
+    "en": "Training",
+    "t": "훈련"
+  },
+  "ui.raw.training.c2b7c9b7": {
+    "en": "TRAINING",
+    "t": "훈련"
+  },
+  "ui.raw.training_dojo.93b13c9f": {
+    "en": "TRAINING DOJO",
+    "t": "훈련 도장"
+  },
+  "ui.raw.training_range.29d850a2": {
+    "en": "TRAINING RANGE",
+    "t": "훈련장"
+  },
+  "ui.raw.treasury.9a3f91b0": {
+    "en": "TREASURY",
+    "t": "보물 창고"
+  },
+  "ui.raw.trinket.8251e408": {
+    "en": "TRINKET",
+    "t": "장신구"
+  },
+  "ui.raw.trinket_slots.39ee6d5": {
+    "en": "TRINKET SLOTS",
+    "t": "트링켓 슬롯"
+  },
+  "ui.raw.trinkets.81ea7b41": {
+    "en": "TRINKETS",
+    "t": "장신구"
+  },
+  "ui.raw.triple_kill.390cba": {
+    "en": "TRIPLE KILL!",
+    "t": "트리플 킬!"
+  },
+  "ui.raw.trophies.e7800fb7": {
+    "en": "TROPHIES",
+    "t": "트로피"
+  },
+  "ui.raw.try_in_loadout.41808b33": {
+    "en": "Try in Loadout ›",
+    "t": "로드아웃에서 시험 ›"
+  },
+  "ui.raw.tutorial.5374d92f": {
+    "en": "TUTORIAL",
+    "t": "튜토리얼"
+  },
+  "ui.raw.two_blessings_are_free_rotation_changes_weekly.a53554eb": {
+    "en": "Two blessings are free — rotation changes weekly.",
+    "t": "두 가지 축복은 무료입니다. 매주 로테이션이 변경됩니다."
+  },
+  "ui.raw.two_squads_one_scoreboard_out-frag_the_enemy_tea.7854dcbe": {
+    "en": "Two squads, one scoreboard. Out-frag the enemy team to win.",
+    "t": "두 분대, 하나의 점수판. 적 팀보다 더 많이 처치해 승리하세요."
+  },
+  "ui.raw.two_squads_one_scoreboard_out-frag_the_enemy_tea.d22127": {
+    "en": "Two squads, one scoreboard. Out-frag the enemy team to win the round.",
+    "t": "두 팀, 하나의 점수판. 상대 팀보다 많이 처치해 라운드에서 승리하세요."
+  },
+  "ui.raw.type_at_least_3_characters.4b258b58": {
+    "en": "Type at least 3 characters.",
+    "t": "3자 이상 입력"
+  },
+  "ui.raw.type_delete_in_english_letters_to_confirm_accoun.930f928c": {
+    "en": "Type DELETE in English letters to confirm account deletion.",
+    "t": "계정 삭제를 확인하려면 영문자로 DELETE를 입력하세요."
+  },
+  "ui.raw.type_delete_in_english_letters_to_confirm_this_a.a995af77": {
+    "en": "Type DELETE in English letters to confirm this account request.",
+    "t": "이 계정 요청을 확인하려면 DELETE를 영문으로 입력하세요."
+  },
+  "ui.raw.type_delete_in_english_letters_to_file_a_deletio.1febc217": {
+    "en": "Type DELETE in English letters to file a deletion request",
+    "t": "삭제 요청을 제출하려면 영문자로 DELETE를 입력하세요."
+  },
+  "ui.raw.type_delete_in_english_letters_to_open_brainclou.356ba9b1": {
+    "en": "Type DELETE in English letters to open BrainCloud account deletion",
+    "t": "BrainCloud 계정 삭제를 열려면 영문자로 DELETE를 입력하세요."
+  },
+  "ui.raw.ui_pause.cc255778": {
+    "en": "UI / Pause",
+    "t": "UI / 일시 정지"
+  },
+  "ui.raw.ui_theme.bdec3536": {
+    "en": "UI Theme",
+    "t": "UI 테마"
+  },
+  "ui.raw.ui_volume.87af0a8b": {
+    "en": "UI Volume",
+    "t": "UI 볼륨"
+  },
+  "ui.raw.ult.b9aa75a0": {
+    "en": "ULT",
+    "t": "궁극기"
+  },
+  "ui.raw.ultimate_unleashed.568fad5f": {
+    "en": "ULTIMATE UNLEASHED",
+    "t": "ULTIMATE 해방"
+  },
+  "ui.raw.unavailable.da4baaa9": {
+    "en": "Unavailable",
+    "t": "사용 불가"
+  },
+  "ui.raw.unblock.987c7d5f": {
+    "en": "Unblock",
+    "t": "차단 해제"
+  },
+  "ui.raw.unblocking.1be9139d": {
+    "en": "Unblocking...",
+    "t": "차단 해제 중..."
+  },
+  "ui.raw.under_maintenance.b14cc39e": {
+    "en": "UNDER MAINTENANCE",
+    "t": "점검 중"
+  },
+  "ui.raw.unequip.19aa251a": {
+    "en": "UNEQUIP",
+    "t": "장비 해제"
+  },
+  "ui.raw.unleash_a_jutsu_-_it_spends_chakra.c7faa89a": {
+    "en": "Unleash a jutsu - it spends chakra.",
+    "t": "jutsu를 풀어보세요 - 차크라를 소비합니다."
+  },
+  "ui.raw.unleash_your_active_jutsu_it_spends_chakra_and_d.fca3fb1b": {
+    "en": "Unleash your active jutsu. It spends chakra and depends on your loadout.",
+    "t": "활성 술법을 사용하세요. 차크라를 소모하며 구성에 따라 달라집니다."
+  },
+  "ui.raw.unleash_your_ultimate.c490a98d": {
+    "en": "UNLEASH YOUR ULTIMATE",
+    "t": "ULTIMATE을 마음껏 즐겨보세요"
+  },
+  "ui.raw.unlink_labeltoupperinvariant.c9cf8a11": {
+    "en": "UNLINK {label.ToUpperInvariant()}?",
+    "t": "{label.ToUpperInvariant ()} 의 연결을 해제하시겠습니까?"
+  },
+  "ui.raw.unlink_labeltoupperinvariant.f8b11c74": {
+    "en": "UNLINK {label.ToUpperInvariant()}",
+    "t": "{label.ToUpperInvariant ()} 링크 해제"
+  },
+  "ui.raw.unlock.34105cd5": {
+    "en": "UNLOCK",
+    "t": "잠금 해제"
+  },
+  "ui.raw.unlock_0_for_1.524c93f4": {
+    "en": "Unlock {0} for {1}?",
+    "t": "{1} 을 (를) 위해 {0} 을 (를) 잠금 해제하시"
+  },
+  "ui.raw.unlock_0_for_1_ryo_you_have_2_ryo.1bd1caa1": {
+    "en": "Unlock {0} for {1} Ryo?\nYou have {2} Ryo.",
+    "t": "료 {0} 을 (를) {1} (으) 로 잠금 해제하시겠습니까?\n료가 {2} 개 있습니다."
+  },
+  "ui.raw.unlock_failed_try_again.60d1e2af": {
+    "en": "Unlock failed — try again.",
+    "t": "잠금 해제에 실패했습니다. 다시 시도하세요."
+  },
+  "ui.raw.unlock_its_prerequisite_node_first.c249a11f": {
+    "en": "Unlock its prerequisite node first.",
+    "t": "먼저 선행 노드를 잠금 해제하세요."
+  },
+  "ui.raw.unlock_node.1a13870f": {
+    "en": "UNLOCK NODE",
+    "t": "노드 해제"
+  },
+  "ui.raw.unlock_the_premium_battle-pass_track_to_claim_ev.8b39d363": {
+    "en": "Unlock the PREMIUM battle-pass track to claim every premium-tier reward this season. This costs {0} Shards.",
+    "t": "배틀 패스 PREMIUM 트랙을 해제하면 이번 시즌의 모든 프리미엄 보상을 받을 수 있습니다. 비용은 {0} 조각입니다."
+  },
+  "ui.raw.unlock_with_ryo.b7368401": {
+    "en": "UNLOCK WITH RYO",
+    "t": "RYO로 잠금 해제"
+  },
+  "ui.raw.unlocked.83f3021c": {
+    "en": "UNLOCKED",
+    "t": "잠금 해제됨"
+  },
+  "ui.raw.unlocking_premium_pass.41db3293": {
+    "en": "Unlocking premium pass…",
+    "t": "프리미엄 패스 잠금 해제 중…"
+  },
+  "ui.raw.unranked.6375033d": {
+    "en": "UNRANKED",
+    "t": "랭크 없음"
+  },
+  "ui.raw.unranked.772c81dd": {
+    "en": "Unranked",
+    "t": "랭크되지 않음"
+  },
+  "ui.raw.up_to_24_last_alive.8b4a4a51": {
+    "en": "Up to 24 · last alive",
+    "t": "최대 24명 · 마지막 생존자"
+  },
+  "ui.raw.update_available.a38e069f": {
+    "en": "UPDATE AVAILABLE",
+    "t": "업데이트 가능"
+  },
+  "ui.raw.upgrade.d423b17": {
+    "en": "Upgrade",
+    "t": "업그레이드"
+  },
+  "ui.raw.upgrade_pass.9342c388": {
+    "en": "UPGRADE PASS",
+    "t": "업그레이드 패스"
+  },
+  "ui.raw.upgrade_to_premium.71dba166": {
+    "en": "Upgrade to Premium?",
+    "t": "프리미엄으로 업그레이드"
+  },
+  "ui.raw.use.9a6bdc14": {
+    "en": "USE",
+    "t": "용도"
+  },
+  "ui.raw.use_0.2b78136": {
+    "en": "Use {0}",
+    "t": "{0} 사용"
+  },
+  "ui.raw.use_armor_plate.c266b31f": {
+    "en": "USE ARMOR PLATE",
+    "t": "갑옷 플레이트 사용"
+  },
+  "ui.raw.use_login_to_save_from_the_main_menu_to_upgrade_.95f45c30": {
+    "en": "Use Login to Save from the main menu to upgrade this guest account.",
+    "t": "이 게스트 계정을 업그레이드하려면 로그인하여 메인 메뉴에서 저장하세요."
+  },
+  "ui.raw.use_sprint_dash.69c3f25b": {
+    "en": "Use SPRINT / DASH",
+    "t": "SPRINT / DASH을 사용하세요."
+  },
+  "ui.raw.use_the_left_stick_to_move.b9b018da": {
+    "en": "Use the left stick to move",
+    "t": "이동하려면 왼쪽 스틱을 사용하세요."
+  },
+  "ui.raw.use_your_account_create_one_or_jump_in_as_a_gues.504c0949": {
+    "en": "Use your account, create one, or jump in as a guest.",
+    "t": "귀하의 계정을 사용하거나, 계정을 생성하거나, 게스트로 로그인하세요."
+  },
+  "ui.raw.v-sync.b17ed60f": {
+    "en": "V-Sync",
+    "t": "수직동기화"
+  },
+  "ui.raw.variants.3a8228af": {
+    "en": "VARIANTS",
+    "t": "변형"
+  },
+  "ui.raw.vault.e7fe154f": {
+    "en": "VAULT",
+    "t": "보물 창고"
+  },
+  "ui.raw.vault_full.d7e90f74": {
+    "en": "VAULT FULL",
+    "t": "금고 가득 참"
+  },
+  "ui.raw.victory.793c83b5": {
+    "en": "VICTORY",
+    "t": "승리"
+  },
+  "ui.raw.victory_-_the_arena.8a8aea": {
+    "en": "VICTORY - THE ARENA",
+    "t": "승리 - 경기장"
+  },
+  "ui.raw.victory_bonus.b5534a82": {
+    "en": "Victory bonus",
+    "t": "승리 보너스"
+  },
+  "ui.raw.victory_royale.2f2a6311": {
+    "en": "VICTORY ROYALE",
+    "t": "빅토리 로얄"
+  },
+  "ui.raw.video.5b67c80c": {
+    "en": "Video",
+    "t": "비디오"
+  },
+  "ui.raw.view_all.801dd111": {
+    "en": "VIEW ALL ›",
+    "t": "전체 보기"
+  },
+  "ui.raw.view_patch_notes.29c6a3f7": {
+    "en": "View patch notes",
+    "t": "패치 노트"
+  },
+  "ui.raw.view_profile.fb7c66cd": {
+    "en": "View Profile",
+    "t": "프로필 보기"
+  },
+  "ui.raw.village.50d572c3": {
+    "en": "VILLAGE",
+    "t": "마을"
+  },
+  "ui.raw.voice.29e07099": {
+    "en": "VOICE",
+    "t": "음성"
+  },
+  "ui.raw.voice_chat.8bd179c5": {
+    "en": "Voice Chat",
+    "t": "음성채팅"
+  },
+  "ui.raw.voice_live.9e5a9d99": {
+    "en": "VOICE LIVE",
+    "t": "음성 송출 중"
+  },
+  "ui.raw.volume.cd29a60f": {
+    "en": "VOLUME",
+    "t": "볼륨"
+  },
+  "ui.raw.vote_next_map.34991b4": {
+    "en": "VOTE NEXT MAP",
+    "t": "다음 맵 투표"
+  },
+  "ui.raw.wait_for_squad_revive.21570812": {
+    "en": "WAIT FOR SQUAD REVIVE",
+    "t": "스쿼드 부활을 기다리세요"
+  },
+  "ui.raw.waiting_for_a_living_player.9776a23a": {
+    "en": "Waiting for a living player",
+    "t": "살아있는 선수를 기다리는 중"
+  },
+  "ui.raw.waiting_for_a_surviving_player.9b993f32": {
+    "en": "Waiting for a surviving player",
+    "t": "살아남은 플레이어를 기다리는 중"
+  },
+  "ui.raw.waiting_for_local_player.40679301": {
+    "en": "Waiting for local player...",
+    "t": "현지 플레이어를 기다리는 중..."
+  },
+  "ui.raw.warm-up_match_sharpen_up_against_bots.a32f471a": {
+    "en": "Warm-up match — sharpen up against bots.",
+    "t": "워밍업 매치 — 봇을 상대로 날카롭게 합니다."
+  },
+  "ui.raw.wasd_left_stick.dde88d04": {
+    "en": "WASD / Left Stick",
+    "t": "WASD / 왼쪽 스틱"
+  },
+  "ui.raw.watch_ad.12e5a82d": {
+    "en": "WATCH AD",
+    "t": "광고 보기"
+  },
+  "ui.raw.we_couldnt_complete_that_purchase_please_try_aga.1764971": {
+    "en": "We couldn't complete that purchase. Please try again.",
+    "t": "해당 구매를 완료할 수 없습니다. 다시 시도해주세요."
+  },
+  "ui.raw.we_couldnt_grant_that_ad_credit_please_try_again.87427f4f": {
+    "en": "We couldn't grant that ad credit. Please try again.",
+    "t": "광고 크레딧을 지급하지 못했습니다. 다시 시도하세요."
+  },
+  "ui.raw.we_couldnt_grant_that_reward_please_try_again.ec8b353c": {
+    "en": "We couldn't grant that reward. Please try again.",
+    "t": "그 보상을 줄 수 없습니다. 다시 시도해주세요."
+  },
+  "ui.raw.weapon.589aa7c1": {
+    "en": "WEAPON",
+    "t": "무기"
+  },
+  "ui.raw.weapon_locked_unlock_it_first_then_equip_it.f1bf70bc": {
+    "en": "Weapon locked. Unlock it first, then equip it.",
+    "t": "무기가 잠겨 있습니다. 먼저 잠금 해제 후 장착하세요."
+  },
+  "ui.raw.weapon_swapped.a581966d": {
+    "en": "WEAPON SWAPPED",
+    "t": "무기 교체 완료"
+  },
+  "ui.raw.weapons.d75cad6": {
+    "en": "WEAPONS",
+    "t": "무기"
+  },
+  "ui.raw.weekly.abc299ae": {
+    "en": "WEEKLY",
+    "t": "주간"
+  },
+  "ui.raw.weekly_kills_tournament_play_to_rank_up.3f78621c": {
+    "en": "Weekly kills tournament — play to rank up.",
+    "t": "주간 킬 토너먼트 — 플레이해서 랭크를 올리세요."
+  },
+  "ui.raw.weekly_quests_coming_soon.6ff42d3f": {
+    "en": "WEEKLY QUESTS COMING SOON",
+    "t": "주간 퀘스트 곧 출시"
+  },
+  "ui.raw.weekly_rotation.ef780758": {
+    "en": "Weekly Rotation",
+    "t": "주간 로테이션"
+  },
+  "ui.raw.weekly_top_0_1_bracket.36a4f77a": {
+    "en": "Weekly top {0} — {1} bracket.",
+    "t": "주간 상위 {0} — {1} 구간."
+  },
+  "ui.raw.weekly_tournament.23609e05": {
+    "en": "WEEKLY TOURNAMENT",
+    "t": "주간 토너먼트"
+  },
+  "ui.raw.weekly_xp.9da7ffb2": {
+    "en": "WEEKLY XP",
+    "t": "주간 XP"
+  },
+  "ui.raw.welcome_back.39b09f05": {
+    "en": "WELCOME BACK!",
+    "t": "돌아온 것을 환영합니다!"
+  },
+  "ui.raw.welcome_ninja.e31a5945": {
+    "en": "WELCOME, NINJA",
+    "t": "환영합니다, 닌자"
+  },
+  "ui.raw.welcome_to_the_dojo_in_about_a_minute_youll_lear.c6e14747": {
+    "en": "Welcome to the dojo. In about a minute you'll learn movement, your blades, jutsu and more - right here on the training dummies. Do each prompted action to advance.",
+    "t": "도장에 오신 것을 환영합니다. 약 1분 안에 훈련용 인형 위에서 움직임, 칼날, 유술 등을 배우게 됩니다. 진행하려면 프롬프트된 각 조치를 수행하십시오."
+  },
+  "ui.raw.welcome_to_the_dojo_youll_learn_movement_weapons.97ae5cce": {
+    "en": "Welcome to the dojo. You'll learn movement, weapons, defense, air combat, jutsu and match basics - right here on the training dummies. Do each prompted action to advance.",
+    "t": "도장에 오신 것을 환영합니다. 이동, 무기, 방어, 공중전, 술법, 경기 기본기를 바로 여기 훈련용 더미에서 배웁니다. 안내되는 동작을 수행해 진행하세요."
+  },
+  "ui.raw.were_performing_scheduled_maintenance_please_try.ba251d4e": {
+    "en": "We're performing scheduled maintenance. Please try again shortly — refresh to retry.",
+    "t": "정기 점검을 실시하고 있습니다. 잠시 후 다시 시도하십시오. 새로 고침하여 다시 시도하십시오."
+  },
+  "ui.raw.whats_new.fb16d853": {
+    "en": "WHAT'S NEW",
+    "t": "새로운 소식"
+  },
+  "ui.raw.win_0_battle_royale_matches.1c798dc8": {
+    "en": "Win {0} Battle Royale matches.",
+    "t": "배틀 로얄 매치에서 {0} 번 승리하세요."
+  },
+  "ui.raw.win_0_ctf_matches.f6b2c63d": {
+    "en": "Win {0} CTF matches.",
+    "t": "CTF 매치에서 {0} 번 승리하세요."
+  },
+  "ui.raw.win_0_free_for_all_matches.9d73b9a0": {
+    "en": "Win {0} Free For All matches.",
+    "t": "Free For All 매치에서 {0}번 승리하세요."
+  },
+  "ui.raw.win_0_matches_across_all_modes.e928692e": {
+    "en": "Win {0} matches across all modes.",
+    "t": "모든 모드에서 매치에서 {0} 번 승리하세요."
+  },
+  "ui.raw.win_0_team_deathmatch_matches.ed30c3d8": {
+    "en": "Win {0} Team Deathmatch matches.",
+    "t": "팀 데스매치 매치에서 {0} 번 승리하세요."
+  },
+  "ui.raw.win_1_battle_royale_match.33f2fbeb": {
+    "en": "Win 1 Battle Royale match.",
+    "t": "배틀 로얄 매치에서 1승을 거두세요."
+  },
+  "ui.raw.win_1_ctf_match.bc5ff17e": {
+    "en": "Win 1 CTF match.",
+    "t": "CTF 매치에서 1승을 거두세요."
+  },
+  "ui.raw.win_1_free_for_all_match.b1f5fa59": {
+    "en": "Win 1 Free For All match.",
+    "t": "모든 매치에서 무료로 1승을 거두세요."
+  },
+  "ui.raw.win_1_match_across_all_modes.e131922b": {
+    "en": "Win 1 match across all modes.",
+    "t": "모든 모드에서 매치에서 1승을 거두세요."
+  },
+  "ui.raw.win_1_team_deathmatch_match.88911353": {
+    "en": "Win 1 Team Deathmatch match.",
+    "t": "팀 데스매치 매치에서 1승을 거두세요."
+  },
+  "ui.raw.win_2_quick_matches.ffdbb45": {
+    "en": "Win 2 Quick Matches",
+    "t": "퀵 매치에서 2회 승리하세요"
+  },
+  "ui.raw.win_rate.8e2bff21": {
+    "en": "WIN RATE",
+    "t": "승률"
+  },
+  "ui.raw.wins.37dca5e": {
+    "en": "WINS",
+    "t": "승리"
+  },
+  "ui.raw.with_your_melee_weapon_drawn_hold_attack_to_arm_.443368d6": {
+    "en": "With your melee weapon drawn, hold attack to arm a special strike.",
+    "t": "근접 무기를 든 상태에서 공격을 길게 눌러 특수 일격을 준비하세요."
+  },
+  "ui.raw.withdraw_a_pending_deletion_request.f9b18f72": {
+    "en": "Withdraw a pending deletion request",
+    "t": "대기 중인 삭제 요청 철회"
+  },
+  "ui.raw.withdraw_deletion_request.c0c220bf": {
+    "en": "WITHDRAW DELETION REQUEST?",
+    "t": "삭제 요청을 철회하시겠어요?"
+  },
+  "ui.raw.withdraw_request.2cf31ee2": {
+    "en": "WITHDRAW REQUEST",
+    "t": "요청 철회"
+  },
+  "ui.raw.xp_boost_already_claimed_today.a063a51c": {
+    "en": "XP boost already claimed today.",
+    "t": "오늘 XP 부스트를 이미 받았습니다."
+  },
+  "ui.raw.xp_event.575c2e0d": {
+    "en": "XP EVENT",
+    "t": "XP 이벤트"
+  },
+  "ui.raw.xp_event.ada0eccd": {
+    "en": "XP Event",
+    "t": "XP 이벤트"
+  },
+  "ui.raw.xz_d-pad_right.92b9d062": {
+    "en": "X,Z / D-pad Right",
+    "t": "X,Z / 방향 패드 오른쪽"
+  },
+  "ui.raw.year.155ee43c": {
+    "en": "Year",
+    "t": "년"
+  },
+  "ui.raw.you.956decfc": {
+    "en": "YOU",
+    "t": "나"
+  },
+  "ui.raw.you.b5bdd13c": {
+    "en": "You",
+    "t": "나"
+  },
+  "ui.raw.you_are_not_in_a_clan_yet.23f36415": {
+    "en": "You are not in a clan yet.",
+    "t": "아직 클랜에 가입하지 않으셨습니다."
+  },
+  "ui.raw.you_dont_have_enough_ryo_for_this_item_yet_earn_.c57dd015": {
+    "en": "You don't have enough Ryo for this item yet. Earn more by playing matches.",
+    "t": "이 아이템에 대한 료가 아직 부족합니다. 매치를 플레이하여 더 많은 수익을 올리세요."
+  },
+  "ui.raw.you_dont_have_enough_shards_for_this_item_yet.91c1fadb": {
+    "en": "You don't have enough Shards for this item yet.",
+    "t": "이 아이템에 사용할 수 있는 칩이 아직 부족합니다."
+  },
+  "ui.raw.you_earned.62b5cc17": {
+    "en": "YOU EARNED",
+    "t": "획득"
+  },
+  "ui.raw.you_earned_0_ryo.60713d4c": {
+    "en": "You earned +{0} RYO.",
+    "t": "+{0} RYO을(를) 획득하셨습니다."
+  },
+  "ui.raw.you_have_flag.c10eaba0": {
+    "en": "YOU HAVE FLAG",
+    "t": "나"
+  },
+  "ui.raw.you_have_the_flag_return_to_base.d0987ede": {
+    "en": "YOU HAVE THE FLAG — RETURN TO BASE!",
+    "t": "깃발을 가지고 있습니다 - 기지로 돌아가세요!"
+  },
+  "ui.raw.you_will_disconnect_from_this_match_and_return_t.e75c09a8": {
+    "en": "You will disconnect from this match and return to the main menu.",
+    "t": "이 매치에서 연결이 끊기고 메인 메뉴로 돌아갑니다."
+  },
+  "ui.raw.you_will_leave_the_party_and_return_to_solo_queu.c14eeec0": {
+    "en": "You will leave the party and return to solo queue.",
+    "t": "파티에서 나가 솔로 대기열로 돌아갑니다."
+  },
+  "ui.raw.you_will_leave_the_party_and_stop_following_this.c37565a2": {
+    "en": "You will leave the party and stop following this matchmaking search.",
+    "t": "파티에서 나가고 이 매치 검색을 더 이상 따르지 않습니다."
+  },
+  "ui.raw.you_will_return_to_the_login_screen_any_settings.326af4eb": {
+    "en": "You will return to the login screen. Any settings changes that were not applied will be discarded.",
+    "t": "로그인 화면으로 돌아갑니다. 적용되지 않은 설정 변경은 취소됩니다."
+  },
+  "ui.raw.you_win.80f021ba": {
+    "en": "YOU WIN",
+    "t": "승리"
+  },
+  "ui.raw.youll_fight_as_0.3a2e9d1f": {
+    "en": "You'll fight as {0}",
+    "t": "{0} (으) 로 싸우게 됩니다"
+  },
+  "ui.raw.your_clan_motto.81843cc3": {
+    "en": "Your clan motto…",
+    "t": "당신의 클랜 모토는…"
+  },
+  "ui.raw.your_classes.87253636": {
+    "en": "YOUR CLASSES",
+    "t": "내 클래스"
+  },
+  "ui.raw.your_connection_to_the_match_was_lost.7552a8ec": {
+    "en": "Your connection to the match was lost.",
+    "t": "매치와의 연결이 끊어졌습니다."
+  },
+  "ui.raw.your_connection_to_the_match_was_lost_retry_to_s.9154247c": {
+    "en": "Your connection to the match was lost. Retry to search for a new match.",
+    "t": "매치와의 연결이 끊어졌습니다. 새 일치를 검색하려면 다시 시도하십시오."
+  },
+  "ui.raw.your_level_resets_to_1_and_your_prestige_rank_ri.7683100f": {
+    "en": "Your level resets to 1 and your prestige rank rises. Lifetime XP and unlocks are kept. This cannot be undone.",
+    "t": "레벨이 1로 초기화되고 프레스티지 랭크가 올라갑니다. 누적 XP와 해제 항목은 유지됩니다. 되돌릴 수 없습니다."
+  },
+  "ui.raw.your_match.5a217417": {
+    "en": "YOUR MATCH",
+    "t": "내 매치"
+  },
+  "ui.raw.your_passive_all_five_abilities.3eb31639": {
+    "en": "Your passive + all five abilities",
+    "t": "패시브 + 다섯 가지 능력 모두"
+  },
+  "ui.raw.your_self-filling_vault_is_full_it_fills_as_you_.740d4363": {
+    "en": "Your self-filling vault is full — it fills as you play and is capped. Crack it open in the store to claim your Ryo.",
+    "t": "셀프 충전 금고가 가득 찼습니다. 플레이할 때 채워지고 제한됩니다. 상점에서 개봉하면 료가 지급됩니다."
+  },
+  "ui.raw.your_session_ended_and_couldnt_be_restored_refre.48d70a7d": {
+    "en": "Your session ended and couldn't be restored. Refresh the page to sign back in — you're offline until you do.",
+    "t": "세션이 종료되어 복원할 수 없습니다. 다시 로그인하려면 페이지를 새로 고침하세요. 로그인할 때까지 오프라인 상태가 됩니다."
+  },
+  "ui.raw.your_shard_purchases.ffe2c69c": {
+    "en": "Your Shard purchases.",
+    "t": "칩을 구매합니다."
+  },
+  "ui.raw.your_team_has_the_lead.4466291e": {
+    "en": "YOUR TEAM HAS THE LEAD",
+    "t": "우리 팀이 앞서감"
+  },
+  "ui.raw.youre_at_the_level_cap_prestige_to_reset_your_le.9e18937f": {
+    "en": "You're at the level cap — PRESTIGE to reset your level and rank up!",
+    "t": "최대 레벨에 도달했습니다 — PRESTIGE로 레벨을 초기화하고 랭크를 올리세요!"
+  },
+  "ui.raw.youre_playing_as_a_guest_link_a_login_to_keep_yo.76690c34": {
+    "en": "You're playing as a guest. Link a login to keep your level, unlocks, and stats — on any device.",
+    "t": "게스트로 플레이하고 있습니다. 로그인을 연결하여 모든 장치에서 레벨, 잠금 해제 및 통계를 유지하세요."
+  },
+  "ui.raw.youre_playing_as_a_guest_link_a_login_to_keep_yo.a35b80e8": {
+    "en": "You're playing as a guest. Link a login to keep your level, unlocks, and stats — on any device — and claim the exclusive Founder's Insignia banner, free for early-access ninja.",
+    "t": "게스트로 플레이하고 있습니다. 로그인을 연결하여 모든 장치에서 레벨, 잠금 해제 및 통계를 유지하고 조기 액세스 닌자에게 무료로 제공되는 독점 Founder's Insignia 배너를 받으세요."
+  },
+  "ui.raw.youre_ready.4ef6422e": {
+    "en": "YOU'RE READY!",
+    "t": "준비 완료!"
+  },
+  "ui.raw.youre_the_owner_of_0_you_wont_lead_the_clan_anym.ebb24170": {
+    "en": "You're the owner of {0}. You won't lead the clan anymore once you leave, and this can't be undone.",
+    "t": "귀하는 {0} 의 소유자입니다. 떠나면 더 이상 클랜을 이끌지 않으며, 이 작업은 취소할 수 없습니다."
+  },
+  "ui.raw.youve_been_invited_to_join_these_clans_accept_an.2fee1aeb": {
+    "en": "You've been invited to join these clans. Accept an invite to become a member.",
+    "t": "이 클랜들의 초대를 받았습니다. 초대를 수락하면 멤버가 됩니다."
+  },
+  "ui.raw.youve_been_invited_to_join_this_clan_accept_to_b.a0186a59": {
+    "en": "You've been invited to join this clan. Accept to become a member.",
+    "t": "이 클랜에 초대되었습니다. 회원 가입을 수락합니다."
+  },
+  "ui.raw.youve_got_the_basics_down.60b5be6e": {
+    "en": "You've got the basics down.",
+    "t": "기본 사항이 설명되어 있습니다."
+  },
+  "ui.raw.youve_joined_the_clan.51dfd2f0": {
+    "en": "You've joined the clan.",
+    "t": "그대는 이미 가족 [p1]에 가입하였습니다."
+  },
+  "ui.raw.youve_left_the_clan.830e5060": {
+    "en": "You've left the clan.",
+    "t": "클랜을 탈퇴하셨습니다."
+  },
+  "ui.raw.youve_reached_the_maximum_prestige_rank_legend.3d46eeb3": {
+    "en": "You've reached the maximum prestige rank — legend.",
+    "t": "귀하는 최대 명성 등급인 전설에 도달했습니다."
+  },
+  "ui.raw.zone.86379167": {
+    "en": "Zone",
+    "t": "존"
+  }
+}
